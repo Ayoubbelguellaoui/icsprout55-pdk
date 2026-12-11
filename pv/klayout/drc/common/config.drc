@@ -1,0 +1,147 @@
+# ============================================================================
+# config.drc -- ICS55 (icsprout55-v2) DRC deck configuration
+#
+# Port of the option section of pv/DRC/ICsprout_CalDRC_55LLULP1233_REV1_0_OS.drc
+# ("Choice 1..4" + metal stack option handling).  Values are set with KLayout
+# batch -rd options, e.g.:
+#
+#   klayout -b -r icsprout55.drc -rd input=chip.gds -rd total_metal=6 \
+#            -rd top_metal=1 -rd T4V2_T4M2=1
+#
+# All values are unshrunk (65nm-class drawing numbers).  The 0.9x (55DR_S)
+# shrink is applied by the foundry at mask making -- see mask/README.md.
+# ============================================================================
+
+def cfg(name, default)
+  v = eval("defined?($#{name}) ? $#{name} : nil")
+  return default if v.nil? || v == ""
+  v
+end
+
+def cfg_int(name, default)
+  cfg(name, default).to_i
+end
+
+def cfg_sw(name, default)
+  v = cfg(name, default)
+  return !!default if v.nil?
+  s = v.to_s.strip.upcase
+  return default if s == ""
+  if %w[YES Y 1 TRUE ON].include?(s)
+    true
+  elsif %w[NO N 0 FALSE OFF].include?(s)
+    false
+  else
+    raise("config: #{name} must be YES or NO, got '#{v}'")
+  end
+end
+
+# --- <Choice 1> IO voltage -------------------------------------------------
+# 1825: 2.5V overdrive to 3.3V process, 1833: 1.8/3.3V process
+IO_OPT = cfg_int("IO", 1833)
+unless [1825, 1833].include?(IO_OPT)
+  raise("config: IO must be 1825 or 1833, got #{IO_OPT}")
+end
+
+# --- <Choice 2> metal stack ------------------------------------------------
+TOTAL_METAL = cfg_int("total_metal", 6)   # 4..10
+TOP_METAL   = cfg_int("top_metal", 1)     # 1 or 2
+T2V1_T2M1   = cfg_int("T2V1_T2M1", 0)     # 0/1
+T2V2_T2M2   = cfg_int("T2V2_T2M2", 0)     # 0/1
+T4V1_T4M1   = cfg_int("T4V1_T4M1", 0)     # 0/1
+T4V2_T4M2   = cfg_int("T4V2_T4M2", 1)     # 0/1
+T8V1_T8M1   = cfg_int("T8V1_T8M1", 0)     # 0/1
+T8V2_T8M2   = cfg_int("T8V2_T8M2", 0)     # 0/1
+
+# Valid metal option combinations (verbatim from the Calibre deck table).
+COMBINATIONS = [
+  [4, 1, 0, 1, 0, 0, 0, 0], [4, 1, 0, 0, 0, 1, 0, 0], [4, 1, 0, 0, 0, 0, 0, 1],
+  [5, 1, 0, 1, 0, 0, 0, 0], [5, 1, 0, 0, 0, 1, 0, 0], [5, 1, 0, 0, 0, 0, 0, 1],
+  [6, 1, 0, 1, 0, 0, 0, 0], [6, 1, 0, 0, 0, 1, 0, 0], [6, 1, 0, 0, 0, 0, 0, 1],
+  [7, 1, 0, 1, 0, 0, 0, 0], [7, 1, 0, 0, 0, 1, 0, 0], [7, 1, 0, 0, 0, 0, 0, 1],
+  [8, 1, 0, 1, 0, 0, 0, 0], [8, 1, 0, 0, 0, 1, 0, 0], [8, 1, 0, 0, 0, 0, 0, 1],
+  [9, 1, 0, 1, 0, 0, 0, 0], [9, 1, 0, 0, 0, 1, 0, 0], [9, 1, 0, 0, 0, 0, 0, 1],
+  [5, 2, 1, 1, 0, 0, 0, 0], [5, 2, 1, 0, 0, 1, 0, 0], [5, 2, 1, 0, 0, 0, 0, 1],
+  [5, 2, 0, 0, 1, 1, 0, 0], [5, 2, 0, 0, 1, 0, 0, 1], [5, 2, 0, 0, 0, 0, 1, 1],
+  [6, 2, 1, 1, 0, 0, 0, 0], [6, 2, 1, 0, 0, 1, 0, 0], [6, 2, 1, 0, 0, 0, 0, 1],
+  [6, 2, 0, 0, 1, 1, 0, 0], [6, 2, 0, 0, 1, 0, 0, 1], [6, 2, 0, 0, 0, 0, 1, 1],
+  [7, 2, 1, 1, 0, 0, 0, 0], [7, 2, 1, 0, 0, 1, 0, 0], [7, 2, 1, 0, 0, 0, 0, 1],
+  [7, 2, 0, 0, 1, 1, 0, 0], [7, 2, 0, 0, 1, 0, 0, 1], [7, 2, 0, 0, 0, 0, 1, 1],
+  [8, 2, 1, 1, 0, 0, 0, 0], [8, 2, 1, 0, 0, 1, 0, 0], [8, 2, 1, 0, 0, 0, 0, 1],
+  [8, 2, 0, 0, 1, 1, 0, 0], [8, 2, 0, 0, 1, 0, 0, 1], [8, 2, 0, 0, 0, 0, 1, 1],
+  [9, 2, 1, 1, 0, 0, 0, 0], [9, 2, 1, 0, 0, 1, 0, 0], [9, 2, 1, 0, 0, 0, 0, 1],
+  [9, 2, 0, 0, 1, 1, 0, 0], [9, 2, 0, 0, 1, 0, 0, 1], [9, 2, 0, 0, 0, 0, 1, 1],
+  [10, 2, 1, 1, 0, 0, 0, 0], [10, 2, 1, 0, 0, 1, 0, 0], [10, 2, 1, 0, 0, 0, 0, 1],
+  [10, 2, 0, 0, 1, 1, 0, 0], [10, 2, 0, 0, 1, 0, 0, 1], [10, 2, 0, 0, 0, 0, 1, 1],
+]
+
+opt_tuple = [TOTAL_METAL, TOP_METAL, T2V1_T2M1, T2V2_T2M2, T4V1_T4M1, T4V2_T4M2, T8V1_T8M1, T8V2_T8M2]
+unless COMBINATIONS.include?(opt_tuple)
+  raise("config: wrong metal option combination #{opt_tuple.inspect}; see COMBINATIONS")
+end
+
+# --- <Choice 3> recommended [R] rules -------------------------------------
+OPEN_RECOMMENDED = cfg_sw("OPEN_RECOMMENDED_ON", false)
+
+# --- <Choice 4> guideline rules -------------------------------------------
+LATCH_UP_CHECK   = cfg_sw("LATCH_UP_CHECK", true)
+DUP_CHECK        = cfg_sw("DUP_CHECK", true)
+METAL_SLOT_CHECK = cfg_sw("Metal_Slot_CHECK", true)
+MOM_CHECK        = cfg_sw("MOM_CHECK", true)
+ESD_CHECK        = cfg_sw("ESD_CHECK", true)
+POLY_EFUSE_CHECK = cfg_sw("Poly_EFuse_CHECK", true)
+CHIPEDGE_CHECK   = cfg_sw("CHIPEDGE_CHECK", true)
+DENSITY_RULES    = cfg_sw("Density_rules", true)
+
+# --- additional deck options ----------------------------------------------
+ALLOW_V01            = cfg_sw("ALLOW_V01", false)          # slot-via recognition
+DEFINE_PAD_BY_TEXT   = cfg_int("DEFINE_PAD_BY_TEXT", 1)     # 1: power pad text
+CONNECT_ALL_RESISTOR = cfg_int("CONNECT_ALL_RESISTOR", 0)
+LU_3_CHECK           = cfg("LU_3_CHECK", "ACCURATE").to_s   # ACCURATE | FAST
+
+# AL pad grow used for LOTA/ALPA derivation (Calibre VARIABLE PA_su 1.5)
+PA_SU = 1.5
+
+# --- derived stack indices -------------------------------------------------
+# Thin metals M1..Mk with vias V1..V(k-1); the thick top pair(s) sit above.
+K_THIN = TOTAL_METAL - TOP_METAL
+if K_THIN < 3
+  raise("config: total_metal=#{TOTAL_METAL} top_metal=#{TOP_METAL} leaves too few thin metals")
+end
+
+# Lower thick pair (below the upper one) exists for top_metal == 2.
+if T2V1_T2M1 == 1
+  LOWER_PREFIX = "T2"
+elsif T8V1_T8M1 == 1
+  LOWER_PREFIX = "T8"
+else
+  LOWER_PREFIX = "T4"
+end
+
+# Upper thick pair is always the stack top.
+if T8V2_T8M2 == 1
+  UPPER_PREFIX = "T8"
+elsif T2V2_T2M2 == 1
+  UPPER_PREFIX = "T2"
+else
+  UPPER_PREFIX = "T4"
+end
+
+TOP_METAL_NAMES = TOP_METAL == 2 ? ["#{LOWER_PREFIX}M1", "#{UPPER_PREFIX}M2"] : ["#{UPPER_PREFIX}M2"]
+TOP_VIA_NAMES   = TOP_METAL == 2 ? ["#{LOWER_PREFIX}V1", "#{UPPER_PREFIX}V2"] : ["#{UPPER_PREFIX}V2"]
+
+# Layer name lists (Calibre naming), e.g. metal_names = ["M1",..,"M6","T4M2"]
+METAL_NAMES = (1..K_THIN).map { |j| "M#{j}" } + TOP_METAL_NAMES
+VIA_NAMES   = (1..[K_THIN - 1, 1].max).map { |j| "V#{j}" } + TOP_VIA_NAMES
+
+# Which metal/via rules are active (Calibre CHECK_M*/CHECK_V* semantics).
+CHECK = {}
+(1..8).each { |j| CHECK["M#{j}"] = METAL_NAMES.include?("M#{j}") }
+(1..7).each { |j| CHECK["V#{j}"] = VIA_NAMES.include?("V#{j}") }
+%w[T2M1 T2M2 T4M1 T4M2 T8M1 T8M2 T2V1 T2V2 T4V1 T4V2 T8V1 T8V2].each do |n|
+  CHECK[n] = TOP_METAL_NAMES.include?(n) || TOP_VIA_NAMES.include?(n)
+end
+
+puts "config: total_metal=#{TOTAL_METAL} top_metal=#{TOP_METAL} " \
+     "thin=M1..M#{K_THIN} top=#{TOP_METAL_NAMES.join('/')} " \
+     "IO=#{IO_OPT} recommended=#{OPEN_RECOMMENDED ? 'YES' : 'NO'}"

@@ -1,0 +1,2543 @@
+{
+ "layers": {
+  "0/1": {
+   "gds_layer": 0,
+   "gds_datatype": 1,
+   "name": "ZERO",
+   "purpose": "drawing",
+   "drm_desc": "",
+   "calibre_name": null,
+   "var": "ZERO_drawing"
+  },
+  "2/1": {
+   "gds_layer": 2,
+   "gds_datatype": 1,
+   "name": "ACT",
+   "purpose": "drawing",
+   "drm_desc": "Active Area",
+   "calibre_name": "ACTi",
+   "var": "ACTi"
+  },
+  "2/2": {
+   "gds_layer": 2,
+   "gds_datatype": 2,
+   "name": "ACTdm",
+   "purpose": "dm",
+   "drm_desc": "Active dummy insert layer",
+   "calibre_name": "ACTdmi",
+   "var": "ACTdmi"
+  },
+  "2/3": {
+   "gds_layer": 2,
+   "gds_datatype": 3,
+   "name": "ACTdmb",
+   "purpose": "dmblk",
+   "drm_desc": "Active dummy block layer",
+   "calibre_name": "ACTdmblk",
+   "var": "ACTdmblk"
+  },
+  "2/4": {
+   "gds_layer": 2,
+   "gds_datatype": 4,
+   "name": "ACTres",
+   "purpose": "res",
+   "drm_desc": "Active resistor area marking layer",
+   "calibre_name": "ACTres",
+   "var": "ACTres"
+  },
+  "2/5": {
+   "gds_layer": 2,
+   "gds_datatype": 5,
+   "name": "ACTopcblk",
+   "purpose": "opcblk",
+   "drm_desc": "Active OPC block layer",
+   "calibre_name": "ACTopcblk",
+   "var": "ACTopcblk"
+  },
+  "7/1": {
+   "gds_layer": 7,
+   "gds_datatype": 1,
+   "name": "DNW",
+   "purpose": "drawing",
+   "drm_desc": "Deep N-well (Triple N-well)",
+   "calibre_name": "DNWi",
+   "var": "DNWi"
+  },
+  "7/12": {
+   "gds_layer": 7,
+   "gds_datatype": 12,
+   "name": "DNW6t",
+   "purpose": "mark",
+   "drm_desc": "LVS marking layer for 6 terminal DNW MOS",
+   "calibre_name": null,
+   "var": "DNW6t_mark"
+  },
+  "9/1": {
+   "gds_layer": 9,
+   "gds_datatype": 1,
+   "name": "NW1",
+   "purpose": "drawing",
+   "drm_desc": "Nwell (1.2V)",
+   "calibre_name": "NW1i",
+   "var": "NW1i"
+  },
+  "9/4": {
+   "gds_layer": 9,
+   "gds_datatype": 4,
+   "name": "NW1res",
+   "purpose": "res",
+   "drm_desc": "Nwell resistor area marking layer",
+   "calibre_name": "NW1res",
+   "var": "NW1res"
+  },
+  "17/1": {
+   "gds_layer": 17,
+   "gds_datatype": 1,
+   "name": "NVT1",
+   "purpose": "drawing",
+   "drm_desc": "Vt adjust IMP for Low Vt NMOS",
+   "calibre_name": "NVT1",
+   "var": "NVT1"
+  },
+  "18/1": {
+   "gds_layer": 18,
+   "gds_datatype": 1,
+   "name": "PVT1",
+   "purpose": "drawing",
+   "drm_desc": "Vt adjust IMP for Low Vt PMOS",
+   "calibre_name": "PVT1",
+   "var": "PVT1"
+  },
+  "21/1": {
+   "gds_layer": 21,
+   "gds_datatype": 1,
+   "name": "NVT3",
+   "purpose": "drawing",
+   "drm_desc": "Vt adjust IMP for High Vt NMOS",
+   "calibre_name": "NVT3",
+   "var": "NVT3"
+  },
+  "22/1": {
+   "gds_layer": 22,
+   "gds_datatype": 1,
+   "name": "PVT3",
+   "purpose": "drawing",
+   "drm_desc": "Vt adjust IMP for High Vt PMOS",
+   "calibre_name": "PVT3",
+   "var": "PVT3"
+  },
+  "27/1": {
+   "gds_layer": 27,
+   "gds_datatype": 1,
+   "name": "DGOX",
+   "purpose": "drawing",
+   "drm_desc": "Dual Gate for IO (1.8V)",
+   "calibre_name": "DGOX",
+   "var": "DGOX"
+  },
+  "28/1": {
+   "gds_layer": 28,
+   "gds_datatype": 1,
+   "name": "TGOX",
+   "purpose": "drawing",
+   "drm_desc": "Triple Gate for IO (2.5V Tr. or 3.3V Tr.)",
+   "calibre_name": "TGOX",
+   "var": "TGOX"
+  },
+  "41/1": {
+   "gds_layer": 41,
+   "gds_datatype": 1,
+   "name": "POLY",
+   "purpose": "drawing",
+   "drm_desc": "Gate poly",
+   "calibre_name": "POLYi",
+   "var": "POLYi"
+  },
+  "41/2": {
+   "gds_layer": 41,
+   "gds_datatype": 2,
+   "name": "POLYdm",
+   "purpose": "dm",
+   "drm_desc": "Poly dummy insert layer",
+   "calibre_name": "POLYdmi",
+   "var": "POLYdmi"
+  },
+  "41/3": {
+   "gds_layer": 41,
+   "gds_datatype": 3,
+   "name": "POLYdmb",
+   "purpose": "dmblk",
+   "drm_desc": "Poly dummy block layer",
+   "calibre_name": "POLYdmblk",
+   "var": "POLYdmblk"
+  },
+  "41/4": {
+   "gds_layer": 41,
+   "gds_datatype": 4,
+   "name": "POLYres",
+   "purpose": "res",
+   "drm_desc": "Poly resistor area marking layer",
+   "calibre_name": "POLYres",
+   "var": "POLYres"
+  },
+  "41/5": {
+   "gds_layer": 41,
+   "gds_datatype": 5,
+   "name": "POLYopcblk",
+   "purpose": "opcblk",
+   "drm_desc": "Poly OPC block layer",
+   "calibre_name": "POLYopcblk",
+   "var": "POLYopcblk"
+  },
+  "41/6": {
+   "gds_layer": 41,
+   "gds_datatype": 6,
+   "name": "POLYtxt",
+   "purpose": "text",
+   "drm_desc": "Poly text layer",
+   "calibre_name": "POLYtext",
+   "var": "POLYtext"
+  },
+  "41/7": {
+   "gds_layer": 41,
+   "gds_datatype": 7,
+   "name": "POLYbar",
+   "purpose": "bar",
+   "drm_desc": "Poly BAR for Seal Ring",
+   "calibre_name": "POLYbar",
+   "var": "POLYbar"
+  },
+  "43/1": {
+   "gds_layer": 43,
+   "gds_datatype": 1,
+   "name": "NPD",
+   "purpose": "drawing",
+   "drm_desc": "",
+   "calibre_name": "NPD",
+   "var": "NPD"
+  },
+  "52/1": {
+   "gds_layer": 52,
+   "gds_datatype": 1,
+   "name": "NP",
+   "purpose": "drawing",
+   "drm_desc": "S/D NP",
+   "calibre_name": "NPi",
+   "var": "NPi"
+  },
+  "53/1": {
+   "gds_layer": 53,
+   "gds_datatype": 1,
+   "name": "PP",
+   "purpose": "drawing",
+   "drm_desc": "S/D PP",
+   "calibre_name": "PPi",
+   "var": "PPi"
+  },
+  "54/1": {
+   "gds_layer": 54,
+   "gds_datatype": 1,
+   "name": "HRP",
+   "purpose": "drawing",
+   "drm_desc": "High resistor poly implant layer",
+   "calibre_name": "HRPi",
+   "var": "HRPi"
+  },
+  "55/1": {
+   "gds_layer": 55,
+   "gds_datatype": 1,
+   "name": "ESD",
+   "purpose": "drawing",
+   "drm_desc": "ESD Implant layer for I/O Buffer",
+   "calibre_name": "ESD1",
+   "var": "ESD1"
+  },
+  "71/1": {
+   "gds_layer": 71,
+   "gds_datatype": 1,
+   "name": "SAB",
+   "purpose": "drawing",
+   "drm_desc": "Salicide Block",
+   "calibre_name": "SABi",
+   "var": "SABi"
+  },
+  "72/1": {
+   "gds_layer": 72,
+   "gds_datatype": 1,
+   "name": "CT",
+   "purpose": "drawing",
+   "drm_desc": "Contact (Contact Metal1 and Poly/Diffusion)",
+   "calibre_name": "CTi",
+   "var": "CTi"
+  },
+  "72/5": {
+   "gds_layer": 72,
+   "gds_datatype": 5,
+   "name": "CTopcblk",
+   "purpose": "opcblk",
+   "drm_desc": "Contact OPC Block mask layer",
+   "calibre_name": "CTopcblk",
+   "var": "CTopcblk"
+  },
+  "72/7": {
+   "gds_layer": 72,
+   "gds_datatype": 7,
+   "name": "CTbar",
+   "purpose": "bar",
+   "drm_desc": "Contact BAR for seal ring",
+   "calibre_name": "CTbar",
+   "var": "CTbar"
+  },
+  "81/1": {
+   "gds_layer": 81,
+   "gds_datatype": 1,
+   "name": "MET1",
+   "purpose": "drawing",
+   "drm_desc": "1x Metal1",
+   "calibre_name": "MET1o",
+   "var": "MET1o"
+  },
+  "81/2": {
+   "gds_layer": 81,
+   "gds_datatype": 2,
+   "name": "MET1dm",
+   "purpose": "dm",
+   "drm_desc": "1x Metal1 dummy insert layer, for density check",
+   "calibre_name": "MET1dmi",
+   "var": "MET1dmi"
+  },
+  "81/3": {
+   "gds_layer": 81,
+   "gds_datatype": 3,
+   "name": "MET1dmb",
+   "purpose": "dmblk",
+   "drm_desc": "1x Metal1 dummy block layer",
+   "calibre_name": "MET1dmblk",
+   "var": "MET1dmblk"
+  },
+  "81/4": {
+   "gds_layer": 81,
+   "gds_datatype": 4,
+   "name": "MET1res",
+   "purpose": "res",
+   "drm_desc": "1x Metal1 resistor area marking layer",
+   "calibre_name": "MET1res",
+   "var": "MET1res"
+  },
+  "81/5": {
+   "gds_layer": 81,
+   "gds_datatype": 5,
+   "name": "MET1opcblk",
+   "purpose": "opcblk",
+   "drm_desc": "1x Metal1 OPC block layer",
+   "calibre_name": "MET1opcblk",
+   "var": "MET1opcblk"
+  },
+  "81/6": {
+   "gds_layer": 81,
+   "gds_datatype": 6,
+   "name": "MET1txt",
+   "purpose": "text",
+   "drm_desc": "1x Metal1 text layer",
+   "calibre_name": "MET1text",
+   "var": "MET1text"
+  },
+  "81/8": {
+   "gds_layer": 81,
+   "gds_datatype": 8,
+   "name": "MET1slot",
+   "purpose": "slot",
+   "drm_desc": "1x Metal1 Slot",
+   "calibre_name": "MET1sloti",
+   "var": "MET1sloti"
+  },
+  "81/9": {
+   "gds_layer": 81,
+   "gds_datatype": 9,
+   "name": "MET1slotblk",
+   "purpose": "slotblk",
+   "drm_desc": "1x Metal1 Slot Block",
+   "calibre_name": "MET1slotblk",
+   "var": "MET1slotblk"
+  },
+  "81/10": {
+   "gds_layer": 81,
+   "gds_datatype": 10,
+   "name": "MET1mom",
+   "purpose": "mom",
+   "drm_desc": "DRC Marking Layer for 1x Metal1 MOM Capacitance region,",
+   "calibre_name": "MET1mom",
+   "var": "MET1mom"
+  },
+  "82/1": {
+   "gds_layer": 82,
+   "gds_datatype": 1,
+   "name": "MET2",
+   "purpose": "drawing",
+   "drm_desc": "1x Metal2",
+   "calibre_name": "MET2o",
+   "var": "MET2o"
+  },
+  "82/2": {
+   "gds_layer": 82,
+   "gds_datatype": 2,
+   "name": "MET2dm",
+   "purpose": "dm",
+   "drm_desc": "1x Metal2 dummy insert layer, for density check",
+   "calibre_name": "MET2dmi",
+   "var": "MET2dmi"
+  },
+  "82/3": {
+   "gds_layer": 82,
+   "gds_datatype": 3,
+   "name": "MET2dmb",
+   "purpose": "dmblk",
+   "drm_desc": "1x Metal2 dummy block layer",
+   "calibre_name": "MET2dmblk",
+   "var": "MET2dmblk"
+  },
+  "82/4": {
+   "gds_layer": 82,
+   "gds_datatype": 4,
+   "name": "MET2res",
+   "purpose": "res",
+   "drm_desc": "1x Metal2 resistor area Marking Layer",
+   "calibre_name": "MET2res",
+   "var": "MET2res"
+  },
+  "82/5": {
+   "gds_layer": 82,
+   "gds_datatype": 5,
+   "name": "MET2opcblk",
+   "purpose": "opcblk",
+   "drm_desc": "1x Metal2 OPC block layer",
+   "calibre_name": "MET2opcblk",
+   "var": "MET2opcblk"
+  },
+  "82/6": {
+   "gds_layer": 82,
+   "gds_datatype": 6,
+   "name": "MET2txt",
+   "purpose": "text",
+   "drm_desc": "1x Metal2 text layer",
+   "calibre_name": "MET2text",
+   "var": "MET2text"
+  },
+  "82/8": {
+   "gds_layer": 82,
+   "gds_datatype": 8,
+   "name": "MET2slot",
+   "purpose": "slot",
+   "drm_desc": "1x Metal2 Slot",
+   "calibre_name": "MET2sloti",
+   "var": "MET2sloti"
+  },
+  "82/9": {
+   "gds_layer": 82,
+   "gds_datatype": 9,
+   "name": "MET2slotblk",
+   "purpose": "slotblk",
+   "drm_desc": "1x Metal2 Slot Block",
+   "calibre_name": "MET2slotblk",
+   "var": "MET2slotblk"
+  },
+  "82/10": {
+   "gds_layer": 82,
+   "gds_datatype": 10,
+   "name": "MET2mom",
+   "purpose": "mom",
+   "drm_desc": "DRC Marking Layer for 1x Metal2 MOM Capacitance region,",
+   "calibre_name": "MET2mom",
+   "var": "MET2mom"
+  },
+  "83/1": {
+   "gds_layer": 83,
+   "gds_datatype": 1,
+   "name": "MET3",
+   "purpose": "drawing",
+   "drm_desc": "1x Metal3",
+   "calibre_name": "MET3o",
+   "var": "MET3o"
+  },
+  "83/2": {
+   "gds_layer": 83,
+   "gds_datatype": 2,
+   "name": "MET3dm",
+   "purpose": "dm",
+   "drm_desc": "1x Metal3 dummy insert layer, for density check",
+   "calibre_name": "MET3dmi",
+   "var": "MET3dmi"
+  },
+  "83/3": {
+   "gds_layer": 83,
+   "gds_datatype": 3,
+   "name": "MET3dmb",
+   "purpose": "dmblk",
+   "drm_desc": "1x Metal3 dummy block layer",
+   "calibre_name": "MET3dmblk",
+   "var": "MET3dmblk"
+  },
+  "83/4": {
+   "gds_layer": 83,
+   "gds_datatype": 4,
+   "name": "MET3res",
+   "purpose": "res",
+   "drm_desc": "1x Metal3 resistor area Marking Layer",
+   "calibre_name": "MET3res",
+   "var": "MET3res"
+  },
+  "83/5": {
+   "gds_layer": 83,
+   "gds_datatype": 5,
+   "name": "MET3opcblk",
+   "purpose": "opcblk",
+   "drm_desc": "1x Metal3 OPC block layer",
+   "calibre_name": "MET3opcblk",
+   "var": "MET3opcblk"
+  },
+  "83/6": {
+   "gds_layer": 83,
+   "gds_datatype": 6,
+   "name": "MET3txt",
+   "purpose": "text",
+   "drm_desc": "1x Metal3 text layer",
+   "calibre_name": "MET3text",
+   "var": "MET3text"
+  },
+  "83/8": {
+   "gds_layer": 83,
+   "gds_datatype": 8,
+   "name": "MET3slot",
+   "purpose": "slot",
+   "drm_desc": "1x Metal3 Slot",
+   "calibre_name": "MET3sloti",
+   "var": "MET3sloti"
+  },
+  "83/9": {
+   "gds_layer": 83,
+   "gds_datatype": 9,
+   "name": "MET3slotblk",
+   "purpose": "slotblk",
+   "drm_desc": "1x Metal3 Slot Block",
+   "calibre_name": "MET3slotblk",
+   "var": "MET3slotblk"
+  },
+  "83/10": {
+   "gds_layer": 83,
+   "gds_datatype": 10,
+   "name": "MET3mom",
+   "purpose": "mom",
+   "drm_desc": "DRC Marking Layer for 1x Metal3 MOM Capacitance region,",
+   "calibre_name": "MET3mom",
+   "var": "MET3mom"
+  },
+  "84/1": {
+   "gds_layer": 84,
+   "gds_datatype": 1,
+   "name": "MET4",
+   "purpose": "drawing",
+   "drm_desc": "1x Metal4",
+   "calibre_name": "MET4o",
+   "var": "MET4o"
+  },
+  "84/2": {
+   "gds_layer": 84,
+   "gds_datatype": 2,
+   "name": "MET4dm",
+   "purpose": "dm",
+   "drm_desc": "1x Metal4 dummy insert layer, for density check",
+   "calibre_name": "MET4dmi",
+   "var": "MET4dmi"
+  },
+  "84/3": {
+   "gds_layer": 84,
+   "gds_datatype": 3,
+   "name": "MET4dmb",
+   "purpose": "dmblk",
+   "drm_desc": "1x Metal4 dummy block layer",
+   "calibre_name": "MET4dmblk",
+   "var": "MET4dmblk"
+  },
+  "84/4": {
+   "gds_layer": 84,
+   "gds_datatype": 4,
+   "name": "MET4res",
+   "purpose": "res",
+   "drm_desc": "1x Metal4 resistor area Marking Layer",
+   "calibre_name": "MET4res",
+   "var": "MET4res"
+  },
+  "84/5": {
+   "gds_layer": 84,
+   "gds_datatype": 5,
+   "name": "MET4opcblk",
+   "purpose": "opcblk",
+   "drm_desc": "1x Metal4 OPC block layer",
+   "calibre_name": "MET4opcblk",
+   "var": "MET4opcblk"
+  },
+  "84/6": {
+   "gds_layer": 84,
+   "gds_datatype": 6,
+   "name": "MET4txt",
+   "purpose": "text",
+   "drm_desc": "1x Metal4 text layer",
+   "calibre_name": "MET4text",
+   "var": "MET4text"
+  },
+  "84/8": {
+   "gds_layer": 84,
+   "gds_datatype": 8,
+   "name": "MET4slot",
+   "purpose": "slot",
+   "drm_desc": "1x Metal4 Slot",
+   "calibre_name": "MET4sloti",
+   "var": "MET4sloti"
+  },
+  "84/9": {
+   "gds_layer": 84,
+   "gds_datatype": 9,
+   "name": "MET4slotblk",
+   "purpose": "slotblk",
+   "drm_desc": "1x Metal4 Slot Block",
+   "calibre_name": "MET4slotblk",
+   "var": "MET4slotblk"
+  },
+  "84/10": {
+   "gds_layer": 84,
+   "gds_datatype": 10,
+   "name": "MET4mom",
+   "purpose": "mom",
+   "drm_desc": "DRC Marking Layer for 1x Metal4 MOM Capacitance region,",
+   "calibre_name": "MET4mom",
+   "var": "MET4mom"
+  },
+  "85/1": {
+   "gds_layer": 85,
+   "gds_datatype": 1,
+   "name": "MET5",
+   "purpose": "drawing",
+   "drm_desc": "1x Metal5",
+   "calibre_name": "MET5o",
+   "var": "MET5o"
+  },
+  "85/2": {
+   "gds_layer": 85,
+   "gds_datatype": 2,
+   "name": "MET5dm",
+   "purpose": "dm",
+   "drm_desc": "1x Metal5 dummy insert layer, for density check",
+   "calibre_name": "MET5dmi",
+   "var": "MET5dmi"
+  },
+  "85/3": {
+   "gds_layer": 85,
+   "gds_datatype": 3,
+   "name": "MET5dmb",
+   "purpose": "dmblk",
+   "drm_desc": "1x Metal5 dummy block layer",
+   "calibre_name": "MET5dmblk",
+   "var": "MET5dmblk"
+  },
+  "85/4": {
+   "gds_layer": 85,
+   "gds_datatype": 4,
+   "name": "MET5res",
+   "purpose": "res",
+   "drm_desc": "1x Metal5 resistor area Marking Layer",
+   "calibre_name": "MET5res",
+   "var": "MET5res"
+  },
+  "85/5": {
+   "gds_layer": 85,
+   "gds_datatype": 5,
+   "name": "MET5opcblk",
+   "purpose": "opcblk",
+   "drm_desc": "1x Metal5 OPC block layer",
+   "calibre_name": "MET5opcblk",
+   "var": "MET5opcblk"
+  },
+  "85/6": {
+   "gds_layer": 85,
+   "gds_datatype": 6,
+   "name": "MET5txt",
+   "purpose": "text",
+   "drm_desc": "1x Metal5 text layer",
+   "calibre_name": "MET5text",
+   "var": "MET5text"
+  },
+  "85/8": {
+   "gds_layer": 85,
+   "gds_datatype": 8,
+   "name": "MET5slot",
+   "purpose": "slot",
+   "drm_desc": "1x Metal5 Slot",
+   "calibre_name": "MET5sloti",
+   "var": "MET5sloti"
+  },
+  "85/9": {
+   "gds_layer": 85,
+   "gds_datatype": 9,
+   "name": "MET5slotblk",
+   "purpose": "slotblk",
+   "drm_desc": "1x Metal5 Slot Block",
+   "calibre_name": "MET5slotblk",
+   "var": "MET5slotblk"
+  },
+  "85/10": {
+   "gds_layer": 85,
+   "gds_datatype": 10,
+   "name": "MET5mom",
+   "purpose": "mom",
+   "drm_desc": "DRC Marking Layer for 1x Metal5 MOM Capacitance region,",
+   "calibre_name": "MET5mom",
+   "var": "MET5mom"
+  },
+  "86/1": {
+   "gds_layer": 86,
+   "gds_datatype": 1,
+   "name": "MET6",
+   "purpose": "drawing",
+   "drm_desc": "1x Metal6",
+   "calibre_name": "MET6o",
+   "var": "MET6o"
+  },
+  "86/2": {
+   "gds_layer": 86,
+   "gds_datatype": 2,
+   "name": "MET6dm",
+   "purpose": "dm",
+   "drm_desc": "1x Metal6 dummy insert layer, for density check",
+   "calibre_name": "MET6dmi",
+   "var": "MET6dmi"
+  },
+  "86/3": {
+   "gds_layer": 86,
+   "gds_datatype": 3,
+   "name": "MET6dmb",
+   "purpose": "dmblk",
+   "drm_desc": "1x Metal6 dummy block layer",
+   "calibre_name": "MET6dmblk",
+   "var": "MET6dmblk"
+  },
+  "86/4": {
+   "gds_layer": 86,
+   "gds_datatype": 4,
+   "name": "MET6res",
+   "purpose": "res",
+   "drm_desc": "1x Metal6 resistor area Marking Layer",
+   "calibre_name": "MET6res",
+   "var": "MET6res"
+  },
+  "86/5": {
+   "gds_layer": 86,
+   "gds_datatype": 5,
+   "name": "MET6opcblk",
+   "purpose": "opcblk",
+   "drm_desc": "1x Metal6 OPC block layer",
+   "calibre_name": "MET6opcblk",
+   "var": "MET6opcblk"
+  },
+  "86/6": {
+   "gds_layer": 86,
+   "gds_datatype": 6,
+   "name": "MET6txt",
+   "purpose": "text",
+   "drm_desc": "1x Metal6 text layer",
+   "calibre_name": "MET6text",
+   "var": "MET6text"
+  },
+  "86/8": {
+   "gds_layer": 86,
+   "gds_datatype": 8,
+   "name": "MET6slot",
+   "purpose": "slot",
+   "drm_desc": "1x Metal6 Slot",
+   "calibre_name": "MET6sloti",
+   "var": "MET6sloti"
+  },
+  "86/9": {
+   "gds_layer": 86,
+   "gds_datatype": 9,
+   "name": "MET6slotblk",
+   "purpose": "slotblk",
+   "drm_desc": "1x Metal6 Slot Block",
+   "calibre_name": "MET6slotblk",
+   "var": "MET6slotblk"
+  },
+  "86/10": {
+   "gds_layer": 86,
+   "gds_datatype": 10,
+   "name": "MET6mom",
+   "purpose": "mom",
+   "drm_desc": "DRC Marking Layer for 1x Metal6 MOM Capacitance region,",
+   "calibre_name": "MET6mom",
+   "var": "MET6mom"
+  },
+  "87/1": {
+   "gds_layer": 87,
+   "gds_datatype": 1,
+   "name": "MET7",
+   "purpose": "drawing",
+   "drm_desc": "1x Metal7",
+   "calibre_name": "MET7o",
+   "var": "MET7o"
+  },
+  "87/2": {
+   "gds_layer": 87,
+   "gds_datatype": 2,
+   "name": "MET7dm",
+   "purpose": "dm",
+   "drm_desc": "1x Metal7 dummy insert layer, for density check",
+   "calibre_name": "MET7dmi",
+   "var": "MET7dmi"
+  },
+  "87/3": {
+   "gds_layer": 87,
+   "gds_datatype": 3,
+   "name": "MET7dmb",
+   "purpose": "dmblk",
+   "drm_desc": "1x Metal7 dummy block layer",
+   "calibre_name": "MET7dmblk",
+   "var": "MET7dmblk"
+  },
+  "87/4": {
+   "gds_layer": 87,
+   "gds_datatype": 4,
+   "name": "MET7res",
+   "purpose": "res",
+   "drm_desc": "1x Metal7 resistor area Marking Layer",
+   "calibre_name": "MET7res",
+   "var": "MET7res"
+  },
+  "87/5": {
+   "gds_layer": 87,
+   "gds_datatype": 5,
+   "name": "MET7opcblk",
+   "purpose": "opcblk",
+   "drm_desc": "1x Metal7 OPC block layer",
+   "calibre_name": "MET7opcblk",
+   "var": "MET7opcblk"
+  },
+  "87/6": {
+   "gds_layer": 87,
+   "gds_datatype": 6,
+   "name": "MET7txt",
+   "purpose": "text",
+   "drm_desc": "1x Metal7 text layer",
+   "calibre_name": "MET7text",
+   "var": "MET7text"
+  },
+  "87/8": {
+   "gds_layer": 87,
+   "gds_datatype": 8,
+   "name": "MET7slot",
+   "purpose": "slot",
+   "drm_desc": "1x Metal7 Slot",
+   "calibre_name": "MET7sloti",
+   "var": "MET7sloti"
+  },
+  "87/9": {
+   "gds_layer": 87,
+   "gds_datatype": 9,
+   "name": "MET7slotblk",
+   "purpose": "slotblk",
+   "drm_desc": "1x Metal7 Slot Block",
+   "calibre_name": "MET7slotblk",
+   "var": "MET7slotblk"
+  },
+  "87/10": {
+   "gds_layer": 87,
+   "gds_datatype": 10,
+   "name": "MET7mom",
+   "purpose": "mom",
+   "drm_desc": "DRC Marking Layer for 1x Metal7 MOM Capacitance region,",
+   "calibre_name": "MET7mom",
+   "var": "MET7mom"
+  },
+  "88/1": {
+   "gds_layer": 88,
+   "gds_datatype": 1,
+   "name": "MET8",
+   "purpose": "drawing",
+   "drm_desc": "1x Metal8",
+   "calibre_name": "MET8o",
+   "var": "MET8o"
+  },
+  "88/2": {
+   "gds_layer": 88,
+   "gds_datatype": 2,
+   "name": "MET8dm",
+   "purpose": "dm",
+   "drm_desc": "1x Metal8 dummy insert layer, for density check",
+   "calibre_name": "MET8dmi",
+   "var": "MET8dmi"
+  },
+  "88/3": {
+   "gds_layer": 88,
+   "gds_datatype": 3,
+   "name": "MET8dmb",
+   "purpose": "dmblk",
+   "drm_desc": "1x Metal8 dummy block layer",
+   "calibre_name": "MET8dmblk",
+   "var": "MET8dmblk"
+  },
+  "88/4": {
+   "gds_layer": 88,
+   "gds_datatype": 4,
+   "name": "MET8res",
+   "purpose": "res",
+   "drm_desc": "1x Metal8 resistor area Marking Layer",
+   "calibre_name": "MET8res",
+   "var": "MET8res"
+  },
+  "88/5": {
+   "gds_layer": 88,
+   "gds_datatype": 5,
+   "name": "MET8opcblk",
+   "purpose": "opcblk",
+   "drm_desc": "1x Metal8 OPC block layer",
+   "calibre_name": "MET8opcblk",
+   "var": "MET8opcblk"
+  },
+  "88/6": {
+   "gds_layer": 88,
+   "gds_datatype": 6,
+   "name": "MET8txt",
+   "purpose": "text",
+   "drm_desc": "1x Metal8 text layer",
+   "calibre_name": "MET8text",
+   "var": "MET8text"
+  },
+  "88/8": {
+   "gds_layer": 88,
+   "gds_datatype": 8,
+   "name": "MET8slot",
+   "purpose": "slot",
+   "drm_desc": "1x Metal8 Slot",
+   "calibre_name": "MET8sloti",
+   "var": "MET8sloti"
+  },
+  "88/9": {
+   "gds_layer": 88,
+   "gds_datatype": 9,
+   "name": "MET8slotblk",
+   "purpose": "slotblk",
+   "drm_desc": "1x Metal8 Slot Block",
+   "calibre_name": "MET8slotblk",
+   "var": "MET8slotblk"
+  },
+  "88/10": {
+   "gds_layer": 88,
+   "gds_datatype": 10,
+   "name": "MET8mom",
+   "purpose": "mom",
+   "drm_desc": "DRC Marking Layer for 1x Metal8 MOM Capacitance region,",
+   "calibre_name": "MET8mom",
+   "var": "MET8mom"
+  },
+  "91/1": {
+   "gds_layer": 91,
+   "gds_datatype": 1,
+   "name": "VIA1",
+   "purpose": "drawing",
+   "drm_desc": "1x Via1",
+   "calibre_name": "VIA1i",
+   "var": "VIA1i"
+  },
+  "91/7": {
+   "gds_layer": 91,
+   "gds_datatype": 7,
+   "name": "VIA1bar",
+   "purpose": "bar",
+   "drm_desc": "1x Via1 BAR for Seal Ring",
+   "calibre_name": "VIA1bar",
+   "var": "VIA1bar"
+  },
+  "92/1": {
+   "gds_layer": 92,
+   "gds_datatype": 1,
+   "name": "VIA2",
+   "purpose": "drawing",
+   "drm_desc": "1x Via2",
+   "calibre_name": "VIA2i",
+   "var": "VIA2i"
+  },
+  "92/7": {
+   "gds_layer": 92,
+   "gds_datatype": 7,
+   "name": "VIA2bar",
+   "purpose": "bar",
+   "drm_desc": "1x Via2 BAR for Seal Ring",
+   "calibre_name": "VIA2bar",
+   "var": "VIA2bar"
+  },
+  "93/1": {
+   "gds_layer": 93,
+   "gds_datatype": 1,
+   "name": "VIA3",
+   "purpose": "drawing",
+   "drm_desc": "1x Via3",
+   "calibre_name": "VIA3i",
+   "var": "VIA3i"
+  },
+  "93/7": {
+   "gds_layer": 93,
+   "gds_datatype": 7,
+   "name": "VIA3bar",
+   "purpose": "bar",
+   "drm_desc": "1x Via3 BAR for Seal Ring",
+   "calibre_name": "VIA3bar",
+   "var": "VIA3bar"
+  },
+  "94/1": {
+   "gds_layer": 94,
+   "gds_datatype": 1,
+   "name": "VIA4",
+   "purpose": "drawing",
+   "drm_desc": "1x Via4",
+   "calibre_name": "VIA4i",
+   "var": "VIA4i"
+  },
+  "94/7": {
+   "gds_layer": 94,
+   "gds_datatype": 7,
+   "name": "VIA4bar",
+   "purpose": "bar",
+   "drm_desc": "1x Via4 BAR for Seal Ring",
+   "calibre_name": "VIA4bar",
+   "var": "VIA4bar"
+  },
+  "95/1": {
+   "gds_layer": 95,
+   "gds_datatype": 1,
+   "name": "VIA5",
+   "purpose": "drawing",
+   "drm_desc": "1x Via5",
+   "calibre_name": "VIA5i",
+   "var": "VIA5i"
+  },
+  "95/7": {
+   "gds_layer": 95,
+   "gds_datatype": 7,
+   "name": "VIA5bar",
+   "purpose": "bar",
+   "drm_desc": "1x Via5 BAR for Seal Ring",
+   "calibre_name": "VIA5bar",
+   "var": "VIA5bar"
+  },
+  "96/1": {
+   "gds_layer": 96,
+   "gds_datatype": 1,
+   "name": "VIA6",
+   "purpose": "drawing",
+   "drm_desc": "1x Via6",
+   "calibre_name": "VIA6i",
+   "var": "VIA6i"
+  },
+  "96/7": {
+   "gds_layer": 96,
+   "gds_datatype": 7,
+   "name": "VIA6bar",
+   "purpose": "bar",
+   "drm_desc": "1x Via6 BAR for Seal Ring",
+   "calibre_name": "VIA6bar",
+   "var": "VIA6bar"
+  },
+  "97/1": {
+   "gds_layer": 97,
+   "gds_datatype": 1,
+   "name": "VIA7",
+   "purpose": "drawing",
+   "drm_desc": "1x Via7",
+   "calibre_name": "VIA7i",
+   "var": "VIA7i"
+  },
+  "97/7": {
+   "gds_layer": 97,
+   "gds_datatype": 7,
+   "name": "VIA7bar",
+   "purpose": "bar",
+   "drm_desc": "1x Via7 BAR for Seal Ring",
+   "calibre_name": "VIA7bar",
+   "var": "VIA7bar"
+  },
+  "100/1": {
+   "gds_layer": 100,
+   "gds_datatype": 1,
+   "name": "T2M1",
+   "purpose": "drawing",
+   "drm_desc": "2x Metal1",
+   "calibre_name": "T2M1o",
+   "var": "T2M1o"
+  },
+  "100/2": {
+   "gds_layer": 100,
+   "gds_datatype": 2,
+   "name": "T2M1dm",
+   "purpose": "dm",
+   "drm_desc": "2x Metal1 dummy insert layer, for density check",
+   "calibre_name": "T2M1dmi",
+   "var": "T2M1dmi"
+  },
+  "100/3": {
+   "gds_layer": 100,
+   "gds_datatype": 3,
+   "name": "T2M1dmb",
+   "purpose": "dmblk",
+   "drm_desc": "2x Metal1 dummy block layer",
+   "calibre_name": "T2M1dmblk",
+   "var": "T2M1dmblk"
+  },
+  "100/4": {
+   "gds_layer": 100,
+   "gds_datatype": 4,
+   "name": "T2M1res",
+   "purpose": "res",
+   "drm_desc": "2x Metal1 Resistor Area marking Layer",
+   "calibre_name": "T2M1res",
+   "var": "T2M1res"
+  },
+  "100/5": {
+   "gds_layer": 100,
+   "gds_datatype": 5,
+   "name": "T2M1opcblk",
+   "purpose": "opcblk",
+   "drm_desc": "2x Metal1 OPC block layer",
+   "calibre_name": "T2M1opcblk",
+   "var": "T2M1opcblk"
+  },
+  "100/6": {
+   "gds_layer": 100,
+   "gds_datatype": 6,
+   "name": "T2M1txt",
+   "purpose": "text",
+   "drm_desc": "2x Metal1 text layer",
+   "calibre_name": "T2M1text",
+   "var": "T2M1text"
+  },
+  "100/8": {
+   "gds_layer": 100,
+   "gds_datatype": 8,
+   "name": "T2M1slot",
+   "purpose": "slot",
+   "drm_desc": "2x Metal1 Slot",
+   "calibre_name": "T2M1sloti",
+   "var": "T2M1sloti"
+  },
+  "100/9": {
+   "gds_layer": 100,
+   "gds_datatype": 9,
+   "name": "T2M1slotblk",
+   "purpose": "slotblk",
+   "drm_desc": "2x Metal1 Slot Block",
+   "calibre_name": "T2M1slotblk",
+   "var": "T2M1slotblk"
+  },
+  "101/1": {
+   "gds_layer": 101,
+   "gds_datatype": 1,
+   "name": "T2M2",
+   "purpose": "drawing",
+   "drm_desc": "2x Metal2",
+   "calibre_name": "T2M2o",
+   "var": "T2M2o"
+  },
+  "101/2": {
+   "gds_layer": 101,
+   "gds_datatype": 2,
+   "name": "T2M2dm",
+   "purpose": "dm",
+   "drm_desc": "2x Metal2 dummy insert layer, for density check",
+   "calibre_name": "T2M2dmi",
+   "var": "T2M2dmi"
+  },
+  "101/3": {
+   "gds_layer": 101,
+   "gds_datatype": 3,
+   "name": "T2M2dmb",
+   "purpose": "dmblk",
+   "drm_desc": "2x Metal2 dummy block layer",
+   "calibre_name": "T2M2dmblk",
+   "var": "T2M2dmblk"
+  },
+  "101/4": {
+   "gds_layer": 101,
+   "gds_datatype": 4,
+   "name": "T2M2res",
+   "purpose": "res",
+   "drm_desc": "2x Metal2 Resistor Area marking Layer",
+   "calibre_name": "T2M2res",
+   "var": "T2M2res"
+  },
+  "101/5": {
+   "gds_layer": 101,
+   "gds_datatype": 5,
+   "name": "T2M2opcblk",
+   "purpose": "opcblk",
+   "drm_desc": "2x Metal2 OPC block layer",
+   "calibre_name": "T2M2opcblk",
+   "var": "T2M2opcblk"
+  },
+  "101/6": {
+   "gds_layer": 101,
+   "gds_datatype": 6,
+   "name": "T2M2txt",
+   "purpose": "text",
+   "drm_desc": "2x Metal2 text layer",
+   "calibre_name": "T2M2text",
+   "var": "T2M2text"
+  },
+  "101/8": {
+   "gds_layer": 101,
+   "gds_datatype": 8,
+   "name": "T2M2slot",
+   "purpose": "slot",
+   "drm_desc": "2x Metal2 Slot",
+   "calibre_name": "T2M2sloti",
+   "var": "T2M2sloti"
+  },
+  "101/9": {
+   "gds_layer": 101,
+   "gds_datatype": 9,
+   "name": "T2M2slotblk",
+   "purpose": "slotblk",
+   "drm_desc": "2x Metal2 Slot Block",
+   "calibre_name": "T2M2slotblk",
+   "var": "T2M2slotblk"
+  },
+  "102/1": {
+   "gds_layer": 102,
+   "gds_datatype": 1,
+   "name": "T4M1",
+   "purpose": "drawing",
+   "drm_desc": "4x Metal1",
+   "calibre_name": "T4M1o",
+   "var": "T4M1o"
+  },
+  "102/2": {
+   "gds_layer": 102,
+   "gds_datatype": 2,
+   "name": "T4M1dm",
+   "purpose": "dm",
+   "drm_desc": "4x Metal1 dummy insert layer, for density check",
+   "calibre_name": "T4M1dmi",
+   "var": "T4M1dmi"
+  },
+  "102/3": {
+   "gds_layer": 102,
+   "gds_datatype": 3,
+   "name": "T4M1dmb",
+   "purpose": "dmblk",
+   "drm_desc": "4x Metal1 dummy block layer",
+   "calibre_name": "T4M1dmblk",
+   "var": "T4M1dmblk"
+  },
+  "102/4": {
+   "gds_layer": 102,
+   "gds_datatype": 4,
+   "name": "T4M1res",
+   "purpose": "res",
+   "drm_desc": "4x Metal1 Resistor Area marking Layer",
+   "calibre_name": "T4M1res",
+   "var": "T4M1res"
+  },
+  "102/5": {
+   "gds_layer": 102,
+   "gds_datatype": 5,
+   "name": "T4M1opcblk",
+   "purpose": "opcblk",
+   "drm_desc": "4x Metal1 OPC block layer",
+   "calibre_name": "T4M1opcblk",
+   "var": "T4M1opcblk"
+  },
+  "102/6": {
+   "gds_layer": 102,
+   "gds_datatype": 6,
+   "name": "T4M1txt",
+   "purpose": "text",
+   "drm_desc": "4x Metal1 text layer",
+   "calibre_name": "T4M1text",
+   "var": "T4M1text"
+  },
+  "102/8": {
+   "gds_layer": 102,
+   "gds_datatype": 8,
+   "name": "T4M1slot",
+   "purpose": "slot",
+   "drm_desc": "4x Metal1 Slot",
+   "calibre_name": "T4M1sloti",
+   "var": "T4M1sloti"
+  },
+  "102/9": {
+   "gds_layer": 102,
+   "gds_datatype": 9,
+   "name": "T4M1slotblk",
+   "purpose": "slotblk",
+   "drm_desc": "4x Metal1 Slot Block",
+   "calibre_name": "T4M1slotblk",
+   "var": "T4M1slotblk"
+  },
+  "103/1": {
+   "gds_layer": 103,
+   "gds_datatype": 1,
+   "name": "T4M2",
+   "purpose": "drawing",
+   "drm_desc": "4x Metal2",
+   "calibre_name": "T4M2o",
+   "var": "T4M2o"
+  },
+  "103/2": {
+   "gds_layer": 103,
+   "gds_datatype": 2,
+   "name": "T4M2dm",
+   "purpose": "dm",
+   "drm_desc": "4x Metal2 dummy insert layer, for density check",
+   "calibre_name": "T4M2dmi",
+   "var": "T4M2dmi"
+  },
+  "103/3": {
+   "gds_layer": 103,
+   "gds_datatype": 3,
+   "name": "T4M2dmb",
+   "purpose": "dmblk",
+   "drm_desc": "4x Metal2 dummy block layer",
+   "calibre_name": "T4M2dmblk",
+   "var": "T4M2dmblk"
+  },
+  "103/4": {
+   "gds_layer": 103,
+   "gds_datatype": 4,
+   "name": "T4M2res",
+   "purpose": "res",
+   "drm_desc": "4x Metal2 Resistor Area marking Layer",
+   "calibre_name": "T4M2res",
+   "var": "T4M2res"
+  },
+  "103/5": {
+   "gds_layer": 103,
+   "gds_datatype": 5,
+   "name": "T4M2opcblk",
+   "purpose": "opcblk",
+   "drm_desc": "4x Metal2 OPC block layer",
+   "calibre_name": "T4M2opcblk",
+   "var": "T4M2opcblk"
+  },
+  "103/6": {
+   "gds_layer": 103,
+   "gds_datatype": 6,
+   "name": "T4M2txt",
+   "purpose": "text",
+   "drm_desc": "4x Metal2 text layer",
+   "calibre_name": "T4M2text",
+   "var": "T4M2text"
+  },
+  "103/8": {
+   "gds_layer": 103,
+   "gds_datatype": 8,
+   "name": "T4M2slot",
+   "purpose": "slot",
+   "drm_desc": "4x Metal2 Slot",
+   "calibre_name": "T4M2sloti",
+   "var": "T4M2sloti"
+  },
+  "103/9": {
+   "gds_layer": 103,
+   "gds_datatype": 9,
+   "name": "T4M2slotblk",
+   "purpose": "slotblk",
+   "drm_desc": "4x Metal2 Slot Block",
+   "calibre_name": "T4M2slotblk",
+   "var": "T4M2slotblk"
+  },
+  "104/1": {
+   "gds_layer": 104,
+   "gds_datatype": 1,
+   "name": "T8M1",
+   "purpose": "drawing",
+   "drm_desc": "8x Metal1",
+   "calibre_name": "T8M1o",
+   "var": "T8M1o"
+  },
+  "104/2": {
+   "gds_layer": 104,
+   "gds_datatype": 2,
+   "name": "T8M1dm",
+   "purpose": "dm",
+   "drm_desc": "8x Metal1 dummy insert layer, for density check",
+   "calibre_name": "T8M1dmi",
+   "var": "T8M1dmi"
+  },
+  "104/3": {
+   "gds_layer": 104,
+   "gds_datatype": 3,
+   "name": "T8M1dmb",
+   "purpose": "dmblk",
+   "drm_desc": "8x Metal1 dummy block layer",
+   "calibre_name": "T8M1dmblk",
+   "var": "T8M1dmblk"
+  },
+  "104/4": {
+   "gds_layer": 104,
+   "gds_datatype": 4,
+   "name": "T8M1res",
+   "purpose": "res",
+   "drm_desc": "8x Metal1 Resistor Area marking Layer",
+   "calibre_name": "T8M1res",
+   "var": "T8M1res"
+  },
+  "104/5": {
+   "gds_layer": 104,
+   "gds_datatype": 5,
+   "name": "T8M1opcblk",
+   "purpose": "opcblk",
+   "drm_desc": "8x Metal1 OPC block layer",
+   "calibre_name": "T8M1opcblk",
+   "var": "T8M1opcblk"
+  },
+  "104/6": {
+   "gds_layer": 104,
+   "gds_datatype": 6,
+   "name": "T8M1txt",
+   "purpose": "text",
+   "drm_desc": "8x Metal1 text layer",
+   "calibre_name": "T8M1text",
+   "var": "T8M1text"
+  },
+  "104/8": {
+   "gds_layer": 104,
+   "gds_datatype": 8,
+   "name": "T8M1slot",
+   "purpose": "slot",
+   "drm_desc": "8x Metal1 Slot",
+   "calibre_name": "T8M1sloti",
+   "var": "T8M1sloti"
+  },
+  "104/9": {
+   "gds_layer": 104,
+   "gds_datatype": 9,
+   "name": "T8M1slotblk",
+   "purpose": "slotblk",
+   "drm_desc": "8x Metal1 Slot Block",
+   "calibre_name": "T8M1slotblk",
+   "var": "T8M1slotblk"
+  },
+  "105/1": {
+   "gds_layer": 105,
+   "gds_datatype": 1,
+   "name": "T8M2",
+   "purpose": "drawing",
+   "drm_desc": "8x Metal2",
+   "calibre_name": "T8M2o",
+   "var": "T8M2o"
+  },
+  "105/2": {
+   "gds_layer": 105,
+   "gds_datatype": 2,
+   "name": "T8M2dm",
+   "purpose": "dm",
+   "drm_desc": "8x Metal2 dummy insert layer, for density check",
+   "calibre_name": "T8M2dmi",
+   "var": "T8M2dmi"
+  },
+  "105/3": {
+   "gds_layer": 105,
+   "gds_datatype": 3,
+   "name": "T8M2dmb",
+   "purpose": "dmblk",
+   "drm_desc": "8x Metal2 dummy block layer",
+   "calibre_name": "T8M2dmblk",
+   "var": "T8M2dmblk"
+  },
+  "105/4": {
+   "gds_layer": 105,
+   "gds_datatype": 4,
+   "name": "T8M2res",
+   "purpose": "res",
+   "drm_desc": "8x Metal2 Resistor Area marking Layer",
+   "calibre_name": "T8M2res",
+   "var": "T8M2res"
+  },
+  "105/5": {
+   "gds_layer": 105,
+   "gds_datatype": 5,
+   "name": "T8M2opcblk",
+   "purpose": "opcblk",
+   "drm_desc": "8x Metal2 OPC block layer",
+   "calibre_name": "T8M2opcblk",
+   "var": "T8M2opcblk"
+  },
+  "105/6": {
+   "gds_layer": 105,
+   "gds_datatype": 6,
+   "name": "T8M2txt",
+   "purpose": "text",
+   "drm_desc": "8x Metal2 text layer",
+   "calibre_name": "T8M2text",
+   "var": "T8M2text"
+  },
+  "105/8": {
+   "gds_layer": 105,
+   "gds_datatype": 8,
+   "name": "T8M2slot",
+   "purpose": "slot",
+   "drm_desc": "8x Metal2 Slot",
+   "calibre_name": "T8M2sloti",
+   "var": "T8M2sloti"
+  },
+  "105/9": {
+   "gds_layer": 105,
+   "gds_datatype": 9,
+   "name": "T8M2slotblk",
+   "purpose": "slotblk",
+   "drm_desc": "8x Metal2 Slot Block",
+   "calibre_name": "T8M2slotblk",
+   "var": "T8M2slotblk"
+  },
+  "110/1": {
+   "gds_layer": 110,
+   "gds_datatype": 1,
+   "name": "T2V1",
+   "purpose": "drawing",
+   "drm_desc": "2x Via1",
+   "calibre_name": "T2V1i",
+   "var": "T2V1i"
+  },
+  "110/7": {
+   "gds_layer": 110,
+   "gds_datatype": 7,
+   "name": "T2V1bar",
+   "purpose": "bar",
+   "drm_desc": "2x Via1 BAR for Seal Ring",
+   "calibre_name": "T2V1bar",
+   "var": "T2V1bar"
+  },
+  "111/1": {
+   "gds_layer": 111,
+   "gds_datatype": 1,
+   "name": "T2V2",
+   "purpose": "drawing",
+   "drm_desc": "2x Via2",
+   "calibre_name": "T2V2i",
+   "var": "T2V2i"
+  },
+  "111/7": {
+   "gds_layer": 111,
+   "gds_datatype": 7,
+   "name": "T2V2bar",
+   "purpose": "bar",
+   "drm_desc": "2x Via2 BAR for Seal Ring",
+   "calibre_name": "T2V2bar",
+   "var": "T2V2bar"
+  },
+  "112/1": {
+   "gds_layer": 112,
+   "gds_datatype": 1,
+   "name": "T4V1",
+   "purpose": "drawing",
+   "drm_desc": "4x Via1",
+   "calibre_name": "T4V1i",
+   "var": "T4V1i"
+  },
+  "112/7": {
+   "gds_layer": 112,
+   "gds_datatype": 7,
+   "name": "T4V1bar",
+   "purpose": "bar",
+   "drm_desc": "4x Via1 BAR for Seal Ring",
+   "calibre_name": "T4V1bar",
+   "var": "T4V1bar"
+  },
+  "113/1": {
+   "gds_layer": 113,
+   "gds_datatype": 1,
+   "name": "T4V2",
+   "purpose": "drawing",
+   "drm_desc": "4x Via2",
+   "calibre_name": "T4V2i",
+   "var": "T4V2i"
+  },
+  "113/7": {
+   "gds_layer": 113,
+   "gds_datatype": 7,
+   "name": "T4V2bar",
+   "purpose": "bar",
+   "drm_desc": "4x Via2 BAR for Seal Ring",
+   "calibre_name": "T4V2bar",
+   "var": "T4V2bar"
+  },
+  "114/1": {
+   "gds_layer": 114,
+   "gds_datatype": 1,
+   "name": "T8V1",
+   "purpose": "drawing",
+   "drm_desc": "8x Via1",
+   "calibre_name": "T8V1i",
+   "var": "T8V1i"
+  },
+  "114/7": {
+   "gds_layer": 114,
+   "gds_datatype": 7,
+   "name": "T8V1bar",
+   "purpose": "bar",
+   "drm_desc": "8x Via1 BAR for Seal Ring",
+   "calibre_name": "T8V1bar",
+   "var": "T8V1bar"
+  },
+  "115/1": {
+   "gds_layer": 115,
+   "gds_datatype": 1,
+   "name": "T8V2",
+   "purpose": "drawing",
+   "drm_desc": "8x Via2",
+   "calibre_name": "T8V2i",
+   "var": "T8V2i"
+  },
+  "115/7": {
+   "gds_layer": 115,
+   "gds_datatype": 7,
+   "name": "T8V2",
+   "purpose": "bar",
+   "drm_desc": "",
+   "calibre_name": "T8V2bar",
+   "var": "T8V2bar"
+  },
+  "115/13": {
+   "gds_layer": 115,
+   "gds_datatype": 13,
+   "name": "T8V2bar",
+   "purpose": "drawing",
+   "drm_desc": "8x Via2 BAR for Seal Ring",
+   "calibre_name": null,
+   "var": "T8V2bar_drawing"
+  },
+  "120/1": {
+   "gds_layer": 120,
+   "gds_datatype": 1,
+   "name": "RV",
+   "purpose": "drawing",
+   "drm_desc": "RDL via",
+   "calibre_name": "RV",
+   "var": "RV"
+  },
+  "121/1": {
+   "gds_layer": 121,
+   "gds_datatype": 1,
+   "name": "CB",
+   "purpose": "drawing",
+   "drm_desc": "Passivation 1 Open Window for bonding pad",
+   "calibre_name": "CBi",
+   "var": "CBi"
+  },
+  "121/6": {
+   "gds_layer": 121,
+   "gds_datatype": 6,
+   "name": "CBtxt",
+   "purpose": "text",
+   "drm_desc": "CB text layer",
+   "calibre_name": "CBtext",
+   "var": "CBtext"
+  },
+  "122/1": {
+   "gds_layer": 122,
+   "gds_datatype": 1,
+   "name": "ALPAD",
+   "purpose": "drawing",
+   "drm_desc": "Aluminum Pad",
+   "calibre_name": "ALPAD",
+   "var": "ALPAD"
+  },
+  "122/4": {
+   "gds_layer": 122,
+   "gds_datatype": 4,
+   "name": "ALPADres",
+   "purpose": "res",
+   "drm_desc": "Aluminum Resistor Area Marking Layer",
+   "calibre_name": "ALPADres",
+   "var": "ALPADres"
+  },
+  "122/6": {
+   "gds_layer": 122,
+   "gds_datatype": 6,
+   "name": "ALPADtxt",
+   "purpose": "text",
+   "drm_desc": "Aluminum Pad text layer",
+   "calibre_name": "ALPADtext",
+   "var": "ALPADtext"
+  },
+  "122/8": {
+   "gds_layer": 122,
+   "gds_datatype": 8,
+   "name": "ALPADslot",
+   "purpose": "slot",
+   "drm_desc": "Aluminum Pad Slot",
+   "calibre_name": "ALPADsloti",
+   "var": "ALPADsloti"
+  },
+  "122/9": {
+   "gds_layer": 122,
+   "gds_datatype": 9,
+   "name": "ALPADslotblk",
+   "purpose": "slotblk",
+   "drm_desc": "Aluminum Pad Slot Bloc",
+   "calibre_name": "ALPADslotblk",
+   "var": "ALPADslotblk"
+  },
+  "123/1": {
+   "gds_layer": 123,
+   "gds_datatype": 1,
+   "name": "RDL",
+   "purpose": "drawing",
+   "drm_desc": "Re-Distribution Layer for Bumping",
+   "calibre_name": "RDLi",
+   "var": "RDLi"
+  },
+  "123/6": {
+   "gds_layer": 123,
+   "gds_datatype": 6,
+   "name": "RDL",
+   "purpose": "text",
+   "drm_desc": "",
+   "calibre_name": "RDLtext",
+   "var": "RDLtext"
+  },
+  "124/1": {
+   "gds_layer": 124,
+   "gds_datatype": 1,
+   "name": "COVER",
+   "purpose": "drawing",
+   "drm_desc": "Passivation 2 Open Window",
+   "calibre_name": "COVER",
+   "var": "COVER"
+  },
+  "140/1": {
+   "gds_layer": 140,
+   "gds_datatype": 1,
+   "name": "BMIM",
+   "purpose": "drawing",
+   "drm_desc": "Bottom Plate of MIM Capacitor",
+   "calibre_name": "BMIM",
+   "var": "BMIM"
+  },
+  "141/1": {
+   "gds_layer": 141,
+   "gds_datatype": 1,
+   "name": "TMIM",
+   "purpose": "drawing",
+   "drm_desc": "Top Plate of MIM Capacitor",
+   "calibre_name": "TMIM",
+   "var": "TMIM"
+  },
+  "150/12": {
+   "gds_layer": 150,
+   "gds_datatype": 12,
+   "name": "IO",
+   "purpose": "mark",
+   "drm_desc": "",
+   "calibre_name": "IO",
+   "var": "IO"
+  },
+  "151/12": {
+   "gds_layer": 151,
+   "gds_datatype": 12,
+   "name": "CORE",
+   "purpose": "mark",
+   "drm_desc": "",
+   "calibre_name": "CORE",
+   "var": "CORE"
+  },
+  "152/12": {
+   "gds_layer": 152,
+   "gds_datatype": 12,
+   "name": "ULLD",
+   "purpose": "mark",
+   "drm_desc": "12",
+   "calibre_name": "ULLD",
+   "var": "ULLD"
+  },
+  "153/12": {
+   "gds_layer": 153,
+   "gds_datatype": 12,
+   "name": "UD",
+   "purpose": "mark",
+   "drm_desc": "2.5V device underdrive to 1.8V device",
+   "calibre_name": "UD",
+   "var": "UD"
+  },
+  "154/12": {
+   "gds_layer": 154,
+   "gds_datatype": 12,
+   "name": "OD",
+   "purpose": "mark",
+   "drm_desc": "2.5V device overdrive to 3.3V device",
+   "calibre_name": "OD",
+   "var": "OD"
+  },
+  "171/12": {
+   "gds_layer": 171,
+   "gds_datatype": 12,
+   "name": "SRAMALL",
+   "purpose": "mark",
+   "drm_desc": "SRAM Marking Layer for all type",
+   "calibre_name": "SRAMALL",
+   "var": "SRAMALL"
+  },
+  "172/12": {
+   "gds_layer": 172,
+   "gds_datatype": 12,
+   "name": "SRAMPG",
+   "purpose": "mark",
+   "drm_desc": "SRAM bitcell pass gate",
+   "calibre_name": "SRAMPG",
+   "var": "SRAMPG"
+  },
+  "173/12": {
+   "gds_layer": 173,
+   "gds_datatype": 12,
+   "name": "SRAM6THD",
+   "purpose": "mark",
+   "drm_desc": "High density SRAM cell Marking Layer, Q525",
+   "calibre_name": "SRAM6THD",
+   "var": "SRAM6THD"
+  },
+  "174/12": {
+   "gds_layer": 174,
+   "gds_datatype": 12,
+   "name": "SRAM6THS",
+   "purpose": "mark",
+   "drm_desc": "High speed SRAM cell Marking Layer, Q620",
+   "calibre_name": "SRAM6THS",
+   "var": "SRAM6THS"
+  },
+  "176/12": {
+   "gds_layer": 176,
+   "gds_datatype": 12,
+   "name": "SRAM8THD",
+   "purpose": "mark",
+   "drm_desc": "Dual Port 8TSRAM Marking Layer, DP974",
+   "calibre_name": "SRAM8THD",
+   "var": "SRAM8THD"
+  },
+  "177/12": {
+   "gds_layer": 177,
+   "gds_datatype": 12,
+   "name": "SRAM8THS",
+   "purpose": "mark",
+   "drm_desc": "F1158 SRAM Marking Layer",
+   "calibre_name": "SRAM8THS",
+   "var": "SRAM8THS"
+  },
+  "191/12": {
+   "gds_layer": 191,
+   "gds_datatype": 12,
+   "name": "DIODE",
+   "purpose": "mark",
+   "drm_desc": "Diode Device Marking Layer",
+   "calibre_name": "DIODE",
+   "var": "DIODE"
+  },
+  "192/12": {
+   "gds_layer": 192,
+   "gds_datatype": 12,
+   "name": "VARA",
+   "purpose": "mark",
+   "drm_desc": "Varactor device Marking Layer",
+   "calibre_name": "VARA",
+   "var": "VARA"
+  },
+  "193/12": {
+   "gds_layer": 193,
+   "gds_datatype": 12,
+   "name": "VARAM",
+   "purpose": "mark",
+   "drm_desc": "all MOS-type varactor block layer",
+   "calibre_name": "VARAM",
+   "var": "VARAM"
+  },
+  "194/12": {
+   "gds_layer": 194,
+   "gds_datatype": 12,
+   "name": "VARAJ",
+   "purpose": "mark",
+   "drm_desc": "all junction type varactor block layer",
+   "calibre_name": "VARAJ",
+   "var": "VARAJ"
+  },
+  "195/12": {
+   "gds_layer": 195,
+   "gds_datatype": 12,
+   "name": "BJT",
+   "purpose": "mark",
+   "drm_desc": "Bipolar Junction Transistor Device Marking Layer",
+   "calibre_name": "BJT",
+   "var": "BJT"
+  },
+  "211/12": {
+   "gds_layer": 211,
+   "gds_datatype": 12,
+   "name": "LDMOS",
+   "purpose": "mark",
+   "drm_desc": "LDMOS Marking Layer",
+   "calibre_name": "LDMOS",
+   "var": "LDMOS"
+  },
+  "231/12": {
+   "gds_layer": 231,
+   "gds_datatype": 12,
+   "name": "ESDIOT",
+   "purpose": "mark",
+   "drm_desc": "Dummy layer for 5V tolerant I/O device identification",
+   "calibre_name": "ESDIOT",
+   "var": "ESDIOT"
+  },
+  "232/12": {
+   "gds_layer": 232,
+   "gds_datatype": 12,
+   "name": "ESDIOE",
+   "purpose": "mark",
+   "drm_desc": "Dummy layer for external ESD devices and protection circuits",
+   "calibre_name": "ESDIOE",
+   "var": "ESDIOE"
+  },
+  "241/12": {
+   "gds_layer": 241,
+   "gds_datatype": 12,
+   "name": "RFALL",
+   "purpose": "mark",
+   "drm_desc": "RF device Marking Layer",
+   "calibre_name": "RFALL",
+   "var": "RFALL"
+  },
+  "242/12": {
+   "gds_layer": 242,
+   "gds_datatype": 12,
+   "name": "RFD",
+   "purpose": "mark",
+   "drm_desc": "RF MOS drain terminal",
+   "calibre_name": "RFD",
+   "var": "RFD"
+  },
+  "243/12": {
+   "gds_layer": 243,
+   "gds_datatype": 12,
+   "name": "RFTER",
+   "purpose": "mark",
+   "drm_desc": "RF 3 terminal devices and 3 terminal MOM Marking Layer",
+   "calibre_name": "RFTER",
+   "var": "RFTER"
+  },
+  "261/12": {
+   "gds_layer": 261,
+   "gds_datatype": 12,
+   "name": "PSUB",
+   "purpose": "mark",
+   "drm_desc": "Psub area",
+   "calibre_name": "PSUBi",
+   "var": "PSUBi"
+  },
+  "271/12": {
+   "gds_layer": 271,
+   "gds_datatype": 12,
+   "name": "CAP",
+   "purpose": "mark",
+   "drm_desc": "MIM Capacitance device Marking Layer",
+   "calibre_name": "CAP",
+   "var": "CAP"
+  },
+  "281/12": {
+   "gds_layer": 281,
+   "gds_datatype": 12,
+   "name": "MOMCAP",
+   "purpose": "mark",
+   "drm_desc": "Al pad MOM capacitance region Marking Layer",
+   "calibre_name": "MOMCAP",
+   "var": "MOMCAP"
+  },
+  "282/12": {
+   "gds_layer": 282,
+   "gds_datatype": 12,
+   "name": "MOMTER",
+   "purpose": "mark",
+   "drm_desc": "MOM terminal Marking Layer",
+   "calibre_name": "MOMTER",
+   "var": "MOMTER"
+  },
+  "291/12": {
+   "gds_layer": 291,
+   "gds_datatype": 12,
+   "name": "FUTR",
+   "purpose": "mark",
+   "drm_desc": "For fuse treatment",
+   "calibre_name": "FUTR",
+   "var": "FUTR"
+  },
+  "292/12": {
+   "gds_layer": 292,
+   "gds_datatype": 12,
+   "name": "FUSEALL",
+   "purpose": "mark",
+   "drm_desc": "All fuse elements Marking Layer",
+   "calibre_name": "FUSEALL",
+   "var": "FUSEALL"
+  },
+  "293/12": {
+   "gds_layer": 293,
+   "gds_datatype": 12,
+   "name": "EFUSEALL",
+   "purpose": "mark",
+   "drm_desc": "eFuse Marking Layer",
+   "calibre_name": "EFUSEALL",
+   "var": "EFUSEALL"
+  },
+  "294/12": {
+   "gds_layer": 294,
+   "gds_datatype": 12,
+   "name": "POEFUSEBLK",
+   "purpose": "mark",
+   "drm_desc": "Poly E-Fuse block layer for function area",
+   "calibre_name": "POEFUSEBLK",
+   "var": "POEFUSEBLK"
+  },
+  "301/12": {
+   "gds_layer": 301,
+   "gds_datatype": 12,
+   "name": "INDDMY",
+   "purpose": "mark",
+   "drm_desc": "Dummy layer for UTM in inductor applications",
+   "calibre_name": "INDDMY",
+   "var": "INDDMY"
+  },
+  "302/12": {
+   "gds_layer": 302,
+   "gds_datatype": 12,
+   "name": "INDALL",
+   "purpose": "mark",
+   "drm_desc": "Inductor device Marking Layer",
+   "calibre_name": "INDALL",
+   "var": "INDALL"
+  },
+  "303/12": {
+   "gds_layer": 303,
+   "gds_datatype": 12,
+   "name": "INDVIA",
+   "purpose": "mark",
+   "drm_desc": "Inductor device inter via Marking Layer",
+   "calibre_name": "INDVIA",
+   "var": "INDVIA"
+  },
+  "311/12": {
+   "gds_layer": 311,
+   "gds_datatype": 12,
+   "name": "NOLVS",
+   "purpose": "mark",
+   "drm_desc": "No LVS check area Marking Layer",
+   "calibre_name": "NOLVS",
+   "var": "NOLVS"
+  },
+  "312/12": {
+   "gds_layer": 312,
+   "gds_datatype": 12,
+   "name": "MOSMF",
+   "purpose": "mark",
+   "drm_desc": "LVS Marking Layer for MOS multiple fingers",
+   "calibre_name": "MOSMF",
+   "var": "MOSMF"
+  },
+  "313/12": {
+   "gds_layer": 313,
+   "gds_datatype": 12,
+   "name": "SUBCKTLVS",
+   "purpose": "mark",
+   "drm_desc": "Psub substrate separate layer for LVS",
+   "calibre_name": "SUBCKTLVS",
+   "var": "SUBCKTLVS"
+  },
+  "314/12": {
+   "gds_layer": 314,
+   "gds_datatype": 12,
+   "name": "RESCKTLVS",
+   "purpose": "mark",
+   "drm_desc": "LVS dummy layer for subckt resistor",
+   "calibre_name": "RESCKTLVS",
+   "var": "RESCKTLVS"
+  },
+  "315/12": {
+   "gds_layer": 315,
+   "gds_datatype": 12,
+   "name": "MOSCKTLVS",
+   "purpose": "mark",
+   "drm_desc": "LVS dummy layer to distinguish bsim MOS and subckt MOS",
+   "calibre_name": "MOSCKTLVS",
+   "var": "MOSCKTLVS"
+  },
+  "316/12": {
+   "gds_layer": 316,
+   "gds_datatype": 12,
+   "name": "LATCHUP",
+   "purpose": "mark",
+   "drm_desc": "Marking Layer for latch up rules waiver",
+   "calibre_name": "LATCHUP",
+   "var": "LATCHUP"
+  },
+  "317/12": {
+   "gds_layer": 317,
+   "gds_datatype": 12,
+   "name": "RFSDLVS",
+   "purpose": "mark",
+   "drm_desc": "LVS Marking Layer for even finger RFMOS with S/D permute",
+   "calibre_name": "RFSDLVS",
+   "var": "RFSDLVS"
+  },
+  "318/12": {
+   "gds_layer": 318,
+   "gds_datatype": 12,
+   "name": "RF5TERLVS",
+   "purpose": "mark",
+   "drm_desc": "LVS Marking Layer for 5 terminal RF MOS",
+   "calibre_name": "RF5TERLVS",
+   "var": "RF5TERLVS"
+  },
+  "319/12": {
+   "gds_layer": 319,
+   "gds_datatype": 12,
+   "name": "RF6TERLVS",
+   "purpose": "mark",
+   "drm_desc": "LVS Marking Layer for 6-terminal RF MOS in DNW",
+   "calibre_name": "RF6TERLVS",
+   "var": "RF6TERLVS"
+  },
+  "320/12": {
+   "gds_layer": 320,
+   "gds_datatype": 12,
+   "name": "VARAJMRK",
+   "purpose": "mark",
+   "drm_desc": "Junction varactor recognition layer for DRC/LVS",
+   "calibre_name": "VARAJMRK",
+   "var": "VARAJMRK"
+  },
+  "321/12": {
+   "gds_layer": 321,
+   "gds_datatype": 12,
+   "name": "LDMOSSTI",
+   "purpose": "mark",
+   "drm_desc": "Dummy layer for LDMOS drain side STI plate DRC check",
+   "calibre_name": "LDMOSSTI",
+   "var": "LDMOSSTI"
+  },
+  "322/12": {
+   "gds_layer": 322,
+   "gds_datatype": 12,
+   "name": "FUSEDRC",
+   "purpose": "mark",
+   "drm_desc": "12",
+   "calibre_name": "FUSEDRC",
+   "var": "FUSEDRC"
+  },
+  "323/12": {
+   "gds_layer": 323,
+   "gds_datatype": 12,
+   "name": "MOMLVS1",
+   "purpose": "mark",
+   "drm_desc": "LVS Marking Layer for MOM including terminal and",
+   "calibre_name": "MOMLVS1",
+   "var": "MOMLVS1"
+  },
+  "324/12": {
+   "gds_layer": 324,
+   "gds_datatype": 12,
+   "name": "MOMLVS2",
+   "purpose": "mark",
+   "drm_desc": "LVS Marking Layer for MOM capacitor mesh",
+   "calibre_name": "MOMLVS2",
+   "var": "MOMLVS2"
+  },
+  "325/12": {
+   "gds_layer": 325,
+   "gds_datatype": 12,
+   "name": "MOMLVS3",
+   "purpose": "mark",
+   "drm_desc": "LVS Marking Layer for MOM capacitor mesh terminal one",
+   "calibre_name": "MOMLVS3",
+   "var": "MOMLVS3"
+  },
+  "326/12": {
+   "gds_layer": 326,
+   "gds_datatype": 12,
+   "name": "MOMLVS4",
+   "purpose": "mark",
+   "drm_desc": "LVS Marking Layer for MOM capacitor mesh terminal two",
+   "calibre_name": "MOMLVS4",
+   "var": "MOMLVS4"
+  },
+  "327/12": {
+   "gds_layer": 327,
+   "gds_datatype": 12,
+   "name": "MOMLVS5",
+   "purpose": "mark",
+   "drm_desc": "LVS Marking Layer for MOM capacitor column number",
+   "calibre_name": "MOMLVS5",
+   "var": "MOMLVS5"
+  },
+  "328/12": {
+   "gds_layer": 328,
+   "gds_datatype": 12,
+   "name": "MOMLVS6",
+   "purpose": "mark",
+   "drm_desc": "LVS Marking Layer for MOM capacitor row number",
+   "calibre_name": "MOMLVS6",
+   "var": "MOMLVS6"
+  },
+  "329/12": {
+   "gds_layer": 329,
+   "gds_datatype": 12,
+   "name": "RES3TPOLY",
+   "purpose": "mark",
+   "drm_desc": "3 terminal poly resistor marking layer",
+   "calibre_name": "RES3TPOLY",
+   "var": "RES3TPOLY"
+  },
+  "351/12": {
+   "gds_layer": 351,
+   "gds_datatype": 12,
+   "name": "CHIPBLK",
+   "purpose": "mark",
+   "drm_desc": "Chip boundary Marking Layer",
+   "calibre_name": "CHIPBLK",
+   "var": "CHIPBLK"
+  },
+  "352/12": {
+   "gds_layer": 352,
+   "gds_datatype": 12,
+   "name": "SRBLK",
+   "purpose": "mark",
+   "drm_desc": "Stress relief pattern boundary Marking Layer",
+   "calibre_name": "SRBLK",
+   "var": "SRBLK"
+  },
+  "353/12": {
+   "gds_layer": 353,
+   "gds_datatype": 12,
+   "name": "GRBLK",
+   "purpose": "mark",
+   "drm_desc": "Guarding Ring Marking Layer",
+   "calibre_name": "GRBLK",
+   "var": "GRBLK"
+  },
+  "354/12": {
+   "gds_layer": 354,
+   "gds_datatype": 12,
+   "name": "SRINGBLK",
+   "purpose": "mark",
+   "drm_desc": "Seal-Ring Marking Layer",
+   "calibre_name": null,
+   "var": "SRINGBLK",
+   "extra_input": [
+    354,
+    13
+   ]
+  },
+  "355/12": {
+   "gds_layer": 355,
+   "gds_datatype": 12,
+   "name": "LOGO",
+   "purpose": "mark",
+   "drm_desc": "Logo Marking Layer",
+   "calibre_name": "LOGO",
+   "var": "LOGO"
+  },
+  "356/12": {
+   "gds_layer": 356,
+   "gds_datatype": 12,
+   "name": "NOSHRINK",
+   "purpose": "mark",
+   "drm_desc": "Marking Layer for non-shrink design",
+   "calibre_name": "NOSHRINK",
+   "var": "NOSHRINK"
+  },
+  "357/12": {
+   "gds_layer": 357,
+   "gds_datatype": 12,
+   "name": "NODRC",
+   "purpose": "mark",
+   "drm_desc": "No DRC Check Area Marking Layer",
+   "calibre_name": "NODRC",
+   "var": "NODRC"
+  },
+  "358/12": {
+   "gds_layer": 358,
+   "gds_datatype": 12,
+   "name": "OPCBLKALL",
+   "purpose": "mark",
+   "drm_desc": "OPC Block Marking Layer for all layers",
+   "calibre_name": "OPCBLKALL",
+   "var": "OPCBLKALL"
+  },
+  "359/12": {
+   "gds_layer": 359,
+   "gds_datatype": 12,
+   "name": "DMYBLK",
+   "purpose": "mark",
+   "drm_desc": "Dummy block layer for all layers",
+   "calibre_name": "DMYBLK",
+   "var": "DMYBLK"
+  },
+  "360/12": {
+   "gds_layer": 360,
+   "gds_datatype": 12,
+   "name": "NOEBBLK",
+   "purpose": "mark",
+   "drm_desc": "No EB marking layer",
+   "calibre_name": "NOEBBLK",
+   "var": "NOEBBLK"
+  },
+  "361/12": {
+   "gds_layer": 361,
+   "gds_datatype": 12,
+   "name": "METBLK",
+   "purpose": "mark",
+   "drm_desc": "Dummy block layers for all metal layers (For dummy-fill utility",
+   "calibre_name": "METBLK",
+   "var": "METBLK"
+  },
+  "381/12": {
+   "gds_layer": 381,
+   "gds_datatype": 12,
+   "name": "DEUPAD",
+   "purpose": "mark",
+   "drm_desc": "Marking Layer for device under pad",
+   "calibre_name": "DEUPADi",
+   "var": "DEUPADi"
+  },
+  "382/12": {
+   "gds_layer": 382,
+   "gds_datatype": 12,
+   "name": "VDD",
+   "purpose": "mark",
+   "drm_desc": "Marking Layer for VDD power pad",
+   "calibre_name": "PVDD",
+   "var": "PVDD"
+  },
+  "383/12": {
+   "gds_layer": 383,
+   "gds_datatype": 12,
+   "name": "VSS",
+   "purpose": "mark",
+   "drm_desc": "Marking Layer for VSS power pad",
+   "calibre_name": "PVSS",
+   "var": "PVSS"
+  },
+  "384/12": {
+   "gds_layer": 384,
+   "gds_datatype": 12,
+   "name": "NPR",
+   "purpose": "mark",
+   "drm_desc": "N-poly resistor implant layer",
+   "calibre_name": "NPR",
+   "var": "NPR"
+  },
+  "385/12": {
+   "gds_layer": 385,
+   "gds_datatype": 12,
+   "name": "HRPBLK",
+   "purpose": "mark",
+   "drm_desc": "High poly resistor with SAB Marking Layer",
+   "calibre_name": "HPR",
+   "var": "HPR"
+  },
+  "386/12": {
+   "gds_layer": 386,
+   "gds_datatype": 12,
+   "name": "TTXT",
+   "purpose": "mark",
+   "drm_desc": "Text for Top Structure",
+   "calibre_name": "TTXT",
+   "var": "TTXT"
+  },
+  "387/12": {
+   "gds_layer": 387,
+   "gds_datatype": 12,
+   "name": "SUBTXT",
+   "purpose": "mark",
+   "drm_desc": "Substrate Pin Text Layer",
+   "calibre_name": "NW1CAP",
+   "var": "NW1CAP"
+  },
+  "388/12": {
+   "gds_layer": 388,
+   "gds_datatype": 12,
+   "name": "WELTXT",
+   "purpose": "mark",
+   "drm_desc": "Wells Pin Text Layer",
+   "calibre_name": null,
+   "var": "WELTXT_mark"
+  },
+  "999/1111": {
+   "gds_layer": 999,
+   "gds_datatype": 1111,
+   "name": "EMPTY",
+   "purpose": "drawing",
+   "drm_desc": "",
+   "calibre_name": "EMPTY",
+   "var": "EMPTY"
+  }
+ },
+ "conflicts": [
+  {
+   "gds": "100/6",
+   "drm_name": "T2M1txt",
+   "calibre_name": "T2M1text",
+   "status": "name-mismatch",
+   "note": ""
+  },
+  {
+   "gds": "101/6",
+   "drm_name": "T2M2txt",
+   "calibre_name": "T2M2text",
+   "status": "name-mismatch",
+   "note": ""
+  },
+  {
+   "gds": "102/6",
+   "drm_name": "T4M1txt",
+   "calibre_name": "T4M1text",
+   "status": "name-mismatch",
+   "note": ""
+  },
+  {
+   "gds": "103/6",
+   "drm_name": "T4M2txt",
+   "calibre_name": "T4M2text",
+   "status": "name-mismatch",
+   "note": ""
+  },
+  {
+   "gds": "104/6",
+   "drm_name": "T8M1txt",
+   "calibre_name": "T8M1text",
+   "status": "name-mismatch",
+   "note": ""
+  },
+  {
+   "gds": "105/6",
+   "drm_name": "T8M2txt",
+   "calibre_name": "T8M2text",
+   "status": "name-mismatch",
+   "note": ""
+  },
+  {
+   "gds": "121/6",
+   "drm_name": "CBtxt",
+   "calibre_name": "CBtext",
+   "status": "name-mismatch",
+   "note": ""
+  },
+  {
+   "gds": "122/6",
+   "drm_name": "ALPADtxt",
+   "calibre_name": "ALPADtext",
+   "status": "name-mismatch",
+   "note": ""
+  },
+  {
+   "gds": "354/12",
+   "status": "accept-both",
+   "note": "SRINGBLK accepted as 354/12 (DRM, layermap) and 354/13 (Calibre deck)"
+  },
+  {
+   "gds": "382/12",
+   "drm_name": "VDD",
+   "calibre_name": "PVDD",
+   "status": "name-mismatch",
+   "note": ""
+  },
+  {
+   "gds": "383/12",
+   "drm_name": "VSS",
+   "calibre_name": "PVSS",
+   "status": "name-mismatch",
+   "note": ""
+  },
+  {
+   "gds": "385/12",
+   "drm_name": "HRPBLK",
+   "calibre_name": "HPR",
+   "status": "name-mismatch",
+   "note": ""
+  },
+  {
+   "gds": "387/12",
+   "drm_name": "SUBTXT",
+   "calibre_name": "NW1CAP",
+   "status": "name-mismatch",
+   "note": "SUBTXT (DRM, layermap) is also NW1CAP in the Calibre deck"
+  },
+  {
+   "gds": "387/12",
+   "status": "accept-both",
+   "note": "SUBTXT (DRM, layermap) is also NW1CAP in the Calibre deck"
+  },
+  {
+   "gds": "41/6",
+   "drm_name": "POLYtxt",
+   "calibre_name": "POLYtext",
+   "status": "name-mismatch",
+   "note": ""
+  },
+  {
+   "gds": "81/6",
+   "drm_name": "MET1txt",
+   "calibre_name": "MET1text",
+   "status": "name-mismatch",
+   "note": ""
+  },
+  {
+   "gds": "82/6",
+   "drm_name": "MET2txt",
+   "calibre_name": "MET2text",
+   "status": "name-mismatch",
+   "note": ""
+  },
+  {
+   "gds": "83/6",
+   "drm_name": "MET3txt",
+   "calibre_name": "MET3text",
+   "status": "name-mismatch",
+   "note": ""
+  },
+  {
+   "gds": "84/6",
+   "drm_name": "MET4txt",
+   "calibre_name": "MET4text",
+   "status": "name-mismatch",
+   "note": ""
+  },
+  {
+   "gds": "85/6",
+   "drm_name": "MET5txt",
+   "calibre_name": "MET5text",
+   "status": "name-mismatch",
+   "note": ""
+  },
+  {
+   "gds": "86/6",
+   "drm_name": "MET6txt",
+   "calibre_name": "MET6text",
+   "status": "name-mismatch",
+   "note": ""
+  },
+  {
+   "gds": "87/6",
+   "drm_name": "MET7txt",
+   "calibre_name": "MET7text",
+   "status": "name-mismatch",
+   "note": ""
+  },
+  {
+   "gds": "88/6",
+   "drm_name": "MET8txt",
+   "calibre_name": "MET8text",
+   "status": "name-mismatch",
+   "note": ""
+  }
+ ]
+}

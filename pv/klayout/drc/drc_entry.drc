@@ -1,0 +1,17 @@
+#!/usr/bin/env python3
+"""drc_entry.drc -- report/source preamble shared by all built decks.
+
+__REPORT_NAME__ is substituted by tools/build_deck.py.
+"""
+if $input
+  source($input, $top_cell)
+end
+if $report
+  report("__REPORT_NAME__", $report)
+else
+  report("__REPORT_NAME__", "__REPORT_NAME__.lyrdb")
+end
+deep
+tiles(500.um)
+tile_borders(10.um)
+threads($threads ? $threads.to_i : 4)

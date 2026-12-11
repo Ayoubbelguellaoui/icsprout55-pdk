@@ -1,0 +1,306 @@
+# ============================================================================
+# derived.drc -- ICS55 (icsprout55-v2) derived layers for the KLayout decks
+#
+# Port of the "LAYER DERIVATIONS AND OPERATIONS" section of the Calibre deck
+# (pv/DRC/ICsprout_CalDRC_55LLULP1233_REV1_0_OS.drc) to the KLayout DRC DSL.
+# Variable names follow the Calibre deck so rule modules read like the golden
+# rule bodies.  Requires config.drc and layers.drc concatenated first.
+#
+# Operator map (Calibre -> KLayout):
+#   AND -> &   OR -> +   NOT -> -   XOR -> ^
+#   INTERACT -> interacting    INSIDE -> inside    OVERLAP -> overlapping
+#   SIZE n -> sized(n)   HOLES L INNER -> holes   COIN EDGE -> edges & edges
+# ============================================================================
+
+# --- chip / bulk ----------------------------------------------------------
+CHIPEDGE = CHIPBLK + CHIPBLK.holes
+CHIP     = extent
+BULK     = CHIP.sized(1.0.um)
+
+# --- well / implant -------------------------------------------------------
+PW   = CHIP - (NW1i + PSUBi)
+AA   = ACTi
+NW   = NW1i
+DNW  = DNWi
+HVTN = NVT3
+HVTP = PVT3
+LVTP = PVT1
+LVTN = NVT1
+DG   = DGOX
+TG   = TGOX
+PO   = POLYi
+HRP  = HRPi
+SDN  = NPi
+SDP  = PPi
+SAB  = SABi
+CT   = CTi + CTbar
+PSUB = PSUBi
+RDLV = RV
+RDL  = RDLi
+RDLPA2 = COVER
+FUSE = FUTR
+PA   = CBi
+ALPA = ALPAD
+GRID = GRBLK + SRINGBLK
+DEUPAD = DEUPADi
+DGTG = TG + DG
+
+# --- metals (DRC view: drawing minus slot) --------------------------------
+M1 = MET1o - MET1sloti
+M2 = MET2o - MET2sloti
+M3 = MET3o - MET3sloti
+M4 = MET4o - MET4sloti
+M5 = MET5o - MET5sloti
+M6 = MET6o - MET6sloti
+M7 = MET7o - MET7sloti
+M8 = MET8o - MET8sloti
+T2M1 = T2M1o - T2M1sloti
+T2M2 = T2M2o - T2M2sloti
+T4M1 = T4M1o - T4M1sloti
+T4M2 = T4M2o - T4M2sloti
+T8M1 = T8M1o - T8M1sloti
+T8M2 = T8M2o - T8M2sloti
+
+# dummy insert / block / resistor / slot / MOM marking copies
+M1DUM  = MET1dmi;  M2DUM  = MET2dmi;  M3DUM  = MET3dmi;  M4DUM  = MET4dmi
+M5DUM  = MET5dmi;  M6DUM  = MET6dmi;  M7DUM  = MET7dmi;  M8DUM  = MET8dmi
+T2M1DUM = T2M1dmi; T2M2DUM = T2M2dmi; T4M1DUM = T4M1dmi; T4M2DUM = T4M2dmi
+T8M1DUM = T8M1dmi; T8M2DUM = T8M2dmi
+AADUM = ACTdmi;    PODUM = POLYdmi
+
+M1DUMB = MET1dmblk; M2DUMB = MET2dmblk; M3DUMB = MET3dmblk; M4DUMB = MET4dmblk
+M5DUMB = MET5dmblk; M6DUMB = MET6dmblk; M7DUMB = MET7dmblk; M8DUMB = MET8dmblk
+T2M1DUMB = T2M1dmblk; T2M2DUMB = T2M2dmblk; T4M1DUMB = T4M1dmblk; T4M2DUMB = T4M2dmblk
+T8M1DUMB = T8M1dmblk; T8M2DUMB = T8M2dmblk
+AADUMB = ACTdmblk;   PODUMB = POLYdmblk
+
+M1R = MET1res;  M2R = MET2res;  M3R = MET3res;  M4R = MET4res
+M5R = MET5res;  M6R = MET6res;  M7R = MET7res;  M8R = MET8res
+T2M1R = T2M1res; T2M2R = T2M2res; T4M1R = T4M1res; T4M2R = T4M2res
+T8M1R = T8M1res; T8M2R = T8M2res
+ALPAR = ALPADres
+
+M1slot = MET1sloti; M2slot = MET2sloti; M3slot = MET3sloti; M4slot = MET4sloti
+M5slot = MET5sloti; M6slot = MET6sloti; M7slot = MET7sloti; M8slot = MET8sloti
+T2M1slot = T2M1sloti; T2M2slot = T2M2sloti; T4M1slot = T4M1sloti
+T4M2slot = T4M2sloti; T8M1slot = T8M1sloti; T8M2slot = T8M2sloti
+
+M1MOM = MET1mom; M2MOM = MET2mom; M3MOM = MET3mom; M4MOM = MET4mom
+M5MOM = MET5mom; M6MOM = MET6mom; M7MOM = MET7mom; M8MOM = MET8mom
+
+# --- vias (drawing + seal-ring bar) ---------------------------------------
+V1 = VIA1i + VIA1bar
+V2 = VIA2i + VIA2bar
+V3 = VIA3i + VIA3bar
+V4 = VIA4i + VIA4bar
+V5 = VIA5i + VIA5bar
+V6 = VIA6i + VIA6bar
+V7 = VIA7i + VIA7bar
+T2V1 = T2V1i + T2V1bar
+T2V2 = T2V2i + T2V2bar
+T4V1 = T4V1i + T4V1bar
+T4V2 = T4V2i + T4V2bar
+T8V1 = T8V1i + T8V1bar
+T8V2 = T8V2i + T8V2bar
+
+# --- vias per ALLOW_V01 (slot-via recognition) ----------------------------
+# Calibre: V_slot = shapes enclosing a 0.10x0.30 on-grid rectangle that
+# interact 0.09-wide parts; Vx = square 0.09 vias + V_slot.
+# The KLayout port recognizes slot vias by bounding box (0.09x0.09 square,
+# 0.10x0.30 / 0.30x0.10 slot) -- documented deviation, see docs/CONVENTIONS.md.
+def split_via01(via)
+  sq = via.rectangles.with_bbox_min(0.090.um, 0.090.um).with_bbox_max(0.0905.um, 0.0905.um)
+  slot = via.rectangles.with_bbox_min(0.100.um, 0.300.um).with_bbox_max(0.1005.um, 0.3005.um) +
+         via.rectangles.with_bbox_min(0.300.um, 0.100.um).with_bbox_max(0.3005.um, 0.1005.um)
+  [sq + slot, via - sq - slot]
+end
+
+if ALLOW_V01
+  V1, V1r = split_via01(V1)
+  V2, V2r = split_via01(V2)
+  V3, V3r = split_via01(V3)
+  V4, V4r = split_via01(V4)
+  V5, V5r = split_via01(V5)
+  V6, V6r = split_via01(V6)
+  V7, V7r = split_via01(V7)
+end
+
+# --- metal "ALL" layers (DRC and density views) ---------------------------
+M1ALL = (M1 - M1slot) + M1DUM
+M2ALL = (M2 - M2slot) + M2DUM
+M3ALL = (M3 - M3slot) + M3DUM
+M4ALL = (M4 - M4slot) + M4DUM
+M5ALL = (M5 - M5slot) + M5DUM
+M6ALL = (M6 - M6slot) + M6DUM
+M7ALL = (M7 - M7slot) + M7DUM
+M8ALL = (M8 - M8slot) + M8DUM
+T2M1ALL = (T2M1 - T2M1slot) + T2M1DUM
+T2M2ALL = (T2M2 - T2M2slot) + T2M2DUM
+T4M1ALL = (T4M1 - T4M1slot) + T4M1DUM
+T4M2ALL = (T4M2 - T4M2slot) + T4M2DUM
+T8M1ALL = (T8M1 - T8M1slot) + T8M1DUM
+T8M2ALL = (T8M2 - T8M2slot) + T8M2DUM
+
+M1ALLi = (MET1o - MET1sloti) + MET1dmi
+M2ALLi = (MET2o - MET2sloti) + MET2dmi
+M3ALLi = (MET3o - MET3sloti) + MET3dmi
+M4ALLi = (MET4o - MET4sloti) + MET4dmi
+M5ALLi = (MET5o - MET5sloti) + MET5dmi
+M6ALLi = (MET6o - MET6sloti) + MET6dmi
+M7ALLi = (MET7o - MET7sloti) + MET7dmi
+M8ALLi = (MET8o - MET8sloti) + MET8dmi
+T2M1ALLi = (T2M1o - T2M1sloti) + T2M1dmi
+T2M2ALLi = (T2M2o - T2M2sloti) + T2M2dmi
+T4M1ALLi = (T4M1o - T4M1sloti) + T4M1dmi
+T4M2ALLi = (T4M2o - T4M2sloti) + T4M2dmi
+T8M1ALLi = (T8M1o - T8M1sloti) + T8M1dmi
+T8M2ALLi = (T8M2o - T8M2sloti) + T8M2dmi
+
+# stack views driven by config.drc
+METAL_ALLI = (1..8).map { |j| CHECK["M#{j}"] ? eval("M#{j}ALLi") : nil }.compact
+METAL_ALL  = (1..8).map { |j| CHECK["M#{j}"] ? eval("M#{j}ALL") : nil }.compact
+TOP_M_ALL  = TOP_METAL_NAMES.map { |n| eval("#{n}ALL") }
+TOP_M_ALLI = TOP_METAL_NAMES.map { |n| eval("#{n}ALLi") }
+VIA_ALL    = VIA_NAMES.map { |n| eval(n) }
+METAL_ALL_STACK  = METAL_ALL + TOP_M_ALL
+METAL_ALLI_STACK = METAL_ALLI + TOP_M_ALLI
+DUMMY_ALL = (1..8).map { |j| CHECK["M#{j}"] ? eval("M#{j}DUM") : nil }.compact +
+            TOP_METAL_NAMES.map { |n| eval("#{n}DUM") }
+
+# wide-metal class: shapes with width >= w (morphological opening)
+def wclass(ml, w)
+  ml.sized((w / -2.0).um).sized((w / 2.0).um)
+end
+
+# --- device / transistor derivations --------------------------------------
+PACTi  = PPi & ACTi
+NACTi  = NPi & ACTi
+PTAPi  = PACTi - NW1i
+NTAPi  = NACTi & NW1i
+ALL_TAPi = PTAPi + NTAPi
+PGATEi = PACTi & POLYi
+NGATEi = NACTi & POLYi
+PSDi   = (PACTi - PGATEi) & NW1i
+NSDi   = (NACTi - NGATEi) - NW1i
+ALL_SDi = PSDi + NSDi
+
+AARES = ACTres
+PORES = POLYres
+
+AA_AR = AA & AARES
+AA_resistor = (AA_AR & SAB) + (AA_AR - AA_AR.interacting(SAB))
+PO_PR = PO & PORES
+PO_resistor = ((PO_PR & SAB) + (PO_PR - PO_PR.interacting(SAB))) + HRP
+NW_resistor_AA = ((NW1res & AA) & NW) & SAB
+NW_res_STI_raw = (NW1res & NW)
+NW_resistor_STI = NW_res_STI_raw - NW_res_STI_raw.interacting(SAB)
+NW_resistor = NW_resistor_AA + NW_resistor_STI
+
+PO_all = POLYi + POLYdmi
+AA_all = ACTi + ACTdmi
+
+PO0 = POLYi - (SAB & (PORES + HRP))
+NW0 = NW1i - NW1res
+NW00 = NW - NW1res
+PTAP0 = PACTi - NW1i
+NTAP0 = NACTi & NW1i
+PO_raw = PO
+
+NWR = NW.interacting(NW1res)
+AAR = AA.interacting(ACTres)
+POR = PO.interacting(POLYres)
+NR   = NWR.inside(AA)
+AANR = AA.interacting(NWR)
+SDNNR = SDN.interacting(NWR)
+SDPNR = SDP.interacting(NWR)
+NWDEV = NW - (NWR + NR)
+AADEV = AA - (AAR + AANR)
+PODEV = PO - POR
+SDNDEV = SDN - SDNNR
+SDPDEV = SDP - SDPNR
+
+PO_HRP = ((HRP & PO) & HRP) & SAB
+
+# --- well classes ---------------------------------------------------------
+PW_INNW = DNW - NW
+NW_DNW = NW.interacting(DNW)
+
+HVNW = NW.interacting(TG)
+MVNW = NW.interacting(DG)
+LVNW = (NW - HVNW) - MVNW
+HVNWi = NW1i.interacting(TG)
+MVNWi = NW1i.interacting(DG)
+LVNWi = (NW1i - HVNWi) - MVNWi
+
+# --- gates ----------------------------------------------------------------
+PACT = SDP & AA
+NACT = SDN & AA
+PPO  = SDP & PO
+NPO  = SDN & PO
+PTAP = PACT - NW
+NTAP = NACT & NW
+TAP  = PTAP + NTAP
+
+PGATE = PACT & PO
+NGATE = NACT & PO
+
+GATE0 = PO & AA
+PICKAA = TAP - (TAP.interacting(GATE0) & VARAM)
+NON_PICKAA = AA - PICKAA
+
+# Calibre refines GATE0 by TOUCH counts (GATE1/GATE2); for DRC the raw
+# PO/AA overlap region is equivalent -- documented in docs/CONVENTIONS.md.
+GATE = GATE0 + (GATE0 & LDMOS)
+
+GATE_W_015 = (AA & PO).width(0.15.um).polygons
+PO015 = PO.interacting(GATE_W_015)
+AAintPO015 = AA.interacting(GATE_W_015)
+
+FPOLY = PO - AA
+GATE_L = (GATE.edges & AA.edges) - PO.edges   # COIN EDGE port
+GATE_W = GATE.edges & PO.edges
+
+GATE_core = GATE - (DG + TG)
+GATE_core_L = (GATE_core.edges & AA.edges) - PO.edges
+GATE_core_W = GATE_core.edges & PO.edges
+GATE_io1 = (GATE & DG) - TG
+GATE_io1_L = (GATE_io1.edges & AA.edges) - PO.edges
+GATE_io1_W = GATE_io1.edges & PO.edges
+GATE_io2 = (GATE & TG) - DG
+GATE_io2_L = (GATE_io2.edges & AA.edges) - PO.edges
+GATE_io2_W = GATE_io2.edges & PO.edges
+GATE_var = GATE & VARAM
+GATE_var_L = (GATE_var.edges & AA.edges) - PO.edges
+GATE_var_W = GATE_var.edges & PO.edges
+
+PSD = (PACT - PGATE).interacting(PGATE)
+NSD = (NACT - NGATE).interacting(NGATE)
+PMOS = PGATE + PSD
+NMOS = NGATE + NSD
+MOS  = PMOS + NMOS
+PMOSi = (PGATEi + PSDi)
+NMOSi = (NGATEi + NSDi)
+NMOS_CAP = NMOS & NW
+
+PBAA = AA & PSUB
+PBMOS = NMOS & PSUB
+PBPO = PO.interacting(PSUB)
+NOMI_AA = AA - PBAA
+AAEIPO = AA.inside(PO)
+POEIAA = PO.inside(AA)
+INTERPO = PO - GATE
+
+# --- eFuse / CT -----------------------------------------------------------
+EFU = PO.interacting(EFUSEALL)
+EFU_BO = EFU & POEFUSEBLK
+RCT = CT.interacting(EFUSEALL)
+RCT_RT = RCT.rectangles.with_bbox_min(0.090.um, 0.300.um).with_bbox_max(0.0905.um, 0.3005.um)
+
+AA_CT = CT & AA
+CT_SQ = CT - CTbar
+INTERCT = CT & INTERPO
+
+# --- connectivity-based helpers (antenna / latch-up) ----------------------
+# gate/diff partitioning used by the antenna deck
+GATE_CONN = AA & PO
+DIFF_CONN = AA - PO

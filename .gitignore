@@ -3,3 +3,8 @@
 /IP/**/doc/*.pdf
 *.tar.bz2
 *.mk
+
+# --- KLayout PV suite (pv/klayout) ---
+__pycache__/
+*.pyc
+*.lyrdb
