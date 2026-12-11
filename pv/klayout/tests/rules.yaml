@@ -6,4218 +6,5210 @@
 #   density = implemented in the density deck
 ---
 - block: AADUM_R_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 7317
   desc: "AADUM can not overlap with CT"
   reason: "multi-statement body; manual port required"
 - block: AADUM_S_1
+  drm: ACTdm-S.1
+  id_source: drm
   status: pending
   kind: complex
   line: 7261
   desc: "AADUM space if AADUM size is 3um*3um >= 2"
   reason: "multi-statement body; manual port required"
 - block: AADUM_S_10
+  drm: ACTdm-S.10
+  id_source: drm
   status: done
   kind: generated
   line: 7300
   test: auto
   desc: "Space between AADUM and INDALL >= 2"
 - block: AADUM_S_11
+  drm: ACTdm-S.11
+  id_source: drm
   status: done
   kind: generated
   line: 7304
   test: auto
   desc: "Space between AADUM and Frame boundary >= 0.6"
 - block: AADUM_S_12
+  drm: ACTdm-S.12
+  id_source: drm
   status: done
   kind: generated
   line: 7309
   test: auto
   desc: "Space between AADUM and AADUMB >= 2"
 - block: AADUM_S_13
+  drm: ACTdm-S.13
+  id_source: drm
   status: done
   kind: generated
   line: 7313
   test: auto
   desc: "Space between AADUM and DMYBLK >= 2"
 - block: AADUM_S_2
+  drm: ACTdm-S.2
+  id_source: drm
   status: pending
   kind: complex
   line: 7265
   desc: "AADUM space if AADUM size is 1um*1um >= 0.6"
   reason: "multi-statement body; manual port required"
 - block: AADUM_S_3
+  drm: ACTdm-S.3
+  id_source: drm
   status: pending
   kind: complex
   line: 7269
   desc: "AADUM space if AADUM size is 0.467um*0.467um >= 0.28"
   reason: "multi-statement body; manual port required"
 - block: AADUM_S_4
+  drm: ACTdm-S.4
+  id_source: drm
   status: done
   kind: generated
   line: 7273
   test: auto
   desc: "Space between AADUM and AA, AADUM can not overlap with AA  >= 1.6"
 - block: AADUM_S_5
+  drm: ACTdm-S.5
+  id_source: drm
   status: done
   kind: generated
   line: 7278
   test: auto
   desc: "Space between AADUM and Poly, AADUM can not overlap with Poly >= 1.6"
 - block: AADUM_S_6
+  drm: ACTdm-S.6
+  id_source: drm
   status: done
   kind: generated
   line: 7283
   test: auto
   desc: "Space between AADUM and NW boundary >= 0.3"
 - block: AADUM_S_7
+  drm: ACTdm-S.7
+  id_source: drm
   status: done
   kind: generated
   line: 7288
   test: auto
   desc: "Space between AADUM and FUSEALL >= 2"
 - block: AADUM_S_8
+  drm: ACTdm-S.8
+  id_source: drm
   status: done
   kind: generated
   line: 7292
   test: auto
   desc: "Space between AADUM and NW1res >= 0.6"
 - block: AADUM_S_9
+  drm: ACTdm-S.9
+  id_source: drm
   status: done
   kind: generated
   line: 7296
   test: auto
   desc: "Space between AADUM and LOGO >= 0.1"
 - block: AADUM_W_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 7257
   desc: "AADUM SIZE = 3x3, 1x1, 0.467x0.467"
   reason: "multi-statement body; manual port required"
 - block: AAres_EN_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 6056
   desc: "PP/NP enclosure of resistor AA >= 0.18um"
   reason: "multi-statement body; manual port required"
 - block: AAres_EX_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 6061
   desc: "Extension of AARES outside of non-silicide AA resistor area >= 0.2um"
   reason: "multi-statement body; manual port required"
 - block: AAres_R_1
+  drm: ACTres-R.1
+  id_source: drm
   status: pending
   kind: complex
   line: 6066
   desc: "Non-silicide AA resistor region should be covered by SAB and implanted by NP or PP"
   reason: "multi-statement body; manual port required"
 - block: AAres_R_2
+  drm: ACTres-R.2
+  id_source: drm
   status: pending
   kind: complex
   line: 6071
   desc: "Non-silicide AA resistor with PP must be inside NW"
   reason: "multi-statement body; manual port required"
 - block: AAres_R_3
+  drm: ACTres-R.3
+  id_source: drm
   status: pending
   kind: complex
   line: 6076
   desc: "It is not allowed dog-bone design at the end of AA resistor for contact pick-up"
   reason: "multi-statement body; manual port required"
 - block: AAres_R_4
+  drm: ACTres-R.4
+  id_source: drm
   status: pending
   kind: complex
   line: 6082
   desc: "For Silicide AA resistor, two sides of AARES must be along the CT edge"
   reason: "multi-statement body; manual port required"
 - block: AAres_S_1_ESD
+  drm: ACTres-S.1
+  id_source: drm
   status: pending
   kind: complex
   line: 6040
   desc: "Space between non-silicide AA resistors area and other implant region >= 0.18um"
   reason: "multi-statement body; manual port required"
 - block: AAres_S_1_HRP
+  drm: ACTres-S.1
+  id_source: drm
   status: pending
   kind: complex
   line: 6045
   desc: "Space between non-silicide AA resistors area and other implant region >= 0.18um"
   reason: "multi-statement body; manual port required"
 - block: AAres_S_1_NP
+  drm: ACTres-S.1
+  id_source: drm
   status: pending
   kind: complex
   line: 6010
   desc: "Space between non-silicide AA resistors area and other implant region >= 0.18um"
   reason: "multi-statement body; manual port required"
 - block: AAres_S_1_NVT1
+  drm: ACTres-S.1
+  id_source: drm
   status: pending
   kind: complex
   line: 6030
   desc: "Space between non-silicide AA resistors area and other implant region >= 0.18um"
   reason: "multi-statement body; manual port required"
 - block: AAres_S_1_NVT3
+  drm: ACTres-S.1
+  id_source: drm
   status: pending
   kind: complex
   line: 6020
   desc: "Space between non-silicide AA resistors area and other implant region >= 0.18um"
   reason: "multi-statement body; manual port required"
 - block: AAres_S_1_PP
+  drm: ACTres-S.1
+  id_source: drm
   status: pending
   kind: complex
   line: 6015
   desc: "Space between non-silicide AA resistors area and other implant region >= 0.18um"
   reason: "multi-statement body; manual port required"
 - block: AAres_S_1_PVT1
+  drm: ACTres-S.1
+  id_source: drm
   status: pending
   kind: complex
   line: 6035
   desc: "Space between non-silicide AA resistors area and other implant region >= 0.18um"
   reason: "multi-statement body; manual port required"
 - block: AAres_S_1_PVT3
+  drm: ACTres-S.1
+  id_source: drm
   status: pending
   kind: complex
   line: 6025
   desc: "Space between non-silicide AA resistors area and other implant region >= 0.18um"
   reason: "multi-statement body; manual port required"
 - block: AAres_S_2
+  drm: ACTres-S.2
+  id_source: drm
   status: pending
   kind: complex
   line: 6050
   desc: "Space between SAB and CT for non-silicide AA resistor = 0.21um"
   reason: "multi-statement body; manual port required"
 - block: AAres_W_1
+  drm: ACTres-W.1
+  id_source: drm
   status: pending
   kind: complex
   line: 6003
   desc: "Non-silicide AA resistor width, and it is suggest that AA resistor length/width ratio >1 for stable Rs  >= 0.4um"
   reason: "multi-statement body; manual port required"
 - block: ACT_A_1
+  drm: ACT-A.1
+  id_source: drm
   status: pending
   kind: complex
   line: 2341
   desc: "AA area >= 0.0384um2"
   reason: "multi-statement body; manual port required"
 - block: ACT_A_2
+  drm: ACT-A.2
+  id_source: drm
   status: pending
   kind: complex
   line: 2346
   desc: "Enclosed area >= 0.08um2"
   reason: "multi-statement body; manual port required"
 - block: ACT_D_1_max
+  drm: ACT-D.1
+  id_source: drm
   status: density
   kind: density
   line: 2359
   desc: "AA density (including dummy AA) in 100umX100um window with step size 50um >= 20%"
   reason: "density check -> density deck"
 - block: ACT_D_1_min
+  drm: ACT-D.1
+  id_source: drm
   status: density
   kind: density
   line: 2354
   desc: "AA density (including dummy AA) in 100umX100um window with step size 50um >= 20%"
   reason: "density check -> density deck"
 - block: ACT_D_2
+  drm: ACT-D.2
+  id_source: drm
   status: density
   kind: density
   line: 2365
   desc: "AA density inside of dummy block area size up 2.5um, >= 10%"
   reason: "density check -> density deck"
 - block: ACT_D_3
+  drm: ACT-D.3
+  id_source: drm
   status: density
   kind: density
   line: 2371
   desc: "AA density gradienct <= 20%"
   reason: "density check -> density deck"
 - block: ACT_D_4_max
+  drm: ACT-D.4
+  id_source: drm
   status: density
   kind: density
   line: 2381
   desc: "Global AA density for fully chip (including dummy AA) >= 25%"
   reason: "density check -> density deck"
 - block: ACT_D_4_min
+  drm: ACT-D.4
+  id_source: drm
   status: density
   kind: density
   line: 2376
   desc: "Global AA density for fully chip (including dummy AA) >= 25%"
   reason: "density check -> density deck"
 - block: ACT_EN_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 2323
   desc: "Enclosure of N+AA by NW (excluding NW interacting with NW1res) >= 0.15um"
   reason: "multi-statement body; manual port required"
 - block: ACT_EN_2
+  id_source: calibre
   status: pending
   kind: complex
   line: 2329
   desc: "Enclosure P+AA by NW >= 0.15um"
   reason: "multi-statement body; manual port required"
 - block: ACT_EN_2a
+  id_source: calibre
   status: pending
   kind: complex
   line: 2335
   desc: "Enclosure P+AA by (NW INTERACT TG) >= 0.31um"
   reason: "multi-statement body; manual port required"
 - block: ACT_L_1
+  drm: ACT-L.1
+  id_source: drm
   status: pending
   kind: complex
   line: 2218
   desc: "Maximum AA length between two contacts, or between one contact and AA line end when AA width < 0.15um <= 25.00um"
   reason: "multi-statement body; manual port required"
 - block: ACT_L_2
+  drm: ACT-L.2
+  id_source: drm
   status: pending
   kind: complex
   line: 2238
   desc: "Maximum AA length of Source Active (without CT, width <= 0.15um) which butted with tap <= 0.5um"
   reason: "multi-statement body; manual port required"
 - block: ACT_R_1
+  drm: ACT-R.1
+  id_source: drm
   status: pending
   kind: complex
   line: 2389
   desc: "AA must be fully covered by (NP OR PP), except NW resistor region"
   reason: "multi-statement body; manual port required"
 - block: ACT_R_3
+  drm: ACT-R.3
+  id_source: drm
   status: pending
   kind: complex
   line: 2268
   desc: "N+ AA is not allowed to be straddle on the boundary of NW1, except NW resistor/LDMOS region"
   reason: "multi-statement body; manual port required"
 - block: ACT_S_1
+  drm: ACT-S.1
+  id_source: drm
   status: pending
   kind: complex
   line: 2247
   desc: "Space between two AAs > = 0.11um"
   reason: "multi-statement body; manual port required"
 - block: ACT_S_1_R
+  drm: ACT-S.1
+  id_source: drm
   status: pending
   kind: complex
   line: 2255
   desc: "Recommended Space between two AAs > = 0.16um"
   reason: "multi-statement body; manual port required"
 - block: ACT_S_1a
+  drm: ACT-S.1
+  id_source: drm
   status: pending
   kind: complex
   line: 2277
   desc: "Space between two AAs at least one AA inside by TG"
   reason: "multi-statement body; manual port required"
 - block: ACT_S_2
+  drm: ACT-S.2
+  id_source: drm
   status: pending
   kind: complex
   line: 2283
   desc: "Space between AAs when one or both AA width greater than 0.2um parallel length >= 0.3,  >= 0.125"
   reason: "multi-statement body; manual port required"
 - block: ACT_S_2a_R
+  drm: ACT-S.2
+  id_source: drm
   status: pending
   kind: complex
   line: 2261
   desc: "Recommended Space between AA and huge AA(area> 2000000um2) is 0.35um"
   reason: "multi-statement body; manual port required"
 - block: ACT_S_3
+  drm: ACT-S.3
+  id_source: drm
   status: pending
   kind: complex
   line: 2290
   desc: "Space to 45 degree bent AA >= 0.18um"
   reason: "multi-statement body; manual port required"
 - block: ACT_S_4
+  drm: ACT-S.4
+  id_source: drm
   status: pending
   kind: complex
   line: 2296
   desc: "Space between U-shape (or O-shape) AA inner edges >= 0.18um"
   reason: "multi-statement body; manual port required"
 - block: ACT_S_5
+  drm: ACT-S.5
+  id_source: drm
   status: pending
   kind: complex
   line: 2301
   desc: "Space between NW and N+AA inside PW except NW resistor region >= 0.15um"
   reason: "multi-statement body; manual port required"
 - block: ACT_S_6
+  drm: ACT-S.6
+  id_source: drm
   status: pending
   kind: complex
   line: 2306
   desc: "Space between NW and N+AA inside TG >= 0.31um"
   reason: "multi-statement body; manual port required"
 - block: ACT_S_7
+  drm: ACT-S.7
+  id_source: drm
   status: pending
   kind: complex
   line: 2312
   desc: "Space between N+AA, which is not enclosed by DNW, and NW which encloses a DNW >= 0.32um"
   reason: "multi-statement body; manual port required"
 - block: ACT_S_8
+  drm: ACT-S.8
+  id_source: drm
   status: pending
   kind: complex
   line: 2318
   desc: "Space between NW and P+ pickup AA except LDMOS region >= 0.15um"
   reason: "multi-statement body; manual port required"
 - block: ACT_W_1
+  drm: ACT-W.1
+  id_source: drm
   status: pending
   kind: complex
   line: 2185
   desc: "AA width >= 0.08um"
   reason: "multi-statement body; manual port required"
 - block: ACT_W_2
+  drm: ACT-W.2
+  id_source: drm
   status: pending
   kind: complex
   line: 2189
   desc: "Width of 45 degree bent AA >= 0.18um"
   reason: "multi-statement body; manual port required"
 - block: ACT_W_3a
+  drm: ACT-W.3a
+  id_source: drm
   status: pending
   kind: complex
   line: 2194
   desc: "Channel width for 0.9/1.2V NMOS/PMOS transistors >= 0.12um"
   reason: "multi-statement body; manual port required"
 - block: ACT_W_3a_R
+  drm: ACT-W.3a
+  id_source: drm
   status: pending
   kind: complex
   line: 2209
   desc: "Recommended Channel width for 0.9/1.2V NMOS/PMOS transistors >= 0.15um"
   reason: "multi-statement body; manual port required"
 - block: ACT_W_3b
+  drm: ACT-W.3a
+  id_source: drm
   status: pending
   kind: complex
   line: 2199
   desc: "Channel width for 1.8/2.5V/3.3V NMOS/PMOS transistors >= 0.21um"
   reason: "multi-statement body; manual port required"
 - block: AR18_5_10_M1
+  id_source: calibre
   status: pending
   kind: complex
   line: 566
   desc: "Max. (M1 area / 1.8v gate area) is 1000 (without effective diode)"
   reason: "multi-statement body; manual port required"
 - block: AR18_5_10_M2
+  id_source: calibre
   status: pending
   kind: complex
   line: 626
   desc: "Max. (M2 area / 1.8v gate area) is 1000 (without effective diode)"
   reason: "multi-statement body; manual port required"
 - block: AR_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 517
   desc: "Max. (Poly area / gate area) is 250"
   reason: "multi-statement body; manual port required"
 - block: AR_2
+  id_source: calibre
   status: pending
   kind: complex
   line: 525
   desc: "Max. (Poly perim*thickness / gate area) is 500"
   reason: "multi-statement body; manual port required"
 - block: AR_3
+  id_source: calibre
   status: pending
   kind: complex
   line: 539
   desc: "Max. (contact area / gate area) is 10"
   reason: "multi-statement body; manual port required"
 - block: AR_4_VIA1
+  id_source: calibre
   status: pending
   kind: complex
   line: 583
   desc: "(VIA1 area / gate area) > 20 (without effective diode)"
   reason: "multi-statement body; manual port required"
 - block: AR_5_10_M1
+  id_source: calibre
   status: pending
   kind: complex
   line: 556
   desc: "Max. (M1 area / gate area) is 5000 (without effective diode)"
   reason: "multi-statement body; manual port required"
 - block: AR_5_10_M2
+  id_source: calibre
   status: pending
   kind: complex
   line: 616
   desc: "Max. (M2 area / gate area) is 5000 (without effective diode)"
   reason: "multi-statement body; manual port required"
 - block: AR_6_9_VIA1
+  id_source: calibre
   status: pending
   kind: complex
   line: 593
   desc: "(VIA1 area / gate area) > 50 (without effective diode)"
   reason: "multi-statement body; manual port required"
 - block: AR_7_11_core
+  id_source: calibre
   status: pending
   kind: complex
   line: 801
   desc: "Max. (RDV area /  gate area) is 200  (without effective diode)"
   reason: "multi-statement body; manual port required"
 - block: AR_7_11_io
+  id_source: calibre
   status: pending
   kind: complex
   line: 792
   desc: "Max. (RDV area / IO gate area) is 20   (without effective diode)"
   reason: "multi-statement body; manual port required"
 - block: AR_8_12
+  id_source: calibre
   status: pending
   kind: complex
   line: 819
   desc: "Max. (RDL side-wall area / gate area) is 1000 (without effective diode)"
   reason: "multi-statement body; manual port required"
 - block: AR_PO_8_12
+  id_source: calibre
   status: pending
   kind: complex
   line: 1087
   desc: "Max. (RDL side-wall area /  gate area) is 1000 (without effective diode)"
   reason: "multi-statement body; manual port required"
 - block: CB_EN_1_EN_2
+  id_source: calibre
   status: pending
   kind: complex
   line: 5775
   desc: "CB edge fully enclosure by T4M1 or T2M1 or T8M1, T4M2 or T2M2 or T8M2 directly underneath PA >= 1.5um"
   reason: "multi-statement body; manual port required"
 - block: CB_S_1
+  drm: CB-S.1
+  id_source: drm
   status: pending
   kind: complex
   line: 5770
   desc: "Space between two CBs >= 5.0um"
   reason: "multi-statement body; manual port required"
 - block: CB_W_1
+  drm: CB-W.1
+  id_source: drm
   status: pending
   kind: complex
   line: 5765
   desc: "CB width  >= 3.0um"
   reason: "multi-statement body; manual port required"
 - block: CHIPEDGE_EN_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 5965
   desc: "Border layer must enclose all chip layout patterns (all chip design, excluding SRINGBLK, SRBLK marking layer)"
   reason: "multi-statement body; manual port required"
 - block: CHIPEDGE_EN_2
+  id_source: calibre
   status: pending
   kind: complex
   line: 5974
   desc: "Enclosure of DNW by the chip edge (CHIPEDGE layer) if it need ICsprout to add seal ring. >= 6.0um"
   reason: "multi-statement body; manual port required"
 - block: CHIPEDGE_EN_3
+  id_source: calibre
   status: pending
   kind: complex
   line: 5979
   desc: "Enclosure of seal ring outer ring outline edge by CHIPEDGE layer if seal ring has been added by designers. >= 1.5"
   reason: "multi-statement body; manual port required"
 - block: COVER_EN_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 5939
   desc: "Cover enclosed by ALPAD >= 1.5um"
   reason: "multi-statement body; manual port required"
 - block: COVER_L_1
+  drm: COVER-L.1
+  id_source: drm
   status: pending
   kind: complex
   line: 5909
   desc: "COVER length (suggest to consult with package vendor) >= 65.0um"
   reason: "multi-statement body; manual port required"
 - block: COVER_S_1
+  drm: COVER-S.1
+  id_source: drm
   status: pending
   kind: complex
   line: 5914
   desc: "Covers space (suggest to consult with package vendor) >= 5.0um"
   reason: "multi-statement body; manual port required"
 - block: COVER_S_2
+  drm: COVER-S.2
+  id_source: drm
   status: pending
   kind: complex
   line: 5920
   desc: "Space between metal pad and metal line  >= 2.5um"
   reason: "multi-statement body; manual port required"
 - block: COVER_W_1
+  drm: COVER-W.1
+  id_source: drm
   status: pending
   kind: complex
   line: 5903
   desc: "COVER width (suggest to consult with package vendor) >= 40.0um"
   reason: "multi-statement body; manual port required"
 - block: CT_EN_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 3965
   desc: "CT must be fully covered by M1 and (AA OR POLY), except SRAMALL region."
   reason: "multi-statement body; manual port required"
 - block: CT_EN_2_R
+  id_source: calibre
   status: pending
   kind: complex
   line: 3986
   desc: "Recomended CT enclosure by AA for all sides >= 0.04um"
   reason: "multi-statement body; manual port required"
 - block: CT_EN_2a
+  id_source: calibre
   status: pending
   kind: complex
   line: 3970
   desc: "CT enclosure by AA for CT >= 0.015um"
   reason: "multi-statement body; manual port required"
 - block: CT_EN_2b
+  id_source: calibre
   status: pending
   kind: complex
   line: 3976
   desc: "CT enclosure by AA for at least two opposite sides >= 0.03um"
   reason: "multi-statement body; manual port required"
 - block: CT_EN_3_R
+  id_source: calibre
   status: pending
   kind: complex
   line: 4014
   desc: "Recommended CT enclosure by poly for all sides to avoid high RC >= 0.06um"
   reason: "multi-statement body; manual port required"
 - block: CT_EN_3a_3b_3c
+  id_source: calibre
   status: pending
   kind: complex
   line: 3993
   desc: "Min CT enclosure by poly is 0.01"
   reason: "multi-statement body; manual port required"
 - block: CT_EN_4a_4b_4c
+  id_source: calibre
   status: pending
   kind: complex
   line: 4022
   desc: "Enclosure by M1 >= 0 um"
   reason: "multi-statement body; manual port required"
 - block: CT_EN_4a_R_4b_R
+  id_source: calibre
   status: pending
   kind: complex
   line: 4048
   desc: "Recomended M1 enclosure of CT to avoide high RC >= 0.04 um"
   reason: "multi-statement body; manual port required"
 - block: CT_EN_4d
+  id_source: calibre
   status: pending
   kind: complex
   line: 4072
   desc: "Enclosure by M1, when M1 width is > 1um. >= 0.04um"
   reason: "multi-statement body; manual port required"
 - block: CT_R_1
+  drm: CT-R.1
+  id_source: drm
   status: pending
   kind: complex
   line: 4079
   desc: "CT is not allowed to land on GATE"
   reason: "multi-statement body; manual port required"
 - block: CT_R_2
+  drm: CT-R.2
+  id_source: drm
   status: pending
   kind: complex
   line: 4083
   desc: "CT is not allowed to interact SAB"
   reason: "multi-statement body; manual port required"
 - block: CT_R_3
+  drm: CT-R.3
+  id_source: drm
   status: pending
   kind: complex
   line: 4089
   desc: "45 degree CT is not allowed"
   reason: "multi-statement body; manual port required"
 - block: CT_R_4
+  drm: CT-R.4
+  id_source: drm
   status: pending
   kind: complex
   line: 4060
   desc: "Recomended at least two CTs for connection except Reserved area, DRC help to mark single CT"
   reason: "multi-statement body; manual port required"
 - block: CT_R_5
+  drm: CT-R.5
+  id_source: drm
   status: pending
   kind: complex
   line: 4094
   desc: "Recomended to put CTs at both source side and butted well tap side. DRC can flag if the tap is butted on source and the tap or source region without CT"
   reason: "multi-statement body; manual port required"
 - block: CT_S_1
+  drm: CT-S.1
+  id_source: drm
   status: pending
   kind: complex
   line: 3912
   desc: "Space between two contacts >= 0.11um"
   reason: "multi-statement body; manual port required"
 - block: CT_S_1a
+  drm: CT-S.1
+  id_source: drm
   status: pending
   kind: complex
   line: 3917
   desc: "Space between CT and 3-neighboring CTs (space is <= 0.15um)  >= 0.14um"
   reason: "multi-statement body; manual port required"
 - block: CT_S_2
+  drm: CT-S.2
+  id_source: drm
   status: pending
   kind: complex
   line: 3925
   desc: "CT space at different nets, except SRAMALL region. >= 0.12um"
   reason: "multi-statement body; manual port required"
 - block: CT_S_3
+  drm: CT-S.3
+  id_source: drm
   status: pending
   kind: complex
   line: 3930
   desc: "Space between AA and contact on POLY >= 0.065um"
   reason: "multi-statement body; manual port required"
 - block: CT_S_4
+  drm: CT-S.4
+  id_source: drm
   status: pending
   kind: complex
   line: 3934
   desc: "Space between POLY and contact on AA for 0.9V/1.2V >= 0.055um"
   reason: "multi-statement body; manual port required"
 - block: CT_S_4_R
+  drm: CT-S.4
+  id_source: drm
   status: pending
   kind: complex
   line: 3941
   desc: "Recomended Space between POLY and contact on AA for 0.9V/1.2V >= 0.06 um"
   reason: "multi-statement body; manual port required"
 - block: CT_S_5
+  drm: CT-S.5
+  id_source: drm
   status: pending
   kind: complex
   line: 3948
   desc: "Space between GATE and contact on AA for 1.8/2.5/3.3V >= 0.09um"
   reason: "multi-statement body; manual port required"
 - block: CT_W_1
+  drm: CT-W.1
+  id_source: drm
   status: pending
   kind: complex
   line: 3895
   desc: "Fixed CT width (square shape) exclude SRAMALL(177;4) FUSEALL, and GRID"
   reason: "multi-statement body; manual port required"
 - block: CT_W_2
+  drm: CT-W.2
+  id_source: drm
   status: pending
   kind: complex
   line: 3905
   desc: "Fixed CT bar width, except rectangular CT in SRAMALL (177;4) FUSEALL region = 0.09um"
   reason: "multi-statement body; manual port required"
 - block: DEUPAD_R_2
+  drm: DEUPAD-R.2
+  id_source: drm
   status: pending
   kind: complex
   line: 6496
   desc: "DEUPAD must fully enclose COVER"
   reason: "multi-statement body; manual port required"
 - block: DEUPAD_R_3
+  drm: DEUPAD-R.3
+  id_source: drm
   status: pending
   kind: complex
   line: 6500
   desc: "Two top metal layers (TM and TM-1) are needed between DEUPAD and device, where the metal design must be solid."
   reason: "multi-statement body; manual port required"
 - block: DEUPAD_R_5
+  drm: DEUPAD-R.5
+  id_source: drm
   status: pending
   kind: complex
   line: 6505
   desc: "ALPADres, MOMLVS1, INDALL, Resistor of TM or TM-1 must be outside of DEUPAD area."
   reason: "multi-statement body; manual port required"
 - block: DEUPAD_R_6
+  drm: DEUPAD-R.6
+  id_source: drm
   status: pending
   kind: complex
   line: 6511
   desc: "For one top metal process: TV-1 pattern is not allowed under the DEUPAD opening area"
   reason: "multi-statement body; manual port required"
 - block: DEUPAD_R_7
+  drm: DEUPAD-R.7
+  id_source: drm
   status: pending
   kind: complex
   line: 6516
   desc: "DEUPAD area must have top via array between (top metal and the top metal directly underneath top metal)"
   reason: "multi-statement body; manual port required"
 - block: DGR_3
+  id_source: calibre
   status: pending
   kind: complex
   line: 289
   desc: "Only shapes of geometry that are orthogonal or 45-degree(0.1d tolerance) angle are allowed, excluding Inductor region."
   reason: "multi-statement body; manual port required"
 - block: DG_EN_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 3003
   desc: "Enclosure of AA by DG(Except pick-up AA) >= 0.25um"
   reason: "multi-statement body; manual port required"
 - block: DG_EN_2
+  id_source: calibre
   status: pending
   kind: complex
   line: 3008
   desc: "Enclosure of AA by DG along GATE poly direction >= 0.25um"
   reason: "multi-statement body; manual port required"
 - block: DG_EN_3
+  id_source: calibre
   status: pending
   kind: complex
   line: 3014
   desc: "Enclosure of GATE by DG, along source/drain direction >= 0.32um"
   reason: "multi-statement body; manual port required"
 - block: DG_EX_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 3019
   desc: "NW extention to DG, Extention = 0 is allowed >= 0.47um"
   reason: "multi-statement body; manual port required"
 - block: DG_EX_2
+  id_source: calibre
   status: pending
   kind: complex
   line: 3024
   desc: "DG extention on NW, Extention = 0 is allowed  >= 0.47um"
   reason: "multi-statement body; manual port required"
 - block: DG_EX_3
+  id_source: calibre
   status: pending
   kind: complex
   line: 3029
   desc: "DG extention on PSUB, Extention = 0 is allowed  >= 0.47um"
   reason: "multi-statement body; manual port required"
 - block: DG_O_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 3034
   desc: "Overlap of DG and NW, Overlap = 0 is allowed  >= 0.47um"
   reason: "multi-statement body; manual port required"
 - block: DG_O_2
+  id_source: calibre
   status: pending
   kind: complex
   line: 3039
   desc: "Overlap of DG and PSUB, Overlap = 0 is allowed >= 0.47um"
   reason: "multi-statement body; manual port required"
 - block: DG_S_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 2977
   desc: "Space between two DGs >= 0.47um"
   reason: "multi-statement body; manual port required"
 - block: DG_S_2
+  id_source: calibre
   status: pending
   kind: complex
   line: 2982
   desc: "Space between DG and MOS AA, overlap is not allowed  >= 0.25um"
   reason: "multi-statement body; manual port required"
 - block: DG_S_3
+  id_source: calibre
   status: pending
   kind: complex
   line: 2988
   desc: "Space between DG and GATE, overlap is not allowed >= 0.32um"
   reason: "multi-statement body; manual port required"
 - block: DG_S_4
+  id_source: calibre
   status: pending
   kind: complex
   line: 2993
   desc: "Space between DG and NW >= 0.47um"
   reason: "multi-statement body; manual port required"
 - block: DG_S_5
+  id_source: calibre
   status: pending
   kind: complex
   line: 2998
   desc: "Space between DG and PSUB >= 0.47um"
   reason: "multi-statement body; manual port required"
 - block: DG_W_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 2972
   desc: "DG width >= 0.47 um"
   reason: "multi-statement body; manual port required"
 - block: DNW_EN_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 2149
   desc: "NW Enclosure of DNW >= 1.00um"
   reason: "multi-statement body; manual port required"
 - block: DNW_EN_2
+  id_source: calibre
   status: pending
   kind: complex
   line: 2155
   desc: "Enclosure of N+ AA >= 0.55um"
   reason: "multi-statement body; manual port required"
 - block: DNW_O_1
+  drm: DNW-O.1
+  id_source: drm
   status: pending
   kind: complex
   line: 2159
   desc: "Overlap of NW and DNW. >= 0.40um"
   reason: "multi-statement body; manual port required"
 - block: DNW_R_1
+  drm: DNW-R.1
+  id_source: drm
   status: pending
   kind: complex
   line: 2164
   desc: "It is recommanded DNW be enclosed by NW"
   reason: "multi-statement body; manual port required"
 - block: DNW_R_3
+  drm: DNW-R.3
+  id_source: drm
   status: pending
   kind: complex
   line: 2173
   desc: "Floating TPW is not allowed. DRC flags TPW not TOUCH CT in P+ pickup AA"
   reason: "multi-statement body; manual port required"
 - block: DNW_S_1
+  drm: DNW-S.1
+  id_source: drm
   status: pending
   kind: complex
   line: 2118
   desc: "Space between two DNWs >= 3.50um"
   reason: "multi-statement body; manual port required"
 - block: DNW_S_2a
+  drm: DNW-S.2a
+  id_source: drm
   status: pending
   kind: complex
   line: 2123
   desc: "Space between DNW and NW at different net >= 2.35um"
   reason: "multi-statement body; manual port required"
 - block: DNW_S_3
+  drm: DNW-S.3
+  id_source: drm
   status: pending
   kind: complex
   line: 2128
   desc: "Space between TPW and (TPW OR PW1) >= 0.80um"
   reason: "multi-statement body; manual port required"
 - block: DNW_S_4
+  drm: DNW-S.4
+  id_source: drm
   status: pending
   kind: complex
   line: 2135
   desc: "Space between TPW and (TPW OR PW) when at least one TPW OR PW interact DG >= 1.20um"
   reason: "multi-statement body; manual port required"
 - block: DNW_S_5
+  drm: DNW-S.5
+  id_source: drm
   status: pending
   kind: complex
   line: 2144
   desc: "Space between DNW and N+AA >= 1.60um"
   reason: "multi-statement body; manual port required"
 - block: DNW_W_1
+  drm: DNW-W.1
+  id_source: drm
   status: pending
   kind: complex
   line: 2113
   desc: "DNW width >= 3.00um"
   reason: "multi-statement body; manual port required"
 - block: EFU_1b_G
+  id_source: calibre
   status: pending
   kind: complex
   line: 6384
   desc: "FUSEALL (292;12) must interact with EFUSEALL (293;12) region"
   reason: "multi-statement body; manual port required"
 - block: EFU_1c_G
+  id_source: calibre
   status: pending
   kind: complex
   line: 6388
   desc: "FUSEALL (292;12) must fully cover EFUSEALL (293;12) region"
   reason: "multi-statement body; manual port required"
 - block: EFU_2b_G
+  id_source: calibre
   status: pending
   kind: complex
   line: 6392
   desc: "EFUSEALL (293;12) must interact with POEFUSEBLK(294;12)"
   reason: "multi-statement body; manual port required"
 - block: EFU_2c_G
+  id_source: calibre
   status: pending
   kind: complex
   line: 6396
   desc: "EFUSE (293;12) must fully cover POEFUSEBLK(294;12)"
   reason: "multi-statement body; manual port required"
 - block: ESDN_10
+  id_source: calibre
   status: pending
   kind: guideline
   line: 8621
   desc: "Minimum ESD implant to ACT space >= 0.4"
   reason: "guideline rule; needs manual port from DRM 3.3 text"
 - block: ESDN_11
+  id_source: calibre
   status: pending
   kind: guideline
   line: 8625
   desc: "ESD implant can't overlap Poly"
   reason: "guideline rule; needs manual port from DRM 3.3 text"
 - block: ESDN_12
+  id_source: calibre
   status: pending
   kind: guideline
   line: 8630
   desc: "Unit finger width (F) of NMOS for ESD protection device >= 30um"
   reason: "guideline rule; needs manual port from DRM 3.3 text"
 - block: ESDN_13_R
+  id_source: calibre
   status: pending
   kind: guideline
   line: 8646
   desc: "Total channel width of ESD NMOS. The total channel width is calculated by the ESD MOS in the same Drain connection. The connectivity can be formed by all metal, via, ALPA, PA and MD but not broken by "
   reason: "guideline rule; needs manual port from DRM 3.3 text"
 - block: ESDN_1_SEDP_1
+  id_source: calibre
   status: pending
   kind: guideline
   line: 8584
   desc: "Minimum ACT extnsion of CT on SOURCE >= 0.15"
   reason: "guideline rule; needs manual port from DRM 3.3 text"
 - block: ESDN_2_ESDP_2
+  id_source: calibre
   status: pending
   kind: guideline
   line: 8589
   desc: "Minimum CT to Poly space on SOURCE >= 0.15"
   reason: "guideline rule; needs manual port from DRM 3.3 text"
 - block: ESDN_3
+  id_source: calibre
   status: pending
   kind: guideline
   line: 8667
   desc: "Channel length of 3.3V I/O NMOS for protection device. >= 0.5um"
   reason: "guideline rule; needs manual port from DRM 3.3 text"
 - block: ESDN_4_ESDP_4
+  id_source: calibre
   status: pending
   kind: guideline
   line: 8593
   desc: "Minimum SAB overlap Poly on Drain >= 0.05"
   reason: "guideline rule; needs manual port from DRM 3.3 text"
 - block: ESDN_5_ESDP_5
+  id_source: calibre
   status: pending
   kind: guideline
   line: 8597
   desc: "Minimum SAB to Poly on Drain space >= 1.29"
   reason: "guideline rule; needs manual port from DRM 3.3 text"
 - block: ESDN_6_ESDP_6
+  id_source: calibre
   status: pending
   kind: guideline
   line: 8601
   desc: "Minimum SAB to CT on Drain space >= 0.21"
   reason: "guideline rule; needs manual port from DRM 3.3 text"
 - block: ESDN_7_ESDP_7
+  id_source: calibre
   status: pending
   kind: guideline
   line: 8606
   desc: "Minimum SAB to ACT space >= 0.21"
   reason: "guideline rule; needs manual port from DRM 3.3 text"
 - block: ESDN_8_ESDP_8
+  id_source: calibre
   status: pending
   kind: guideline
   line: 8611
   desc: "Minimum SAB overlap ACT >= 1"
   reason: "guideline rule; needs manual port from DRM 3.3 text"
 - block: ESDN_9
+  id_source: calibre
   status: pending
   kind: guideline
   line: 8616
   desc: "Minimum ESD implant to Poly space >= 0.4"
   reason: "guideline rule; needs manual port from DRM 3.3 text"
 - block: ESDP_10_R
+  id_source: calibre
   status: pending
   kind: guideline
   line: 8653
   desc: "Total channel width of ESD PMOS. The total channel width is calculated by the ESD MOS in the same Drain connection. The connectivity can be formed by all metal, via, ALPA, PA and MD but not broken by "
   reason: "guideline rule; needs manual port from DRM 3.3 text"
 - block: ESDP_3
+  id_source: calibre
   status: pending
   kind: guideline
   line: 8672
   desc: "Channel length of 3.3V I/O PMOS for protection device. >= 0.4um, <=0.5"
   reason: "guideline rule; needs manual port from DRM 3.3 text"
 - block: ESDP_9
+  id_source: calibre
   status: pending
   kind: guideline
   line: 8636
   desc: "Unit finger width (F) of PMOS for ESD protection device >= 30um"
   reason: "guideline rule; needs manual port from DRM 3.3 text"
 - block: ESD_A_1
+  drm: ESD-A.1
+  id_source: drm
   status: pending
   kind: guideline
   line: 8719
   desc: "ESD1 area >= 0.6um2"
   reason: "guideline rule; needs manual port from DRM 3.3 text"
 - block: ESD_A_2
+  drm: ESD-A.2
+  id_source: drm
   status: pending
   kind: guideline
   line: 8724
   desc: "ESD1 enclosed area >= 0.6um2"
   reason: "guideline rule; needs manual port from DRM 3.3 text"
 - block: ESD_S_1
+  drm: ESD-S.1
+  id_source: drm
   status: pending
   kind: guideline
   line: 8714
   desc: "Space between two ESD1s. Merge if space is less than this value. >= 0.47um"
   reason: "guideline rule; needs manual port from DRM 3.3 text"
 - block: ESD_W_1
+  drm: ESD-W.1
+  id_source: drm
   status: pending
   kind: guideline
   line: 8708
   desc: "ESD1 width >= 0.47um"
   reason: "guideline rule; needs manual port from DRM 3.3 text"
 - block: HRP_EN_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 6437
   desc: "HRP enclosure of high resistance poly >= 0.20um"
   reason: "multi-statement body; manual port required"
 - block: HRP_EX_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 6442
   desc: "SAB extension outside of high resistance poly >= 0.22um"
   reason: "multi-statement body; manual port required"
 - block: HRP_O_1
+  drm: HRP-O.1
+  id_source: drm
   status: pending
   kind: complex
   line: 6446
   desc: "PP overlap with SAB = 0.30um"
   reason: "multi-statement body; manual port required"
 - block: HRP_R_1
+  drm: HRP-R.1
+  id_source: drm
   status: pending
   kind: complex
   line: 6453
   desc: "It is not allowed (NP,PP) overlap HPR region (when checking the rule, size down the HPR by 0.3um along the current direction)"
   reason: "multi-statement body; manual port required"
 - block: HRP_R_2
+  drm: HRP-R.2
+  id_source: drm
   status: pending
   kind: complex
   line: 6460
   desc: "HPR edge should align with SAB edge"
   reason: "multi-statement body; manual port required"
 - block: HRP_S_1
+  drm: HRP-S.1
+  id_source: drm
   status: pending
   kind: complex
   line: 6421
   desc: "Space between two HRP >= 0.21um"
   reason: "multi-statement body; manual port required"
 - block: HRP_S_2
+  drm: HRP-S.2
+  id_source: drm
   status: pending
   kind: complex
   line: 6425
   desc: "Space between HRP region and NMOS poly >= 0.16um"
   reason: "multi-statement body; manual port required"
 - block: HRP_S_3
+  drm: HRP-S.3
+  id_source: drm
   status: pending
   kind: complex
   line: 6431
   desc: "Fixed Space between SAB and CT in HRP region is 0.21um"
   reason: "multi-statement body; manual port required"
 - block: HRP_W_1
+  drm: HRP-W.1
+  id_source: drm
   status: pending
   kind: complex
   line: 6411
   desc: "Width of HRP >= 0.21um"
   reason: "multi-statement body; manual port required"
 - block: HRP_W_2
+  drm: HRP-W.2
+  id_source: drm
   status: pending
   kind: complex
   line: 6416
   desc: "Width of high resistance poly >= 2.00um"
   reason: "multi-statement body; manual port required"
 - block: LU_R_2
+  drm: LU-R.2
+  id_source: drm
   status: pending
   kind: guideline
   line: 9151
   desc: "Guard ring should be used to surround AA injector or a group of AA injectors which are connected to an I/O pad"
   reason: "guideline rule; needs manual port from DRM 3.3 text"
 - block: LU_S_1a
+  drm: LU-S.1a
+  id_source: drm
   status: pending
   kind: guideline
   line: 9170
   desc: "For 0.9/1.2V core N/PMOS AA connected to an I/O pad"
   reason: "guideline rule; needs manual port from DRM 3.3 text"
 - block: LU_S_1b
+  drm: LU-S.1a
+  id_source: drm
   status: pending
   kind: guideline
   line: 9184
   desc: "LU.3a-LU.3d define minimum space (S1) between NMOS and PMOS with either one of NMOS or PMOS AA connected to I/O pad. (Fig.1)."
   reason: "guideline rule; needs manual port from DRM 3.3 text"
 - block: LU_S_1c
+  drm: LU-S.1a
+  id_source: drm
   status: pending
   kind: guideline
   line: 9200
   desc: "LU.3a-LU.3d define minimum space (S1) between NMOS and PMOS with either one of NMOS or PMOS AA connected to I/O pad. (Fig.1)."
   reason: "guideline rule; needs manual port from DRM 3.3 text"
 - block: LU_S_1d
+  drm: LU-S.1a
+  id_source: drm
   status: pending
   kind: guideline
   line: 9216
   desc: "For 3.3 V N/PMOS (or 2.5V overdrive 3.3V) AA connected to an I/O pad"
   reason: "guideline rule; needs manual port from DRM 3.3 text"
 - block: LU_S_2_NTAP
+  drm: LU-S.2
+  id_source: drm
   status: pending
   kind: guideline
   line: 9290
   desc: "Space (S2) from any point within the Source/Drain region to the nearest pickup AA region inside the same well for I/O and internal circuits. (Fig.2)."
   reason: "guideline rule; needs manual port from DRM 3.3 text"
 - block: LU_S_2_PTAP
+  drm: LU-S.2
+  id_source: drm
   status: pending
   kind: guideline
   line: 9302
   desc: "Space (S2) from any point within the Source/Drain region to the nearest pickup AA region inside the same well for I/O and internal circuits.(Fig. 7.3.14-2)"
   reason: "guideline rule; needs manual port from DRM 3.3 text"
 - block: LU_W_1
+  drm: LU-W.1
+  id_source: drm
   status: pending
   kind: guideline
   line: 9160
   desc: "Guard-ring width for AA injector connected to an I/O pad"
   reason: "guideline rule; needs manual port from DRM 3.3 text"
 - block: MET1_A_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 4179
   desc: "M1 area >= 0.042um2"
   reason: "multi-statement body; manual port required"
 - block: MET1_A_2
+  id_source: calibre
   status: pending
   kind: complex
   line: 4185
   desc: "Enclosed dielectric area by M1 >= 0.18um2"
   reason: "multi-statement body; manual port required"
 - block: MET1_D_1_max
+  id_source: calibre
   status: density
   kind: density
   line: 4200
   desc: "M1 density (including dummy) in 100umX100um window with step size 50um. INDALL/GRID/SRINGBLK covered areas are excluded for this rule checking <= 80%"
   reason: "density check -> density deck"
 - block: MET1_D_1_min
+  id_source: calibre
   status: density
   kind: density
   line: 4194
   desc: "M1 density (including dummy) in 100umX100um window with step size 50um. INDALL/GRID/SRINGBLK covered areas are excluded for this rule checking >= 10%"
   reason: "density check -> density deck"
 - block: MET1_D_2
+  id_source: calibre
   status: density
   kind: density
   line: 4206
   desc: "M1 average density inside the {SIZE dummy block BY 2.5um} area in 100umX100um window with step size 50um >= 10%"
   reason: "density check -> density deck"
 - block: MET1_D_3
+  id_source: calibre
   status: density
   kind: density
   line: 4214
   desc: "The difference between M1 density in 100x100 window (including dummy)"
   reason: "density check -> density deck"
 - block: MET1_S_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 4133
   desc: "Space between two M1s, DRC donBFt flag 89 to 90 degree spaces in the INDALL region. >= 0.09um"
   reason: "multi-statement body; manual port required"
 - block: MET1_S_1_R
+  id_source: calibre
   status: pending
   kind: complex
   line: 4144
   desc: "Recomended pace between two M1s. >= 0.12um"
   reason: "multi-statement body; manual port required"
 - block: MET1_S_2
+  id_source: calibre
   status: pending
   kind: complex
   line: 4153
   desc: "Min Space between two M1 is 0.15 um when one or both M1 width >= 0.42um, and the parallel run length of two M1s is >= 0.42um"
   reason: "multi-statement body; manual port required"
 - block: MET1_S_3
+  id_source: calibre
   status: pending
   kind: complex
   line: 4158
   desc: "Min Space between two M1 is 0.5 um when one or both M1 width >= 1.5um, and the parallel run length of two M1s is >= 1.5um"
   reason: "multi-statement body; manual port required"
 - block: MET1_S_4
+  id_source: calibre
   status: pending
   kind: complex
   line: 4163
   desc: "Space between metal lines with one or both are 45 degree,  >= 0.19um"
   reason: "multi-statement body; manual port required"
 - block: MET1_S_5
+  id_source: calibre
   status: pending
   kind: complex
   line: 4169
   desc: "Minimum Space at metal1 line-end(W<0.11um) in a dense-line-end configuration: if metal1 has parallel run length with opposite metal1 along 2 adjacent edge metal1 (any one edge < 0.11um distance from t"
   reason: "multi-statement body; manual port required"
 - block: MET1_W_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 4113
   desc: "M1 width >= 0.09um"
   reason: "multi-statement body; manual port required"
 - block: MET1_W_2
+  id_source: calibre
   status: pending
   kind: complex
   line: 4119
   desc: "Width of metal1 with 45 degree,  >= 0.19um"
   reason: "multi-statement body; manual port required"
 - block: MET1_W_3
+  id_source: calibre
   status: pending
   kind: complex
   line: 4125
   desc: "Minimum M1 width adjoining a huge non-metal region [ area > 2000000 um2], non-metal region is defined as (NOT (Mx OR MxDUM)) >= 0.35um"
   reason: "multi-statement body; manual port required"
 - block: MOM_R_1
+  drm: MOM-R.1
+  id_source: drm
   status: pending
   kind: complex
   line: 9346
   desc: "It is not allowed:"
   reason: "multi-statement body; manual port required"
 - block: MOM_R_2
+  drm: MOM-R.2
+  id_source: drm
   status: pending
   kind: complex
   line: 9371
   desc: "MOMLVS1 and MOMMKn layers are must for MOM device. DRC checking is based on the label text by MOMLVS1 layer. Possible label texts and related MOMMKn follow the Table-1. DRC need flag the stacked MOM s"
   reason: "multi-statement body; manual port required"
 - block: MOM_S_1
+  drm: MOM-S.1
+  id_source: drm
   status: pending
   kind: complex
   line: 9359
   desc: "The space between (Mn AND MOMMKn AND MOMLVS1) and Vn/Vn-1 (n = 1~8) outside of MOMLVS1, whereVn-1 is the via underneath Mn, and Vn is the via above Mn. Vn can be inter-via or T4V1 or T4V2. >= 0.11um"
   reason: "multi-statement body; manual port required"
 - block: NP_A_1
+  drm: NP-A.1
+  id_source: drm
   status: pending
   kind: complex
   line: 3686
   desc: "NP area >= 0.12um2"
   reason: "multi-statement body; manual port required"
 - block: NP_A_2
+  drm: NP-A.2
+  id_source: drm
   status: pending
   kind: complex
   line: 3690
   desc: "NP enclosed area >= 0.12um2"
   reason: "multi-statement body; manual port required"
 - block: NP_A_3
+  drm: NP-A.3
+  id_source: drm
   status: pending
   kind: complex
   line: 3694
   desc: "Minimum area of butted NW TAP >= 0.04um2"
   reason: "multi-statement body; manual port required"
 - block: NP_EN_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 3654
   desc: "AA enclosure by NP, except the SRAMALL region. >= 0.02um"
   reason: "multi-statement body; manual port required"
 - block: NP_EN_2
+  id_source: calibre
   status: pending
   kind: complex
   line: 3660
   desc: "N+AA enclosure by NP, except the SRAMALL region. >= 0.12um"
   reason: "multi-statement body; manual port required"
 - block: NP_EN_3
+  id_source: calibre
   status: pending
   kind: complex
   line: 3666
   desc: "Minimum NP Enclosure PO >= 0.15um"
   reason: "multi-statement body; manual port required"
 - block: NP_EX_1_EX_1a
+  id_source: calibre
   status: pending
   kind: complex
   line: 3673
   desc: "NP extension outside of NMOS GATE poly when NP edge is on AA . >= 0.3um"
   reason: "multi-statement body; manual port required"
 - block: NP_O_1
+  drm: NP-O.1
+  id_source: drm
   status: pending
   kind: complex
   line: 3682
   desc: "Overlap of NP and AA >= 0.12um"
   reason: "multi-statement body; manual port required"
 - block: NP_S_1
+  drm: NP-S.1
+  id_source: drm
   status: pending
   kind: complex
   line: 3609
   desc: "Space between two NPs. >= 0.18um"
   reason: "multi-statement body; manual port required"
 - block: NP_S_2
+  drm: NP-S.2
+  id_source: drm
   status: pending
   kind: complex
   line: 3614
   desc: "Space between NP and P+ AA inside NW >= 0.12um"
   reason: "multi-statement body; manual port required"
 - block: NP_S_3
+  drm: NP-S.3
+  id_source: drm
   status: pending
   kind: complex
   line: 3621
   desc: "Space between NP and P+ pick-up AA inside PW >= 0.02um"
   reason: "multi-statement body; manual port required"
 - block: NP_S_4
+  drm: NP-S.4
+  id_source: drm
   status: pending
   kind: complex
   line: 3628
   desc: "Space between NP and butted P+AA (except SRAM area). = 0.00um"
   reason: "multi-statement body; manual port required"
 - block: NP_S_5
+  drm: NP-S.5
+  id_source: drm
   status: pending
   kind: complex
   line: 3634
   desc: "Space between NP and PMOS GATE >= 0.3um"
   reason: "multi-statement body; manual port required"
 - block: NP_S_6
+  drm: NP-S.6
+  id_source: drm
   status: pending
   kind: complex
   line: 3641
   desc: "Butted P+ pick-up AA space to PO in the same AA (the butted N+AA extending <0.16um) is 0.3"
   reason: "multi-statement body; manual port required"
 - block: NP_W_1
+  drm: NP-W.1
+  id_source: drm
   status: pending
   kind: complex
   line: 3604
   desc: "NP width. Single-point-interaction is allowed. >= 0.18um"
   reason: "multi-statement body; manual port required"
 - block: NVT1_A_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 2783
   desc: "NVT1 area >= 0.18um2"
   reason: "multi-statement body; manual port required"
 - block: NVT1_A_2
+  id_source: calibre
   status: pending
   kind: complex
   line: 2787
   desc: "NVT1 enclosed area >= 0.18um2"
   reason: "multi-statement body; manual port required"
 - block: NVT1_EX_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 2770
   desc: "NVT1 extension outside of GATE along source/drain direction >= 0.180um"
   reason: "multi-statement body; manual port required"
 - block: NVT1_EX_2
+  id_source: calibre
   status: pending
   kind: complex
   line: 2777
   desc: "NVT1 extension outside of AA along GATE poly length direction. >= 0.15um"
   reason: "multi-statement body; manual port required"
 - block: NVT1_R_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 2792
   desc: "It is not allowed NVT1 overlap with PSUB, P+ active AA(exclude pick-up AA),DG or TG"
   reason: "multi-statement body; manual port required"
 - block: NVT1_S_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 2741
   desc: "Space between two NVT1s >= 0.18um"
   reason: "multi-statement body; manual port required"
 - block: NVT1_S_2
+  id_source: calibre
   status: pending
   kind: complex
   line: 2746
   desc: "Space between NVT1 and GATE along source/drain direction >= 0.180um"
   reason: "multi-statement body; manual port required"
 - block: NVT1_S_3
+  id_source: calibre
   status: pending
   kind: complex
   line: 2754
   desc: "Space between NVT1 and AA along poly length direction. >= 0.15um"
   reason: "multi-statement body; manual port required"
 - block: NVT1_S_4
+  id_source: calibre
   status: pending
   kind: complex
   line: 2762
   desc: "NVT1 space to non-silicide AA >=0.21"
   reason: "multi-statement body; manual port required"
 - block: NVT1_W_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 2736
   desc: "NVT1 width. Single-point-interaction is allowed. >= 0.18um"
   reason: "multi-statement body; manual port required"
 - block: NVT3_A_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 2641
   desc: "NVT3 area >= 0.18um2"
   reason: "multi-statement body; manual port required"
 - block: NVT3_A_2
+  id_source: calibre
   status: pending
   kind: complex
   line: 2646
   desc: "NVT3 Enclosed area >= 0.18um2"
   reason: "multi-statement body; manual port required"
 - block: NVT3_EX_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 2627
   desc: "NVT3 extension outside of GATE along source/drain direction >= 0.18um"
   reason: "multi-statement body; manual port required"
 - block: NVT3_EX_2
+  id_source: calibre
   status: pending
   kind: complex
   line: 2634
   desc: "NVT3 extension outside of MOS AA along GATE poly length direction. >= 0.15um"
   reason: "multi-statement body; manual port required"
 - block: NVT3_R_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 2651
   desc: "It is not allowed NVT3 overlap with PSUB, P+ active AA(exclude pick-up AA), NVT1, DG or TG"
   reason: "multi-statement body; manual port required"
 - block: NVT3_S_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 2602
   desc: "Space between two NVT3s >= 0.18um"
   reason: "multi-statement body; manual port required"
 - block: NVT3_S_2
+  id_source: calibre
   status: pending
   kind: complex
   line: 2607
   desc: "Space between NVT3 and GATE along source/drain direction >= 0.180um"
   reason: "multi-statement body; manual port required"
 - block: NVT3_S_3
+  id_source: calibre
   status: pending
   kind: complex
   line: 2613
   desc: "Space between NVT3 and AA along GATE poly direction, excluding SRAM region >= 0.15um"
   reason: "multi-statement body; manual port required"
 - block: NVT3_S_4
+  id_source: calibre
   status: pending
   kind: complex
   line: 2621
   desc: "NVT3 space to non-silicide AA >=0.21"
   reason: "multi-statement body; manual port required"
 - block: NVT3_W_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 2597
   desc: "NVT3 width. Single-point-interaction is allowed. >= 0.18um"
   reason: "multi-statement body; manual port required"
 - block: NW1_A_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 2453
   desc: "NW1 area >= 0.30um2"
   reason: "multi-statement body; manual port required"
 - block: NW1_A_2
+  id_source: calibre
   status: pending
   kind: complex
   line: 2458
   desc: "Enclosed area >= 0.3um2"
   reason: "multi-statement body; manual port required"
 - block: NW1_R_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 2463
   desc: "Floating NW1 is not allowed."
   reason: "multi-statement body; manual port required"
 - block: NW1_S_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 2414
   desc: "Space between NW1s >= 0. 47um"
   reason: "multi-statement body; manual port required"
 - block: NW1_S_2
+  id_source: calibre
   status: pending
   kind: complex
   line: 2419
   desc: "Space between 0.9/1.2V NW1s at different nets >= 1.0um"
   reason: "multi-statement body; manual port required"
 - block: NW1_S_3
+  id_source: calibre
   status: pending
   kind: complex
   line: 2424
   desc: "Space between 0.9/1.2V NW1 and 1.8/2.5/3.3V NW1 at different nets. >= 1.20um"
   reason: "multi-statement body; manual port required"
 - block: NW1_S_4
+  id_source: calibre
   status: pending
   kind: complex
   line: 2434
   desc: "Space between 1.8/2.5/3.3V NW1s at same nets. >= 0.47um"
   reason: "multi-statement body; manual port required"
 - block: NW1_S_5
+  id_source: calibre
   status: pending
   kind: complex
   line: 2441
   desc: "Space between 1.8/2.5/3.3V NW1s at different nets. >= 1.2 um"
   reason: "multi-statement body; manual port required"
 - block: NW1_W_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 2408
   desc: "NW1 width >= 0. 47um"
   reason: "multi-statement body; manual port required"
 - block: NWresAA_EN_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 6139
   desc: "AA enclosure of NW-Resistor >= 0.90um"
   reason: "multi-statement body; manual port required"
 - block: NWresAA_EN_2
+  id_source: calibre
   status: pending
   kind: complex
   line: 6144
   desc: "SAB enclosure of AA >= 0.20um"
   reason: "multi-statement body; manual port required"
 - block: NWresAA_EN_3
+  id_source: calibre
   status: pending
   kind: complex
   line: 6152
   desc: "Enclosure of SAB and related NW >= 0.28um"
   reason: "multi-statement body; manual port required"
 - block: NWresAA_EN_4
+  id_source: calibre
   status: pending
   kind: complex
   line: 6161
   desc: "NW enclosure of CT >= 0.28um"
   reason: "multi-statement body; manual port required"
 - block: NWresAA_EX_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 6167
   desc: "Extension of NW1res outside of AA >= 0.20um"
   reason: "multi-statement body; manual port required"
 - block: NWresAA_O_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 6172
   desc: "Overlap of a NP and SAB (SAB INTERACT NW1res) >= 0.38um"
   reason: "multi-statement body; manual port required"
 - block: NWresAA_R_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 6180
   desc: "NW resistor must be covered by SAB except CT area"
   reason: "multi-statement body; manual port required"
 - block: NWresAA_R_2
+  id_source: calibre
   status: pending
   kind: complex
   line: 6187
   desc: "recommanded to use rectangle shape resistor for the spice simulation accuracy. DRC flag (NW resistor AND NW) not a rectangle"
   reason: "multi-statement body; manual port required"
 - block: NWresAA_R_4
+  id_source: calibre
   status: pending
   kind: complex
   line: 6193
   desc: "In one NW resistor"
   reason: "multi-statement body; manual port required"
 - block: NWresAA_S_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 6105
   desc: "Space between NW of NW resistors and un-related implant region >= 0.60um"
   reason: "multi-statement body; manual port required"
 - block: NWresAA_S_2
+  id_source: calibre
   status: pending
   kind: complex
   line: 6120
   desc: "Space between SAB and CT for NW ressitor = 0.28 um"
   reason: "multi-statement body; manual port required"
 - block: NWresAA_S_3
+  id_source: calibre
   status: pending
   kind: complex
   line: 6127
   desc: "Space between NW resistor and (NW resistor OR NW) >= 1.2um"
   reason: "multi-statement body; manual port required"
 - block: NWresAA_S_4
+  id_source: calibre
   status: pending
   kind: complex
   line: 6133
   desc: "Space between NW resistor and NP = 0"
   reason: "multi-statement body; manual port required"
 - block: NWresAA_W_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 6099
   desc: "NW-Resistor width,and suggest NW resistor length/width ratio > 5,length >= 20um for SPICE simulation accuracy >= 1.8 um"
   reason: "multi-statement body; manual port required"
 - block: NWresSTI_EN_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 6236
   desc: "(AA INTERACT NW1res) enclosure CT = 0.28 um"
   reason: "multi-statement body; manual port required"
 - block: NWresSTI_EN_2
+  id_source: calibre
   status: pending
   kind: complex
   line: 6243
   desc: "NP enclosure of AA interact NW1res >= 0.38um"
   reason: "multi-statement body; manual port required"
 - block: NWresSTI_EN_3
+  id_source: calibre
   status: pending
   kind: complex
   line: 6249
   desc: "NW enclosure of silicide CT >= 0.28um"
   reason: "multi-statement body; manual port required"
 - block: NWresSTI_EX_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 6254
   desc: "Extension of NW1res outside of NW >= 0.20um"
   reason: "multi-statement body; manual port required"
 - block: NWresSTI_EX_2
+  id_source: calibre
   status: pending
   kind: complex
   line: 6259
   desc: "AA extention outside of NW resistor >= 0.28um"
   reason: "multi-statement body; manual port required"
 - block: NWresSTI_R_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 6265
   desc: "NW Resistor must be fully covered by SAB except for CT area"
   reason: "multi-statement body; manual port required"
 - block: NWresSTI_R_2
+  id_source: calibre
   status: pending
   kind: complex
   line: 6270
   desc: "NW1res(ineract with NP) must not overlap with AAdm,POLYdm,PP,ULLD,PVT3,NVT3,PVT1,NVT1,NPR,HRP and ESD"
   reason: "multi-statement body; manual port required"
 - block: NWresSTI_R_3
+  id_source: calibre
   status: pending
   kind: complex
   line: 6284
   desc: "recommanded to use rectangle shape resistor for the spice simulation accuracy. DRC flag (NW resistor AND NW) not a rectangle"
   reason: "multi-statement body; manual port required"
 - block: NWresSTI_S_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 6221
   desc: "Space between NW resistor and adjacent AA >= 0.50um"
   reason: "multi-statement body; manual port required"
 - block: NWresSTI_S_2
+  id_source: calibre
   status: pending
   kind: complex
   line: 6225
   desc: "Space between NW1res to silicided AA area >= 0.00um"
   reason: "multi-statement body; manual port required"
 - block: NWresSTI_S_3
+  id_source: calibre
   status: pending
   kind: complex
   line: 6230
   desc: "Space between NW STI resistor and (NW STI resistor OR NW) >= 1.2um."
   reason: "multi-statement body; manual port required"
 - block: NWresSTI_W_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 6216
   desc: "NW-Resistor width and suggest NW resistor length/width ratio > 5,length >= 20um for SPICE simulation accuracy >= 1.8um"
   reason: "multi-statement body; manual port required"
 - block: PODUM_R_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 7387
   desc: "PODUM can not overlap with CT"
   reason: "multi-statement body; manual port required"
 - block: PODUM_S_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 7335
   desc: "PODUM space if PODUM size is 2.4um*2.4um >= 2.6"
   reason: "multi-statement body; manual port required"
 - block: PODUM_S_10
+  id_source: calibre
   status: done
   kind: generated
   line: 7374
   test: manual-needed
   desc: "Space between PODUM and CHIPBLK >= 0.6"
 - block: PODUM_S_11
+  id_source: calibre
   status: done
   kind: generated
   line: 7379
   test: manual-needed
   desc: "Space between PODUM and PODUMB >= 2"
 - block: PODUM_S_12
+  id_source: calibre
   status: done
   kind: generated
   line: 7383
   test: manual-needed
   desc: "Space between PODUM and DMYBLK >= 2"
 - block: PODUM_S_2
+  id_source: calibre
   status: pending
   kind: complex
   line: 7339
   desc: "PODUM space if PODUM size is 0.92um*0.92um >= 0.68"
   reason: "multi-statement body; manual port required"
 - block: PODUM_S_3
+  id_source: calibre
   status: pending
   kind: complex
   line: 7343
   desc: "PODUM space if PODUM size is 0.381um*0.381um >= 0.36"
   reason: "multi-statement body; manual port required"
 - block: PODUM_S_4
+  id_source: calibre
   status: done
   kind: generated
   line: 7347
   test: manual-needed
   desc: "Space between PODUM and AA, PODUM can not overlap with AA  >= 0.8"
 - block: PODUM_S_5
+  id_source: calibre
   status: done
   kind: generated
   line: 7352
   test: manual-needed
   desc: "Space between PODUM and Poly, PODUM can not overlap with Poly >= 0.8"
 - block: PODUM_S_6
+  id_source: calibre
   status: done
   kind: generated
   line: 7357
   test: manual-needed
   desc: "Space between PODUM and NW boundary >= 0.3"
 - block: PODUM_S_7
+  id_source: calibre
   status: done
   kind: generated
   line: 7362
   test: manual-needed
   desc: "Space between PODUM and NW1res >= 0.6"
 - block: PODUM_S_8
+  id_source: calibre
   status: done
   kind: generated
   line: 7366
   test: manual-needed
   desc: "Space between PODUM and LOGO >= 0.1"
 - block: PODUM_S_9
+  id_source: calibre
   status: done
   kind: generated
   line: 7370
   test: manual-needed
   desc: "Space between PODUM and INDALL >= 2"
 - block: PODUM_W_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 7331
   desc: "PODUM SIZE = 2.4x2.4, 0.92x0.92, 0.381x0.381"
   reason: "multi-statement body; manual port required"
 - block: POLYres_EN_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 6345
   desc: "Enclosure of PP/NP outside of a Poly resistor area >= 0.18um"
   reason: "multi-statement body; manual port required"
 - block: POLYres_EX_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 6351
   desc: "PORES extention outside of PO resistor >= 0.2um"
   reason: "multi-statement body; manual port required"
 - block: POLYres_EX_2
+  id_source: calibre
   status: pending
   kind: complex
   line: 6356
   desc: "Extension of SAB outside of non-silicide poly resistor area(follow SAB.6 rule) >= 0.2um"
   reason: "multi-statement body; manual port required"
 - block: POLYres_R_1
+  drm: POLYres-R.1
+  id_source: drm
   status: pending
   kind: complex
   line: 6360
   desc: "Non-silicide PO resistor must be covered by SAB and implanted by either NP or PP"
   reason: "multi-statement body; manual port required"
 - block: POLYres_R_3
+  drm: POLYres-R.3
+  id_source: drm
   status: pending
   kind: complex
   line: 6365
   desc: "For silicide Poly resistor, two sides of PORES must be along the CT edge"
   reason: "multi-statement body; manual port required"
 - block: POLYres_S_2
+  drm: POLYres-S.2
+  id_source: drm
   status: pending
   kind: complex
   line: 6339
   desc: "Space between SAB and CT for non-silicide poly resistor = 0.21um"
   reason: "multi-statement body; manual port required"
 - block: POLYres_W_1
+  drm: POLYres-W.1
+  id_source: drm
   status: pending
   kind: complex
   line: 6301
   desc: "Width of non-silicide poly resistor >= 0.4um"
   reason: "multi-statement body; manual port required"
 - block: PO_A_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 3537
   desc: "PO area >= 0.04um2"
   reason: "multi-statement body; manual port required"
 - block: PO_A_1_R
+  id_source: calibre
   status: pending
   kind: complex
   line: 3546
   desc: "PO area when PO is not GATE poly. >= 0.05um2"
   reason: "multi-statement body; manual port required"
 - block: PO_A_2
+  id_source: calibre
   status: pending
   kind: complex
   line: 3554
   desc: "PO enclosed area >= 0.09um2"
   reason: "multi-statement body; manual port required"
 - block: PO_D_1_max
+  id_source: calibre
   status: density
   kind: density
   line: 3512
   desc: "Global PO density for fully chip (including dummy)  <= 40%"
   reason: "density check -> density deck"
 - block: PO_D_1_min
+  id_source: calibre
   status: density
   kind: density
   line: 3507
   desc: "Global PO density for fully chip (including dummy) >= 14%"
   reason: "density check -> density deck"
 - block: PO_D_2_max
+  id_source: calibre
   status: density
   kind: density
   line: 3522
   desc: "Local PO density (including dummy) in 100um*100um window with step size: 50um <= 65%"
   reason: "density check -> density deck"
 - block: PO_D_2_min
+  id_source: calibre
   status: density
   kind: density
   line: 3517
   desc: "Local PO density (including dummy) in 100um*100um window with step size: 50um >= 20%"
   reason: "density check -> density deck"
 - block: PO_D_3
+  id_source: calibre
   status: density
   kind: density
   line: 3527
   desc: "The poly density difference between any two neighboring checking windows  <= 20%"
   reason: "density check -> density deck"
 - block: PO_EN_1_R
+  id_source: calibre
   status: pending
   kind: complex
   line: 3397
   desc: "Recommended core pmos gate enclose by (NW NOT TG), >=1.0"
   reason: "multi-statement body; manual port required"
 - block: PO_EN_2_R
+  id_source: calibre
   status: pending
   kind: complex
   line: 3403
   desc: "Recommended IO nmos gate enclose by (TG NOT (NW OR PSUB)), >=2.0"
   reason: "multi-statement body; manual port required"
 - block: PO_EN_3_R
+  id_source: calibre
   status: pending
   kind: complex
   line: 3409
   desc: "Recommended IO pmos gate enclose by (TG AND NW), >=2.0"
   reason: "multi-statement body; manual port required"
 - block: PO_EX_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 3419
   desc: "Extension of AA outside of PO >= 0.11um"
   reason: "multi-statement body; manual port required"
 - block: PO_EX_1_R
+  id_source: calibre
   status: pending
   kind: complex
   line: 3428
   desc: "Recommended Extension of AA outside of PO(when channel width >1 um) >= 0.18um"
   reason: "multi-statement body; manual port required"
 - block: PO_EX_2
+  id_source: calibre
   status: pending
   kind: complex
   line: 3439
   desc: "Extension of GATE poly outside of AA >= 0.14um"
   reason: "multi-statement body; manual port required"
 - block: PO_EX_3_R
+  id_source: calibre
   status: pending
   kind: complex
   line: 3450
   desc: "PO end-cap extension of AA when:"
   reason: "multi-statement body; manual port required"
 - block: PO_L_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 3465
   desc: "PO length between two CTs without GATE, and the length from any point inside GATE to nearest CT, when the PO width is < 0.13um"
   reason: "multi-statement body; manual port required"
 - block: PO_L_2_R
+  id_source: calibre
   status: pending
   kind: complex
   line: 3486
   desc: "Recommanded maximum L shape length of L-shape AA which  space to PO (in the same MOS with width >= 0.15um) <= 0.1 is <=0.21"
   reason: "multi-statement body; manual port required"
 - block: PO_R_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 3559
   desc: "No bent PO on AA is allowed.All PO patterns on AA have to be orthogonal to AA edage."
   reason: "multi-statement body; manual port required"
 - block: PO_R_2
+  id_source: calibre
   status: pending
   kind: complex
   line: 3566
   desc: "PO must be enclosed by NP and/or PP."
   reason: "multi-statement body; manual port required"
 - block: PO_S_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 3213
   desc: "Space between two POs"
   reason: "multi-statement body; manual port required"
 - block: PO_S_11
+  id_source: calibre
   status: pending
   kind: complex
   line: 3319
   desc: "Space between AA and PO on STI >= 0.05um"
   reason: "multi-statement body; manual port required"
 - block: PO_S_12
+  id_source: calibre
   status: pending
   kind: complex
   line: 3325
   desc: "Minimum space of PO within SAB >=0.25"
   reason: "multi-statement body; manual port required"
 - block: PO_S_13_R
+  id_source: calibre
   status: pending
   kind: complex
   line: 3337
   desc: "Strongly suggest the minimum space of GATE to neighboring poly for sensitive circuit with minimum  PO width = 0.06um, >=0.19"
   reason: "multi-statement body; manual port required"
 - block: PO_S_14
+  id_source: calibre
   status: pending
   kind: complex
   line: 3346
   desc: "Min space between L-shape AA to PO in the same MOS when channel width <0.15um is 0.1."
   reason: "multi-statement body; manual port required"
 - block: PO_S_14a_R
+  id_source: calibre
   status: pending
   kind: complex
   line: 3355
   desc: "Min space between L-shape AA to PO in the same MOS when channel width >= 0.15um is 0.1."
   reason: "multi-statement body; manual port required"
 - block: PO_S_15
+  id_source: calibre
   status: pending
   kind: complex
   line: 3363
   desc: "Min space between L-shape PO to AA in the same MOSwhen channel width < 0.15um is 0.1."
   reason: "multi-statement body; manual port required"
 - block: PO_S_16
+  id_source: calibre
   status: density
   kind: density
   line: 3369
   desc: "Space between large PO and GATE with narrow channel length <= 0.08um"
   reason: "density check -> density deck"
 - block: PO_S_18_R
+  id_source: calibre
   status: pending
   kind: complex
   line: 3383
   desc: "Recommended core nmos gate space to (TG OR (NW OR PSUB), >=1.0"
   reason: "multi-statement body; manual port required"
 - block: PO_S_2
+  id_source: calibre
   status: pending
   kind: complex
   line: 3219
   desc: "Space between two POs when one or both PO width is > 0.13um, and the run length of two POs is > 0.18um. >= 0.18um"
   reason: "multi-statement body; manual port required"
 - block: PO_S_3
+  id_source: calibre
   status: pending
   kind: complex
   line: 3228
   desc: "Space between two POs on AA"
   reason: "multi-statement body; manual port required"
 - block: PO_S_4_R
+  id_source: calibre
   status: pending
   kind: complex
   line: 3245
   desc: "Recommended Space between POs on the same AA"
   reason: "multi-statement body; manual port required"
 - block: PO_S_5
+  id_source: calibre
   status: pending
   kind: complex
   line: 3258
   desc: "Space between POs on the same AA inside TG"
   reason: "multi-statement body; manual port required"
 - block: PO_S_6
+  id_source: calibre
   status: pending
   kind: complex
   line: 3266
   desc: "Space to 45-degree PO, except EFUSEALL and FUSEALL region. >= 0.18um"
   reason: "multi-statement body; manual port required"
 - block: PO_S_7
+  id_source: calibre
   status: pending
   kind: complex
   line: 3274
   desc: "GATE space when L-shape AA and L-shape PO enclosed area is < 0.012um2 >= 0.15um"
   reason: "multi-statement body; manual port required"
 - block: PO_S_7a_R
+  id_source: calibre
   status: pending
   kind: complex
   line: 3286
   desc: "Recommended GATE space when L-shape AA and L-shape PO enclosed area is < 0.0196um2 >= 0.2um"
   reason: "multi-statement body; manual port required"
 - block: PO_S_8_R
+  id_source: calibre
   status: pending
   kind: complex
   line: 3294
   desc: "Recommended space of GATE (channel length <= 0.08um) to neighboring poly for thr CDU control <= 1.0"
   reason: "multi-statement body; manual port required"
 - block: PO_S_9
+  id_source: calibre
   status: pending
   kind: complex
   line: 3306
   desc: "Space at PO line end(PO width <0.09um), in the dense line end configuration:"
   reason: "multi-statement body; manual port required"
 - block: PO_W_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 3132
   desc: "PO width >=0.06 um"
   reason: "multi-statement body; manual port required"
 - block: PO_W_2a
+  id_source: calibre
   status: pending
   kind: complex
   line: 3136
   desc: "Channel length for 0.9/1.2V NMOS/PMOS transistors >= 0.06um"
   reason: "multi-statement body; manual port required"
 - block: PO_W_2b
+  id_source: calibre
   status: pending
   kind: complex
   line: 3141
   desc: "Channel length for 1.8V NMOS/PMOS transistors >= 0.20um"
   reason: "multi-statement body; manual port required"
 - block: PO_W_2c
+  id_source: calibre
   status: pending
   kind: complex
   line: 3151
   desc: "Channel length for 2.5V NMOS/PMOS transistors >= 0.28um"
   reason: "multi-statement body; manual port required"
 - block: PO_W_2d
+  id_source: calibre
   status: pending
   kind: complex
   line: 3166
   desc: "Min Channel length for 3.3V NMOS transistors is 0.38"
   reason: "multi-statement body; manual port required"
 - block: PO_W_2e
+  id_source: calibre
   status: pending
   kind: complex
   line: 3196
   desc: "Channel length for 2.5V NMOS/PMOS transistors (under drive to 1.8V) >= 0.22um"
   reason: "multi-statement body; manual port required"
 - block: PO_W_2f
+  id_source: calibre
   status: pending
   kind: complex
   line: 3185
   desc: "Channel length for 2.5V NMOS/PMOS transistors (over drive to 3.3V and 4.1V) >= 0.50(NMOS)um"
   reason: "multi-statement body; manual port required"
 - block: PO_W_3
+  id_source: calibre
   status: pending
   kind: complex
   line: 3205
   desc: "Width of 45 degree PO >= 0.18um"
   reason: "multi-statement body; manual port required"
 - block: PP_A_1
+  drm: PP-A.1
+  id_source: drm
   status: pending
   kind: complex
   line: 3783
   desc: "PP area >= 0.12um2"
   reason: "multi-statement body; manual port required"
 - block: PP_A_2
+  drm: PP-A.2
+  id_source: drm
   status: pending
   kind: complex
   line: 3787
   desc: "PP enclosed area >= 0.12um2"
   reason: "multi-statement body; manual port required"
 - block: PP_A_3
+  drm: PP-A.3
+  id_source: drm
   status: pending
   kind: complex
   line: 3791
   desc: "Minimum area of butted PW TAP >= 0.04um2"
   reason: "multi-statement body; manual port required"
 - block: PP_EN_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 3753
   desc: "Enclosure of P+ AA in PW, except the SRAMALL region >= 0.02um"
   reason: "multi-statement body; manual port required"
 - block: PP_EN_2
+  id_source: calibre
   status: pending
   kind: complex
   line: 3758
   desc: "Enclosure of P+ AA NW, except the SRAMALL region. >= 0.12um"
   reason: "multi-statement body; manual port required"
 - block: PP_EN_3
+  id_source: calibre
   status: pending
   kind: complex
   line: 3764
   desc: "Minimum PP Enclosure of POLY >=0.15um"
   reason: "multi-statement body; manual port required"
 - block: PP_EX_1_EX_1a
+  id_source: calibre
   status: pending
   kind: complex
   line: 3771
   desc: "PP extension outside of PMOS GATE along source/drain direction. >= 0.16um"
   reason: "multi-statement body; manual port required"
 - block: PP_O_1
+  drm: PP-O.1
+  id_source: drm
   status: pending
   kind: complex
   line: 3779
   desc: "Overlap of PP and AA >= 0.12um"
   reason: "multi-statement body; manual port required"
 - block: PP_R_1
+  drm: PP-R.1
+  id_source: drm
   status: pending
   kind: complex
   line: 3796
   desc: "PP overlap with NP is not allowed"
   reason: "multi-statement body; manual port required"
 - block: PP_R_3
+  drm: PP-R.3
+  id_source: drm
   status: pending
   kind: complex
   line: 3801
   desc: "It is not allowed NP butted PP on unsilicided AA/POLY"
   reason: "multi-statement body; manual port required"
 - block: PP_S_1
+  drm: PP-S.1
+  id_source: drm
   status: pending
   kind: complex
   line: 3710
   desc: "Space between two PPs. >= 0.18um"
   reason: "multi-statement body; manual port required"
 - block: PP_S_2
+  drm: PP-S.2
+  id_source: drm
   status: pending
   kind: complex
   line: 3715
   desc: "Space between PP and N+ AA >= 0.12um"
   reason: "multi-statement body; manual port required"
 - block: PP_S_3
+  drm: PP-S.3
+  id_source: drm
   status: pending
   kind: complex
   line: 3721
   desc: "Space between PP and N+ AA inside Nwell >= 0.02um"
   reason: "multi-statement body; manual port required"
 - block: PP_S_4
+  drm: PP-S.4
+  id_source: drm
   status: pending
   kind: complex
   line: 3727
   desc: "Space between PP and butted N+AA (except SRAM area). = 0.00um"
   reason: "multi-statement body; manual port required"
 - block: PP_S_5
+  drm: PP-S.5
+  id_source: drm
   status: pending
   kind: complex
   line: 3733
   desc: "Space between PP and NMOS GATE. >= 0.30um"
   reason: "multi-statement body; manual port required"
 - block: PP_S_6
+  drm: PP-S.6
+  id_source: drm
   status: pending
   kind: complex
   line: 3740
   desc: "Space between utted N+ pick-up AA and PO in the same AA (the butted P+AA extending < 0.16um) >= 0.30um"
   reason: "multi-statement body; manual port required"
 - block: PP_W_1
+  drm: PP-W.1
+  id_source: drm
   status: pending
   kind: complex
   line: 3705
   desc: "PP width. Single-point-interaction is allowed. >= 0.18um"
   reason: "multi-statement body; manual port required"
 - block: PSUB_A_1
+  drm: PSUB-A.1
+  id_source: drm
   status: pending
   kind: complex
   line: 2580
   desc: "PSUB area >= 0.60um2"
   reason: "multi-statement body; manual port required"
 - block: PSUB_A_2
+  drm: PSUB-A.2
+  id_source: drm
   status: pending
   kind: complex
   line: 2584
   desc: "Enclosed area >= 0.60um2"
   reason: "multi-statement body; manual port required"
 - block: PSUB_EN_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 2549
   desc: "Native NMOS AA enclosure by PSUB = 0.285um"
   reason: "multi-statement body; manual port required"
 - block: PSUB_EX_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 2556
   desc: "Extension of native NMOS poly GATE outside of AA"
   reason: "multi-statement body; manual port required"
 - block: PSUB_R_1
+  drm: PSUB-R.1
+  id_source: drm
   status: pending
   kind: complex
   line: 2562
   desc: "PSUB inside, overlapping with, or crossing over a DNW area is not allowed"
   reason: "multi-statement body; manual port required"
 - block: PSUB_R_2
+  drm: PSUB-R.2
+  id_source: drm
   status: pending
   kind: complex
   line: 2568
   desc: "It is not allowed PSUB overlap PP ,DRC waive check INDALL covered region, and P+ pickup can be waived."
   reason: "multi-statement body; manual port required"
 - block: PSUB_R_3
+  drm: PSUB-R.3
+  id_source: drm
   status: pending
   kind: complex
   line: 2575
   desc: "Only one AA pattern is allowed in o PSUB region, except for NMOS capacitors"
   reason: "multi-statement body; manual port required"
 - block: PSUB_S_1
+  drm: PSUB-S.1
+  id_source: drm
   status: pending
   kind: complex
   line: 2533
   desc: "Space between two PSUBs >= 0.47um"
   reason: "multi-statement body; manual port required"
 - block: PSUB_S_2
+  drm: PSUB-S.2
+  id_source: drm
   status: pending
   kind: complex
   line: 2538
   desc: "Space between PSUB and native MOS AA >= 0.36um"
   reason: "multi-statement body; manual port required"
 - block: PSUB_S_3
+  drm: PSUB-S.3
+  id_source: drm
   status: pending
   kind: complex
   line: 2544
   desc: "Space between PSUB and NW >= 1.15um"
   reason: "multi-statement body; manual port required"
 - block: PSUB_W_1
+  drm: PSUB-W.1
+  id_source: drm
   status: pending
   kind: complex
   line: 2475
   desc: "PSUB width >= 0.47um"
   reason: "multi-statement body; manual port required"
 - block: PSUB_W_2
+  drm: PSUB-W.2
+  id_source: drm
   status: pending
   kind: complex
   line: 2479
   desc: "0.9/1.2/1.8/2.5/3.3V native NMOS channel width >= 0.50um"
   reason: "multi-statement body; manual port required"
 - block: PSUB_W_3a
+  drm: PSUB-W.3a
+  id_source: drm
   status: pending
   kind: complex
   line: 2488
   desc: "1.2V native NMOS channel length >= 0.20um"
   reason: "multi-statement body; manual port required"
 - block: PSUB_W_3b
+  drm: PSUB-W.3a
+  id_source: drm
   status: pending
   kind: complex
   line: 2497
   desc: "1.8V native NMOS channel length >= 0.8um"
   reason: "multi-statement body; manual port required"
 - block: PSUB_W_3c
+  drm: PSUB-W.3a
+  id_source: drm
   status: pending
   kind: complex
   line: 2509
   desc: "2.5V (or overdrive to 3.3V and underdrive to 1.8V) native NMOS channel length >= 1.0um"
   reason: "multi-statement body; manual port required"
 - block: PSUB_W_3d
+  drm: PSUB-W.3a
+  id_source: drm
   status: pending
   kind: complex
   line: 2524
   desc: "3.3V native NMOS channel length >= 1.0um"
   reason: "multi-statement body; manual port required"
 - block: PVT1_A_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 2847
   desc: "PVT1 area >= 0.18um2"
   reason: "multi-statement body; manual port required"
 - block: PVT1_A_2
+  id_source: calibre
   status: pending
   kind: complex
   line: 2851
   desc: "PVT1 enclosed area >= 0.18um2"
   reason: "multi-statement body; manual port required"
 - block: PVT1_EX_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 2833
   desc: "PVT1 extension outside of GATE along source/drain direction >= 0.18um"
   reason: "multi-statement body; manual port required"
 - block: PVT1_EX_2
+  id_source: calibre
   status: pending
   kind: complex
   line: 2840
   desc: "PVT1 extension outside of AA along GATE poly length direction. >= 0.15um"
   reason: "multi-statement body; manual port required"
 - block: PVT1_R_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 2856
   desc: "PVT1 overlap with PSUB is not allowed"
   reason: "multi-statement body; manual port required"
 - block: PVT1_S_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 2811
   desc: "Space between two PVT1s >= 0.18um"
   reason: "multi-statement body; manual port required"
 - block: PVT1_S_2
+  id_source: calibre
   status: pending
   kind: complex
   line: 2816
   desc: "Space between PVT1 and GATE of along source/drain direction >= 0.18um"
   reason: "multi-statement body; manual port required"
 - block: PVT1_S_3
+  id_source: calibre
   status: pending
   kind: complex
   line: 2824
   desc: "Space between PVT1 and AA along poly length direction. >= 0.15um"
   reason: "multi-statement body; manual port required"
 - block: PVT1_W_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 2807
   desc: "PVT1 width >= 0.18um"
   reason: "multi-statement body; manual port required"
 - block: PVT3_A_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 2711
   desc: "PVT3 area >= 0.18um2"
   reason: "multi-statement body; manual port required"
 - block: PVT3_A_2
+  id_source: calibre
   status: pending
   kind: complex
   line: 2716
   desc: "PVT3 Enclosed area >= 0.18um2"
   reason: "multi-statement body; manual port required"
 - block: PVT3_EX_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 2697
   desc: "PVT3 extension outside of GATE along source/drain direction >= 0.180um"
   reason: "multi-statement body; manual port required"
 - block: PVT3_EX_2
+  id_source: calibre
   status: pending
   kind: complex
   line: 2704
   desc: "PVT3 extension outside of AA along GATE poly length direction. >= 0.15um"
   reason: "multi-statement body; manual port required"
 - block: PVT3_R_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 2721
   desc: "It is not allowed PVT3 overlap with PSUB, N+ active AA(exclude pick-up AA), PVT1, DG or TG"
   reason: "multi-statement body; manual port required"
 - block: PVT3_S_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 2672
   desc: "Space between two PVT3s >= 0.18um"
   reason: "multi-statement body; manual port required"
 - block: PVT3_S_2
+  id_source: calibre
   status: pending
   kind: complex
   line: 2677
   desc: "Space between PVT3 and GATE along source/drain direction >= 0.180um"
   reason: "multi-statement body; manual port required"
 - block: PVT3_S_3
+  id_source: calibre
   status: pending
   kind: complex
   line: 2683
   desc: "Space between PVT3 and AA along poly length direction, excluding SRAM region >= 0.15um"
   reason: "multi-statement body; manual port required"
 - block: PVT3_S_4
+  id_source: calibre
   status: pending
   kind: complex
   line: 2691
   desc: "PVT3 space to non-silicide AA >=0.21"
   reason: "multi-statement body; manual port required"
 - block: PVT3_W_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 2667
   desc: "PVT3 width. Single-point-interaction is allowed. >= 0.18um"
   reason: "multi-statement body; manual port required"
 - block: RDL_EN_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 5854
   desc: "ALPAD must fully enclosure of Cover"
   reason: "multi-statement body; manual port required"
 - block: RDL_EN_2
+  id_source: calibre
   status: pending
   kind: complex
   line: 5859
   desc: "ALPAD must fully enclosure of CB"
   reason: "multi-statement body; manual port required"
 - block: RDL_S_1
+  drm: RDL-S.1
+  id_source: drm
   status: pending
   kind: complex
   line: 5835
   desc: "Space between two (RDL OR ALPAD) >= 2.0um"
   reason: "multi-statement body; manual port required"
 - block: RDL_S_2
+  drm: RDL-S.2
+  id_source: drm
   status: pending
   kind: complex
   line: 5840
   desc: "Space between (RDL OR ALPAD) with one or both (RDL OR ALPAD) width larger than 10um >= 3.0um"
   reason: "multi-statement body; manual port required"
 - block: RDL_S_3
+  drm: RDL-S.3
+  id_source: drm
   status: pending
   kind: complex
   line: 5847
   desc: "Space between (RDL OR ALPAD) with one or both (RDL OR ALPAD) width larger than 35um >= 5.0um"
   reason: "multi-statement body; manual port required"
 - block: RDL_W_1
+  drm: RDL-W.1
+  id_source: drm
   status: pending
   kind: complex
   line: 5828
   desc: "RDL Width >= 3.0um"
   reason: "multi-statement body; manual port required"
 - block: RV_EN_1_2
+  id_source: calibre
   status: pending
   kind: complex
   line: 5804
   desc: "RDL via enclosure by T4M2 or other metal layer directly underneath RV >= 1.5um"
   reason: "multi-statement body; manual port required"
 - block: RV_EN_3_4
+  id_source: calibre
   status: pending
   kind: complex
   line: 5810
   desc: "RDL via enclosure by RDL >= 1.5um"
   reason: "multi-statement body; manual port required"
 - block: RV_R_1
+  drm: RV-R.1
+  id_source: drm
   status: pending
   kind: complex
   line: 5817
   desc: "Recommended us redundant RVs as possible, DRC can help to flag single RV"
   reason: "multi-statement body; manual port required"
 - block: RV_S_1
+  drm: RV-S.1
+  id_source: drm
   status: pending
   kind: complex
   line: 5796
   desc: "Space between two RDL vias >= 3.0um"
   reason: "multi-statement body; manual port required"
 - block: RV_S_2
+  drm: RV-S.2
+  id_source: drm
   status: pending
   kind: complex
   line: 5800
   desc: "Space between RDL via and CB >= 6.0um"
   reason: "multi-statement body; manual port required"
 - block: RV_W_1
+  drm: RV-W.1
+  id_source: drm
   status: pending
   kind: complex
   line: 5792
   desc: "Fixed RDL Via width and length = 3.0um"
   reason: "multi-statement body; manual port required"
 - block: SAB_A_1
+  drm: SAB-A.1
+  id_source: drm
   status: pending
   kind: complex
   line: 3867
   desc: "SAB area >= 0.8um2"
   reason: "multi-statement body; manual port required"
 - block: SAB_A_2
+  drm: SAB-A.2
+  id_source: drm
   status: pending
   kind: complex
   line: 3871
   desc: "SAB enclosed area >= 0.8um2"
   reason: "multi-statement body; manual port required"
 - block: SAB_EX_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 3845
   desc: "AA extension outside of SAB >= 0.21um"
   reason: "multi-statement body; manual port required"
 - block: SAB_EX_2
+  id_source: calibre
   status: pending
   kind: complex
   line: 3849
   desc: "Extension of SAB outside of AA >= 0.21um"
   reason: "multi-statement body; manual port required"
 - block: SAB_EX_3
+  id_source: calibre
   status: pending
   kind: complex
   line: 3853
   desc: "Extension of SAB outside of poly on field oxide >= 0.21um"
   reason: "multi-statement body; manual port required"
 - block: SAB_R_1
+  drm: SAB-R.1
+  id_source: drm
   status: pending
   kind: complex
   line: 3877
   desc: "SAB butted  AA/POLY is not allowed"
   reason: "multi-statement body; manual port required"
 - block: SAB_R_2
+  drm: SAB-R.2
+  id_source: drm
   status: pending
   kind: complex
   line: 3882
   desc: "SAB overlap GATE is not allowed except ESD MOS"
   reason: "multi-statement body; manual port required"
 - block: SAB_S_1
+  drm: SAB-S.1
+  id_source: drm
   status: pending
   kind: complex
   line: 3817
   desc: "Space between two SABs >= 0.42um"
   reason: "multi-statement body; manual port required"
 - block: SAB_S_2
+  drm: SAB-S.2
+  id_source: drm
   status: pending
   kind: complex
   line: 3821
   desc: "Space between two SABs when one or both SABs interact with PO. DRC waive if no (PO OR AA) exists in the space region. >= 0.44um"
   reason: "multi-statement body; manual port required"
 - block: SAB_S_3
+  drm: SAB-S.3
+  id_source: drm
   status: pending
   kind: complex
   line: 3825
   desc: "Space between SAB and AA >= 0.21um"
   reason: "multi-statement body; manual port required"
 - block: SAB_S_4
+  drm: SAB-S.4
+  id_source: drm
   status: pending
   kind: complex
   line: 3829
   desc: "Space between SAB and GATE"
   reason: "multi-statement body; manual port required"
 - block: SAB_S_5
+  drm: SAB-S.5
+  id_source: drm
   status: pending
   kind: complex
   line: 3836
   desc: "Space between SAB and poly on field oxide. >= 0.3um"
   reason: "multi-statement body; manual port required"
 - block: SAB_S_6
+  drm: SAB-S.6
+  id_source: drm
   status: pending
   kind: complex
   line: 3841
   desc: "Space between SAB and CT >= 0.21um"
   reason: "multi-statement body; manual port required"
 - block: SAB_W_1
+  drm: SAB-W.1
+  id_source: drm
   status: pending
   kind: complex
   line: 3813
   desc: "SAB width >= 0.42um"
   reason: "multi-statement body; manual port required"
 - block: SL_R_1
+  drm: SL-R.1
+  id_source: drm
   status: pending
   kind: complex
   line: 7238
   desc: "The top-metal slot overlap CB is not allowed"
   reason: "multi-statement body; manual port required"
 - block: SL_S_1
+  drm: SL-S.1
+  id_source: drm
   status: pending
   kind: complex
   line: 7231
   desc: "Space of metal lot >= 3um"
   reason: "multi-statement body; manual port required"
 - block: SL_W_1_L_1
+  drm: SL-W.1
+  id_source: drm
   status: pending
   kind: complex
   line: 7223
   desc: "Width of metal lot >= 2um"
   reason: "multi-statement body; manual port required"
 - block: SRCK_10_RV
+  id_source: calibre
   status: pending
   kind: complex
   line: 6959
   desc: "RV slot width = 3"
   reason: "multi-statement body; manual port required"
 - block: SRCK_11a
+  id_source: calibre
   status: pending
   kind: complex
   line: 6966
   desc: "Fixed CT bar width = 0.09"
   reason: "multi-statement body; manual port required"
 - block: SRCK_11b
+  id_source: calibre
   status: pending
   kind: complex
   line: 6974
   desc: "Fixed Vn bar width (n=1~7) = 0.09"
   reason: "multi-statement body; manual port required"
 - block: SRCK_11c
+  id_source: calibre
   status: pending
   kind: complex
   line: 6984
   desc: "T2Vn(n=1~2) bar width (for 2X option)  = 0.20"
   reason: "multi-statement body; manual port required"
 - block: SRCK_11d_12e
+  id_source: calibre
   status: pending
   kind: complex
   line: 6998
   desc: "TVn(n=1~2,T4Vn,T8Vn) bar width = 0.36"
   reason: "multi-statement body; manual port required"
 - block: SRCK_13a
+  id_source: calibre
   status: pending
   kind: complex
   line: 7010
   desc: "Fixed square CT width and length = 0.09"
   reason: "multi-statement body; manual port required"
 - block: SRCK_13b_13c
+  id_source: calibre
   status: pending
   kind: complex
   line: 7016
   desc: "Fixed Vn width and length (n=1~7) is 0.09"
   reason: "multi-statement body; manual port required"
 - block: SRCK_13d
+  id_source: calibre
   status: pending
   kind: complex
   line: 7025
   desc: "Square T2Vn(n=1~2) width and length (for 2X option) = 0.2"
   reason: "multi-statement body; manual port required"
 - block: SRCK_13e_13f
+  id_source: calibre
   status: pending
   kind: complex
   line: 7037
   desc: "Fixed T4Vn(n=1~2) width and length (for square 4X option and T8V2) = 0.36"
   reason: "multi-statement body; manual port required"
 - block: SRCK_14a_CT
+  id_source: calibre
   status: pending
   kind: complex
   line: 7048
   desc: "Metal enclosure of CT bar >= 0.375"
   reason: "multi-statement body; manual port required"
 - block: SRCK_14b_14c
+  id_source: calibre
   status: pending
   kind: complex
   line: 7054
   desc: "etal enclosure of via bar>= 0.375/0.5"
   reason: "multi-statement body; manual port required"
 - block: SRCK_14d_14e_14f
+  id_source: calibre
   status: pending
   kind: complex
   line: 7128
   desc: "Min T2M1/T2M2 enclosure of T2V1/T2V2 bar is >= 0.52"
   reason: "multi-statement body; manual port required"
 - block: SRCK_15a_CT
+  id_source: calibre
   status: pending
   kind: complex
   line: 7148
   desc: "Square CT enclosure by M1 in SRINGBLK outer ring covered areas is >= 0.405"
   reason: "multi-statement body; manual port required"
 - block: SRCK_15b_15c
+  id_source: calibre
   status: pending
   kind: complex
   line: 7161
   desc: "Square via enclosure by Mn in SRINGBLK outer ring (n=2~7) is >= 0.405"
   reason: "multi-statement body; manual port required"
 - block: SRCK_15b_v1
+  id_source: calibre
   status: pending
   kind: complex
   line: 7154
   desc: "Square via enclosure by M1 in SRINGBLK outer ring is >= 0.405"
   reason: "multi-statement body; manual port required"
 - block: SRCK_15d_15e_15f
+  id_source: calibre
   status: pending
   kind: complex
   line: 7169
   desc: "Min T2M1/T2M2 enclosure of T2V1/T2V2 in SRINGBLK outer ring is >=0.48"
   reason: "multi-statement body; manual port required"
 - block: SRCK_16a
+  id_source: calibre
   status: pending
   kind: complex
   line: 7190
   desc: "Minimum space between square contact and its bar is >=0.74"
   reason: "multi-statement body; manual port required"
 - block: SRCK_16b_16c
+  id_source: calibre
   status: pending
   kind: complex
   line: 7197
   desc: "Minimum space between square via and its bar is >= 0.6/0.74"
   reason: "multi-statement body; manual port required"
 - block: SRCK_16d_16e_16f
+  id_source: calibre
   status: pending
   kind: complex
   line: 7206
   desc: "Minimum space between square TV and its bar is >=0.6"
   reason: "multi-statement body; manual port required"
 - block: SRCK_3_T2M1
+  id_source: calibre
   status: pending
   kind: complex
   line: 6692
   desc: "Space between outer ring metal and window edge = 2"
   reason: "multi-statement body; manual port required"
 - block: SRCK_3_T2M2
+  id_source: calibre
   status: pending
   kind: complex
   line: 6702
   desc: "Space between outer ring metal and window edge = 2"
   reason: "multi-statement body; manual port required"
 - block: SRCK_3_T4M1
+  id_source: calibre
   status: pending
   kind: complex
   line: 6712
   desc: "Space between outer ring metal and window edge = 2"
   reason: "multi-statement body; manual port required"
 - block: SRCK_3_T4M2
+  id_source: calibre
   status: pending
   kind: complex
   line: 6722
   desc: "Space between outer ring metal and window edge = 2"
   reason: "multi-statement body; manual port required"
 - block: SRCK_3_T8M1
+  id_source: calibre
   status: pending
   kind: complex
   line: 6732
   desc: "Space between outer ring metal and window edge = 2"
   reason: "multi-statement body; manual port required"
 - block: SRCK_3_T8M2
+  id_source: calibre
   status: pending
   kind: complex
   line: 6742
   desc: "Space between outer ring metal and window edge = 2"
   reason: "multi-statement body; manual port required"
 - block: SRCK_4_T2M1
+  id_source: calibre
   status: pending
   kind: complex
   line: 6763
   desc: "Space between outer ring metal and inner ring metal = 2"
   reason: "multi-statement body; manual port required"
 - block: SRCK_4_T2M2
+  id_source: calibre
   status: pending
   kind: complex
   line: 6773
   desc: "Space between outer ring metal and inner ring metal = 2"
   reason: "multi-statement body; manual port required"
 - block: SRCK_4_T4M1
+  id_source: calibre
   status: pending
   kind: complex
   line: 6781
   desc: "Space between outer ring metal and inner ring metal = 2"
   reason: "multi-statement body; manual port required"
 - block: SRCK_4_T4M2
+  id_source: calibre
   status: pending
   kind: complex
   line: 6789
   desc: "Space between outer ring metal and inner ring metal = 2"
   reason: "multi-statement body; manual port required"
 - block: SRCK_4_T8M1
+  id_source: calibre
   status: pending
   kind: complex
   line: 6797
   desc: "Space between outer ring metal and inner ring metal = 2"
   reason: "multi-statement body; manual port required"
 - block: SRCK_4_T8M2
+  id_source: calibre
   status: pending
   kind: complex
   line: 6805
   desc: "Space between outer ring metal and inner ring metal = 2"
   reason: "multi-statement body; manual port required"
 - block: SRCK_5_T2M1
+  id_source: calibre
   status: pending
   kind: complex
   line: 6825
   desc: "Metal width of outer ring  = 2"
   reason: "multi-statement body; manual port required"
 - block: SRCK_5_T2M2
+  id_source: calibre
   status: pending
   kind: complex
   line: 6833
   desc: "Metal width of outer ring  = 2"
   reason: "multi-statement body; manual port required"
 - block: SRCK_5_T4M1
+  id_source: calibre
   status: pending
   kind: complex
   line: 6841
   desc: "Metal width of outer ring  = 2"
   reason: "multi-statement body; manual port required"
 - block: SRCK_5_T4M2
+  id_source: calibre
   status: pending
   kind: complex
   line: 6849
   desc: "Metal width of outer ring  = 2"
   reason: "multi-statement body; manual port required"
 - block: SRCK_5_T8M1
+  id_source: calibre
   status: pending
   kind: complex
   line: 6857
   desc: "Metal width of outer ring  = 2"
   reason: "multi-statement body; manual port required"
 - block: SRCK_5_T8M2
+  id_source: calibre
   status: pending
   kind: complex
   line: 6865
   desc: "Metal width of outer ring  = 2"
   reason: "multi-statement body; manual port required"
 - block: SRCK_6_T2M1
+  id_source: calibre
   status: pending
   kind: complex
   line: 6885
   desc: "Metal width of inner ring  = 4"
   reason: "multi-statement body; manual port required"
 - block: SRCK_6_T2M2
+  id_source: calibre
   status: pending
   kind: complex
   line: 6893
   desc: "Metal width of inner ring  = 4"
   reason: "multi-statement body; manual port required"
 - block: SRCK_6_T4M1
+  id_source: calibre
   status: pending
   kind: complex
   line: 6901
   desc: "Metal width of inner ring  = 4"
   reason: "multi-statement body; manual port required"
 - block: SRCK_6_T4M2
+  id_source: calibre
   status: pending
   kind: complex
   line: 6909
   desc: "Metal width of inner ring  = 4"
   reason: "multi-statement body; manual port required"
 - block: SRCK_6_T8M1
+  id_source: calibre
   status: pending
   kind: complex
   line: 6917
   desc: "Metal width of inner ring  = 4"
   reason: "multi-statement body; manual port required"
 - block: SRCK_6_T8M2
+  id_source: calibre
   status: pending
   kind: complex
   line: 6925
   desc: "Metal width of inner ring  = 4"
   reason: "multi-statement body; manual port required"
 - block: SRCK_7_RDL
+  id_source: calibre
   status: pending
   kind: complex
   line: 6933
   desc: "RDL Clearance to window edge  = 4.5"
   reason: "multi-statement body; manual port required"
 - block: SRCK_8_RDL
+  id_source: calibre
   status: pending
   kind: complex
   line: 6942
   desc: "RDL width in seal ring  = 5.5"
   reason: "multi-statement body; manual port required"
 - block: SRCK_9_RV
+  id_source: calibre
   status: pending
   kind: complex
   line: 6950
   desc: "RV clearance to Window edge = 6.5"
   reason: "multi-statement body; manual port required"
 - block: T2M1DUM_S_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 7512
   desc: "Space between two T2MnDUMs if T2MnDUM size is 2um*2um  >= 0.80um"
   reason: "multi-statement body; manual port required"
 - block: T2M1DUM_S_10
+  id_source: calibre
   status: done
   kind: generated
   line: 7559
   test: auto
   desc: "Space between T2MnDUM and BMIM(MIM) >= 2um"
 - block: T2M1DUM_S_11
+  id_source: calibre
   status: done
   kind: generated
   line: 7565
   test: auto
   desc: "Space between T2MnDUM and LOGO >= 0.1um"
 - block: T2M1DUM_S_12
+  id_source: calibre
   status: done
   kind: generated
   line: 7571
   test: auto
   desc: "Space between T2MnDUM and INDALL >= 3um"
 - block: T2M1DUM_S_13
+  id_source: calibre
   status: done
   kind: generated
   line: 7577
   test: auto
   desc: "Space between T2MnDUM and CHIPBLK(chip edge) >= 2.5um"
 - block: T2M1DUM_S_14
+  id_source: calibre
   status: done
   kind: generated
   line: 7583
   test: auto
   desc: "Space between T2MnDUM and T2MnDUMB >= 2um"
 - block: T2M1DUM_S_15
+  id_source: calibre
   status: done
   kind: generated
   line: 7588
   test: auto
   desc: "Space between T2MnDUM and DMYBLK >= 2um"
 - block: T2M1DUM_S_2
+  id_source: calibre
   status: pending
   kind: complex
   line: 7517
   desc: "Space between T2MnDUMs and T2Mn if T2MnDUM size is 2um*2um  >= 10um"
   reason: "multi-statement body; manual port required"
 - block: T2M1DUM_S_3
+  id_source: calibre
   status: pending
   kind: complex
   line: 7522
   desc: "Space between two T2MnDUMs if T2MnDUM size is 1um*1um  >= 0.40um"
   reason: "multi-statement body; manual port required"
 - block: T2M1DUM_S_4
+  id_source: calibre
   status: pending
   kind: complex
   line: 7527
   desc: "Space between T2MnDUMs and T2Mn if T2MnDUM size is 1um*1um  >= 0.6um"
   reason: "multi-statement body; manual port required"
 - block: T2M1DUM_S_5
+  id_source: calibre
   status: pending
   kind: complex
   line: 7532
   desc: "Space between two T2MnDUMs if T2MnDUM size is 0.6um*1.2um  >= 0.40um"
   reason: "multi-statement body; manual port required"
 - block: T2M1DUM_S_6
+  id_source: calibre
   status: pending
   kind: complex
   line: 7537
   desc: "Space between T2MnDUMs and T2Mn if T2MnDUM size is 0.6um*1.2um  >= 0.6um"
   reason: "multi-statement body; manual port required"
 - block: T2M1DUM_S_7
+  id_source: calibre
   status: pending
   kind: complex
   line: 7542
   desc: "Space between two (T2MnDUM or T2Mn) having run length >=1.5um with one or both T2MnDUM width >=1.5um is 0.60um"
   reason: "multi-statement body; manual port required"
 - block: T2M1DUM_S_8
+  id_source: calibre
   status: pending
   kind: complex
   line: 7547
   desc: "Space between T2MnDUM and 45 degree T2Mn >= 0.4um"
   reason: "multi-statement body; manual port required"
 - block: T2M1DUM_S_9
+  id_source: calibre
   status: done
   kind: generated
   line: 7553
   test: auto
   desc: "Space between T2MnDUM and FUSEALL(fuse) >= 3um"
 - block: T2M1DUM_W_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 7507
   desc: "T2MnDUM SIZE = 2x2, 1x1, 0.6x1.2"
   reason: "multi-statement body; manual port required"
 - block: T2M1_A_1
+  drm: T2M1-A.1
+  id_source: drm
   status: pending
   kind: complex
   line: 4941
   desc: "T2M1 area >= 0.14"
   reason: "multi-statement body; manual port required"
 - block: T2M1_A_2
+  drm: T2M1-A.2
+  id_source: drm
   status: pending
   kind: complex
   line: 4946
   desc: "T2M1 enclosed area >= 0.26"
   reason: "multi-statement body; manual port required"
 - block: T2M1_D_1_max
+  drm: T2M1-D.1
+  id_source: drm
   status: density
   kind: density
   line: 4965
   desc: "T2M1 density (including dummy) in 100umX100um window with step size 50um is >= 10% and <= 80%."
   reason: "density check -> density deck"
 - block: T2M1_D_1_min
+  drm: T2M1-D.1
+  id_source: drm
   status: density
   kind: density
   line: 4956
   desc: "T2M1 density (including dummy) in 100umX100um window with step size 50um is >= 10% and <= 80%."
   reason: "density check -> density deck"
 - block: T2M1_D_2
+  drm: T2M1-D.2
+  id_source: drm
   status: density
   kind: density
   line: 4974
   desc: "T4M1 density inside (T2M1dumb sizing up 2.5um) in 100umX100um window with step size 50um >= 10%"
   reason: "density check -> density deck"
 - block: T2M1_D_3
+  drm: T2M1-D.3
+  id_source: drm
   status: density
   kind: density
   line: 4982
   desc: "T2M1 density difference in 100umX100um window <= 20%."
   reason: "density check -> density deck"
 - block: T2M1_S_1
+  drm: T2M1-S.1
+  id_source: drm
   status: pending
   kind: complex
   line: 4912
   desc: "Space between T2M1s, DRC waive check 89 to 90 degree spaces in the INDALL region.>= 0.20"
   reason: "multi-statement body; manual port required"
 - block: T2M1_S_2
+  drm: T2M1-S.2
+  id_source: drm
   status: pending
   kind: complex
   line: 4920
   desc: "Space between two T2M1s when one or both T2M1 width or length >= 0.39um, and the run length of two T2M1s is >= 1um. >= 0.24"
   reason: "multi-statement body; manual port required"
 - block: T2M1_S_3
+  drm: T2M1-S.3
+  id_source: drm
   status: pending
   kind: complex
   line: 4925
   desc: "Space between two T2M1s when one or both T2M1 width or length >= 1.5um, and the run length of two T2M1s is >= 1.5um >= 0.50"
   reason: "multi-statement body; manual port required"
 - block: T2M1_S_4
+  drm: T2M1-S.4
+  id_source: drm
   status: pending
   kind: complex
   line: 4930
   desc: "Space between two T2M1s when one or both T2M1 width or length >= 4.5um, and the run length of two T2M1s is >= 4.5um >= 1.50"
   reason: "multi-statement body; manual port required"
 - block: T2M1_S_5
+  drm: T2M1-S.5
+  id_source: drm
   status: pending
   kind: complex
   line: 4935
   desc: "Min Space between T2M1 metal lines with one or both are 45 degree bent metal lines >= 0.39"
   reason: "multi-statement body; manual port required"
 - block: T2M1_W_1
+  drm: T2M1-W.1
+  id_source: drm
   status: pending
   kind: complex
   line: 4889
   desc: "T2M1 width >= 0.20"
   reason: "multi-statement body; manual port required"
 - block: T2M1_W_2
+  drm: T2M1-W.2
+  id_source: drm
   status: pending
   kind: complex
   line: 4898
   desc: "45 dgree T2M1 width >= 0.39"
   reason: "multi-statement body; manual port required"
 - block: T2M1_W_3
+  drm: T2M1-W.3
+  id_source: drm
   status: pending
   kind: complex
   line: 4904
   desc: "Minimum T2M1 width adjoining a huge non-metal region [ area > 2000000 um2], non-metal region is defined as (NOT (T2M1 OR T2M1DUM)) >= 0.35um"
   reason: "multi-statement body; manual port required"
 - block: T2M2DUM_S_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 7622
   desc: "Space between two T2MnDUMs if T2MnDUM size is 2um*2um  >= 0.80um"
   reason: "multi-statement body; manual port required"
 - block: T2M2DUM_S_10
+  id_source: calibre
   status: done
   kind: generated
   line: 7717
   test: manual-needed
   desc: "Space between T2MnDUM and BMIM(MIM) >= 2um"
 - block: T2M2DUM_S_11
+  id_source: calibre
   status: done
   kind: generated
   line: 7729
   test: manual-needed
   desc: "Space between T2MnDUM and LOGO >= 0.1um"
 - block: T2M2DUM_S_12
+  id_source: calibre
   status: done
   kind: generated
   line: 7741
   test: manual-needed
   desc: "Space between T2MnDUM and INDALL >= 3um"
 - block: T2M2DUM_S_13
+  id_source: calibre
   status: done
   kind: generated
   line: 7753
   test: manual-needed
   desc: "Space between T2MnDUM and CHIPBLK(chip edge) >= 2.5um"
 - block: T2M2DUM_S_14
+  id_source: calibre
   status: done
   kind: generated
   line: 7764
   test: manual-needed
   desc: "Space between T2MnDUM and T2MnDUMB >= 2um"
 - block: T2M2DUM_S_15
+  id_source: calibre
   status: done
   kind: generated
   line: 7774
   test: manual-needed
   desc: "Space between T2MnDUM and DMYBLK >= 2um"
 - block: T2M2DUM_S_2
+  id_source: calibre
   status: pending
   kind: complex
   line: 7632
   desc: "Space between T2MnDUMs and T2Mn if T2MnDUM size is 2um*2um  >= 10um"
   reason: "multi-statement body; manual port required"
 - block: T2M2DUM_S_3
+  id_source: calibre
   status: pending
   kind: complex
   line: 7642
   desc: "Space between two T2MnDUMs if T2MnDUM size is 1um*1um  >= 0.40um"
   reason: "multi-statement body; manual port required"
 - block: T2M2DUM_S_4
+  id_source: calibre
   status: pending
   kind: complex
   line: 7652
   desc: "Space between T2MnDUMs and T2Mn if T2MnDUM size is 1um*1um  >= 0.6um"
   reason: "multi-statement body; manual port required"
 - block: T2M2DUM_S_5
+  id_source: calibre
   status: pending
   kind: complex
   line: 7662
   desc: "Space between two T2MnDUMs if T2MnDUM size is 0.6um*1.2um  >= 0.40um"
   reason: "multi-statement body; manual port required"
 - block: T2M2DUM_S_6
+  id_source: calibre
   status: pending
   kind: complex
   line: 7672
   desc: "Space between T2MnDUMs and T2Mn if T2MnDUM size is 0.6um*1.2um  >= 0.6um"
   reason: "multi-statement body; manual port required"
 - block: T2M2DUM_S_7
+  id_source: calibre
   status: pending
   kind: complex
   line: 7682
   desc: "Space between two (T2MnDUM or T2Mn) having run length >=1.5um with one or both T2MnDUM width >=1.5um is 0.60um"
   reason: "multi-statement body; manual port required"
 - block: T2M2DUM_S_8
+  id_source: calibre
   status: pending
   kind: complex
   line: 7693
   desc: "Space between T2MnDUM and 45 degree T2Mn >= 0.4um"
   reason: "multi-statement body; manual port required"
 - block: T2M2DUM_S_9
+  id_source: calibre
   status: done
   kind: generated
   line: 7705
   test: manual-needed
   desc: "Space between T2MnDUM and FUSEALL(fuse) >= 3um"
 - block: T2M2DUM_W_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 7612
   desc: "T2MnDUM SIZE = 2x2, 1x1, 0.6x1.2"
   reason: "multi-statement body; manual port required"
 - block: T2M2_A_1
+  drm: T2M2-A.1
+  id_source: drm
   status: pending
   kind: complex
   line: 5208
   desc: "T2M2 area >= 0.14"
   reason: "multi-statement body; manual port required"
 - block: T2M2_A_2
+  drm: T2M2-A.2
+  id_source: drm
   status: pending
   kind: complex
   line: 5213
   desc: "T2M2 enclosed area >= 0.26"
   reason: "multi-statement body; manual port required"
 - block: T2M2_D_1_max
+  drm: T2M2-D.1
+  id_source: drm
   status: density
   kind: density
   line: 5231
   desc: "T2M2 density (including dummy) in 100umX100um window with step size 50um is >= 10% and <= 80%."
   reason: "density check -> density deck"
 - block: T2M2_D_1_min
+  drm: T2M2-D.1
+  id_source: drm
   status: density
   kind: density
   line: 5222
   desc: "T2M2 density (including dummy) in 100umX100um window with step size 50um is >= 10% and <= 80%."
   reason: "density check -> density deck"
 - block: T2M2_D_2
+  drm: T2M2-D.2
+  id_source: drm
   status: density
   kind: density
   line: 5239
   desc: "T4M1 density inside (T2M2dumb sizing up 2.5um) in 100umX100um window with step size 50um >= 10%"
   reason: "density check -> density deck"
 - block: T2M2_D_3
+  drm: T2M2-D.3
+  id_source: drm
   status: density
   kind: density
   line: 5247
   desc: "T2M1 density difference in 100umX100um window <= 20%."
   reason: "density check -> density deck"
 - block: T2M2_S_1
+  drm: T2M2-S.1
+  id_source: drm
   status: pending
   kind: complex
   line: 5180
   desc: "Space between T2M2s,DRC waive check 89 to 90 degree spaces in the INDALL region  >= 0.20"
   reason: "multi-statement body; manual port required"
 - block: T2M2_S_2
+  drm: T2M2-S.2
+  id_source: drm
   status: pending
   kind: complex
   line: 5186
   desc: "Min Space between two T2M2s when one or both T2M2 width or length >= 0.39um, and the run length of two T2M2s is >= 1um. is 0.24"
   reason: "multi-statement body; manual port required"
 - block: T2M2_S_3
+  drm: T2M2-S.3
+  id_source: drm
   status: pending
   kind: complex
   line: 5191
   desc: "Space between two T2M2s when one or both T2M1 width or length >= 1.5um, and the run length of two T2M2s is >= 1.5um >= 0.50"
   reason: "multi-statement body; manual port required"
 - block: T2M2_S_4
+  drm: T2M2-S.4
+  id_source: drm
   status: pending
   kind: complex
   line: 5196
   desc: "Space between two T2M2s when one or both T2M2 width or length >= 4.5um, and the run length of two T2M2s is >= 4.5um >= 1.50"
   reason: "multi-statement body; manual port required"
 - block: T2M2_S_5
+  id_source: calibre
   status: pending
   kind: complex
   line: 5201
   desc: "Min Space between T2M2 metal lines with one or both are 45 degree bent metal lines >= 0.39"
   reason: "multi-statement body; manual port required"
 - block: T2M2_W_1
+  drm: T2M2-W.1
+  id_source: drm
   status: pending
   kind: complex
   line: 5158
   desc: "Min T2M2 width, DRC waive check 89 to 90 degree widths in the DEUPAD and INDALL region. >= 0.20"
   reason: "multi-statement body; manual port required"
 - block: T2M2_W_2
+  drm: T2M2-W.2
+  id_source: drm
   status: pending
   kind: complex
   line: 5166
   desc: "45 dgree T2M2 width >= 0.39"
   reason: "multi-statement body; manual port required"
 - block: T2M2_W_3
+  drm: T2M2-W.3
+  id_source: drm
   status: pending
   kind: complex
   line: 5172
   desc: "Minimum T2M2 width adjoining a huge non-metal region [ area > 2000000 um2], non-metal region is defined as (NOT (T2M2 OR T2M2DUM)) >= 0.35um"
   reason: "multi-statement body; manual port required"
 - block: T2V1_EN_2a_EN_2b
+  id_source: calibre
   status: pending
   kind: complex
   line: 4780
   desc: "T2V1 must be fully enclosed by $bottom_metal."
   reason: "multi-statement body; manual port required"
 - block: T2V1_EN_2a_R_EN_2b_R
+  id_source: calibre
   status: pending
   kind: complex
   line: 4810
   desc: "Recommended enclosure by Mn to avoid high Rc >= 0.05"
   reason: "multi-statement body; manual port required"
 - block: T2V1_EN_4a_EN_4b
+  id_source: calibre
   status: pending
   kind: complex
   line: 4822
   desc: "T2V1 must be fully enclosed by T2M1."
   reason: "multi-statement body; manual port required"
 - block: T2V1_R_1
+  drm: T2V1-R.1
+  id_source: drm
   status: pending
   kind: complex
   line: 4838
   desc: "There should be at least two square T2V1s space <= 0.4um for Mn and T2M1 connection when either or both Mn (Mn is Metal layer directly underneath T2V1) and T2M1 width is > 0.6um."
   reason: "multi-statement body; manual port required"
 - block: T2V1_R_2
+  drm: T2V1-R.2
+  id_source: drm
   status: pending
   kind: complex
   line: 4851
   desc: "There should be at least four square T2V1s in this Mn and T2M1 intersection area when either or both Mn (Mn is Metal layer directly underneath T2V1) and T2M1 width is > 1.4um."
   reason: "multi-statement body; manual port required"
 - block: T2V1_R_3
+  drm: T2V1-R.3
+  id_source: drm
   status: pending
   kind: complex
   line: 4864
   desc: "45-dgree T2V1 is not allowed"
   reason: "multi-statement body; manual port required"
 - block: T2V1_R_4_R
+  drm: T2V1-R.4
+  id_source: drm
   status: pending
   kind: complex
   line: 4873
   desc: "Recommended us redundant T2V1s as possible, DRC can help to flag single T2V1"
   reason: "multi-statement body; manual port required"
 - block: T2V1_S_1
+  drm: T2V1-S.1
+  id_source: drm
   status: pending
   kind: complex
   line: 4767
   desc: "Space between T2V1s >= 0.2"
   reason: "multi-statement body; manual port required"
 - block: T2V1_S_2
+  drm: T2V1-S.2
+  id_source: drm
   status: pending
   kind: complex
   line: 4772
   desc: "Min Space between T2V1s and 3-neighboring T2V1s space is <= 0.28um. >= 0.25"
   reason: "multi-statement body; manual port required"
 - block: T2V1_W_1
+  drm: T2V1-W.1
+  id_source: drm
   status: pending
   kind: complex
   line: 4755
   desc: "Fixed T2V1 size (square shape) except guard ring and seal ring application is 0.2"
   reason: "multi-statement body; manual port required"
 - block: T2V1_W_2
+  drm: T2V1-W.2
+  id_source: drm
   status: pending
   kind: complex
   line: 4761
   desc: "Fixed T2V1bar width = 0.2"
   reason: "multi-statement body; manual port required"
 - block: T2V2_EN_2a_EN_2b
+  id_source: calibre
   status: pending
   kind: complex
   line: 5043
   desc: "T2V2 must be fully enclosed by T2M1."
   reason: "multi-statement body; manual port required"
 - block: T2V2_EN_2a_R_EN_2b_R
+  id_source: calibre
   status: pending
   kind: complex
   line: 5070
   desc: "Recommended enclosure by Mn to avoid high Rc >= 0.05"
   reason: "multi-statement body; manual port required"
 - block: T2V2_EN_4a_EN_4b
+  id_source: calibre
   status: pending
   kind: complex
   line: 5082
   desc: "T2V2 must be fully enclosed by T2M2."
   reason: "multi-statement body; manual port required"
 - block: T2V2_R_1
+  drm: T2V2-R.1
+  id_source: drm
   status: pending
   kind: complex
   line: 5104
   desc: "There should be at least two square T2V2s space <= 0.4um for T2M1 and T2M2 connection when either or both T2M1 (T2M1 is Metal layer directly underneath T2V2) and T2M2 width is > 0.6um."
   reason: "multi-statement body; manual port required"
 - block: T2V2_R_2
+  drm: T2V2-R.2
+  id_source: drm
   status: pending
   kind: complex
   line: 5117
   desc: "There should be at least four square T2V2s in this T2M2 and T2M1 intersection area when either or both T2M1 (T2M1 is Metal layer directly underneath T2V2) and T2M2 width is > 1.4um."
   reason: "multi-statement body; manual port required"
 - block: T2V2_R_3
+  drm: T2V2-R.3
+  id_source: drm
   status: pending
   kind: complex
   line: 5130
   desc: "45-dgree T2V2 is not allowed"
   reason: "multi-statement body; manual port required"
 - block: T2V2_R_4_R
+  drm: T2V2-R.4
+  id_source: drm
   status: pending
   kind: complex
   line: 5139
   desc: "Recommended use redundant T2V2s as possible, DRC can help to flag single T2V2"
   reason: "multi-statement body; manual port required"
 - block: T2V2_S_1
+  drm: T2V2-S.1
+  id_source: drm
   status: pending
   kind: complex
   line: 5030
   desc: "Space between two T2V2s >= 0.2"
   reason: "multi-statement body; manual port required"
 - block: T2V2_S_2
+  drm: T2V2-S.2
+  id_source: drm
   status: pending
   kind: complex
   line: 5035
   desc: "Space between T2V2 and neighboring T2V2s with space < 0.28um. >= 0.25"
   reason: "multi-statement body; manual port required"
 - block: T2V2_W_1
+  drm: T2V2-W.1
+  id_source: drm
   status: pending
   kind: complex
   line: 5018
   desc: "Fixed T2V2 (square shape) size ,exclude SRINGBLK and GRBLK area  = 0.2"
   reason: "multi-statement body; manual port required"
 - block: T2V2_W_2
+  drm: T2V2-W.2
+  id_source: drm
   status: pending
   kind: complex
   line: 5024
   desc: "Fixed T2V2bar width = 0.2"
   reason: "multi-statement body; manual port required"
 - block: T4M1DUM_S_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 7799
   desc: "Space between two T4MnDUMs if T4MnDUM size is 2um*2um  >= 0.80um"
   reason: "multi-statement body; manual port required"
 - block: T4M1DUM_S_10
+  id_source: calibre
   status: done
   kind: generated
   line: 7846
   test: manual-needed
   desc: "Space between T4MnDUM and BMIM(MIM) >= 2um"
 - block: T4M1DUM_S_11
+  id_source: calibre
   status: done
   kind: generated
   line: 7852
   test: manual-needed
   desc: "Space between T4MnDUM and LOGO >= 0.1um"
 - block: T4M1DUM_S_12
+  id_source: calibre
   status: done
   kind: generated
   line: 7858
   test: manual-needed
   desc: "Space between T4MnDUM and INDALL >= 3um"
 - block: T4M1DUM_S_13
+  id_source: calibre
   status: done
   kind: generated
   line: 7864
   test: manual-needed
   desc: "Space between T4MnDUM and CHIPBLK(chip edge) >= 2.5um"
 - block: T4M1DUM_S_14
+  id_source: calibre
   status: done
   kind: generated
   line: 7870
   test: manual-needed
   desc: "Space between T4MnDUM and T4MnDUMB >= 2um"
 - block: T4M1DUM_S_15
+  id_source: calibre
   status: done
   kind: generated
   line: 7875
   test: manual-needed
   desc: "Space between T4MnDUM and DMYBLK >= 2um"
 - block: T4M1DUM_S_2
+  id_source: calibre
   status: pending
   kind: complex
   line: 7804
   desc: "Space between T4MnDUMs and T4Mn if T4MnDUM size is 2um*2um  >= 10um"
   reason: "multi-statement body; manual port required"
 - block: T4M1DUM_S_3
+  id_source: calibre
   status: pending
   kind: complex
   line: 7809
   desc: "Space between two T4MnDUMs if T4MnDUM size is 1um*1um  >= 0.40um"
   reason: "multi-statement body; manual port required"
 - block: T4M1DUM_S_4
+  id_source: calibre
   status: pending
   kind: complex
   line: 7814
   desc: "Space between T4MnDUMs and T4Mn if T4MnDUM size is 1um*1um  >= 0.6um"
   reason: "multi-statement body; manual port required"
 - block: T4M1DUM_S_5
+  id_source: calibre
   status: pending
   kind: complex
   line: 7819
   desc: "Space between two T4MnDUMs if T4MnDUM size is 0.6um*1.2um  >= 0.40um"
   reason: "multi-statement body; manual port required"
 - block: T4M1DUM_S_6
+  id_source: calibre
   status: pending
   kind: complex
   line: 7824
   desc: "Space between T4MnDUMs and T4Mn if T4MnDUM size is 0.6um*1.2um  >= 0.6um"
   reason: "multi-statement body; manual port required"
 - block: T4M1DUM_S_7
+  id_source: calibre
   status: pending
   kind: complex
   line: 7829
   desc: "Space between two (T4MnDUM or T4Mn) having run length >=1.5um with one or both T4MnDUM width >=1.5um is 0.60um"
   reason: "multi-statement body; manual port required"
 - block: T4M1DUM_S_8
+  id_source: calibre
   status: pending
   kind: complex
   line: 7834
   desc: "Space between T4MnDUM and 45 degree T4Mn >= 0.4um"
   reason: "multi-statement body; manual port required"
 - block: T4M1DUM_S_9
+  id_source: calibre
   status: done
   kind: generated
   line: 7840
   test: manual-needed
   desc: "Space between T4MnDUM and FUSEALL(fuse) >= 3um"
 - block: T4M1DUM_W_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 7794
   desc: "T4MnDUM SIZE = 2x2, 1x1, 0.6x1.2"
   reason: "multi-statement body; manual port required"
 - block: T4M1_A_1
+  drm: T4M1-A.1
+  id_source: drm
   status: pending
   kind: complex
   line: 4679
   desc: "T4M1 area >= 0.40"
   reason: "multi-statement body; manual port required"
 - block: T4M1_A_2
+  drm: T4M1-A.2
+  id_source: drm
   status: pending
   kind: complex
   line: 4684
   desc: "Min Enclosed area by T4M1 is 0.6"
   reason: "multi-statement body; manual port required"
 - block: T4M1_D_1_max
+  drm: T4M1-D.1
+  id_source: drm
   status: density
   kind: density
   line: 4702
   desc: "T4M1 density (including dummy) in 100umX100um window with step size 50um <= 85%."
   reason: "density check -> density deck"
 - block: T4M1_D_1_min
+  drm: T4M1-D.1
+  id_source: drm
   status: density
   kind: density
   line: 4693
   desc: "T4M1 density (including dummy) in 100umX100um window with step size 50um >= 20%"
   reason: "density check -> density deck"
 - block: T4M1_D_2
+  drm: T4M1-D.2
+  id_source: drm
   status: density
   kind: density
   line: 4710
   desc: "T4M1 density inside (T4M1dumb sizing up 2.5um) in 100umX100um window with step size 50um >= 10%"
   reason: "density check -> density deck"
 - block: T4M1_D_3
+  drm: T4M1-D.3
+  id_source: drm
   status: density
   kind: density
   line: 4718
   desc: "T4M1 density difference in 100umX100um window <= 20%."
   reason: "density check -> density deck"
 - block: T4M1_S_1
+  drm: T4M1-S.1
+  id_source: drm
   status: pending
   kind: complex
   line: 4668
   desc: "Min Space between two T4M1s is 0.40um,DRC waive check 89 to 90 degree spaces in the INDALL region."
   reason: "multi-statement body; manual port required"
 - block: T4M1_S_2
+  drm: T4M1-S.2
+  id_source: drm
   status: pending
   kind: complex
   line: 4674
   desc: "Min Space between two T4M1s when one or both T4M1 width or length >=2um, and the run length of two T4M1s is >= 2um. >= 0.5um"
   reason: "multi-statement body; manual port required"
 - block: T4M1_W_1
+  drm: T4M1-W.1
+  id_source: drm
   status: pending
   kind: complex
   line: 4660
   desc: "T4M1 width >= 0.40um"
   reason: "multi-statement body; manual port required"
 - block: T4M2DUM_S_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 7894
   desc: "Space between two T4MnDUMs if T4MnDUM size is 2um*2um  >= 0.80um"
   reason: "multi-statement body; manual port required"
 - block: T4M2DUM_S_10
+  id_source: calibre
   status: done
   kind: generated
   line: 7941
   test: manual-needed
   desc: "Space between T4MnDUM and BMIM(MIM) >= 2um"
 - block: T4M2DUM_S_11
+  id_source: calibre
   status: done
   kind: generated
   line: 7947
   test: manual-needed
   desc: "Space between T4MnDUM and LOGO >= 0.1um"
 - block: T4M2DUM_S_12
+  id_source: calibre
   status: done
   kind: generated
   line: 7953
   test: manual-needed
   desc: "Space between T4MnDUM and INDALL >= 3um"
 - block: T4M2DUM_S_13
+  id_source: calibre
   status: done
   kind: generated
   line: 7959
   test: manual-needed
   desc: "Space between T4MnDUM and CHIPBLK(chip edge) >= 2.5um"
 - block: T4M2DUM_S_14
+  id_source: calibre
   status: done
   kind: generated
   line: 7965
   test: manual-needed
   desc: "Space between T4MnDUM and T4MnDUMB >= 2um"
 - block: T4M2DUM_S_15
+  id_source: calibre
   status: done
   kind: generated
   line: 7970
   test: manual-needed
   desc: "Space between T4MnDUM and DMYBLK >= 2um"
 - block: T4M2DUM_S_2
+  id_source: calibre
   status: pending
   kind: complex
   line: 7899
   desc: "Space between T4MnDUMs and T4Mn if T4MnDUM size is 2um*2um  >= 10um"
   reason: "multi-statement body; manual port required"
 - block: T4M2DUM_S_3
+  id_source: calibre
   status: pending
   kind: complex
   line: 7904
   desc: "Space between two T4MnDUMs if T4MnDUM size is 1um*1um  >= 0.40um"
   reason: "multi-statement body; manual port required"
 - block: T4M2DUM_S_4
+  id_source: calibre
   status: pending
   kind: complex
   line: 7909
   desc: "Space between T4MnDUMs and T4Mn if T4MnDUM size is 1um*1um  >= 0.6um"
   reason: "multi-statement body; manual port required"
 - block: T4M2DUM_S_5
+  id_source: calibre
   status: pending
   kind: complex
   line: 7914
   desc: "Space between two T4MnDUMs if T4MnDUM size is 0.6um*1.2um  >= 0.40um"
   reason: "multi-statement body; manual port required"
 - block: T4M2DUM_S_6
+  id_source: calibre
   status: pending
   kind: complex
   line: 7919
   desc: "Space between T4MnDUMs and T4Mn if T4MnDUM size is 0.6um*1.2um  >= 0.6um"
   reason: "multi-statement body; manual port required"
 - block: T4M2DUM_S_7
+  id_source: calibre
   status: pending
   kind: complex
   line: 7924
   desc: "Space between two (T4MnDUM or T4Mn) having run length >=1.5um with one or both T4MnDUM width >=1.5um is 0.60um"
   reason: "multi-statement body; manual port required"
 - block: T4M2DUM_S_8
+  id_source: calibre
   status: pending
   kind: complex
   line: 7929
   desc: "Space between T4MnDUM and 45 degree T4Mn >= 0.4um"
   reason: "multi-statement body; manual port required"
 - block: T4M2DUM_S_9
+  id_source: calibre
   status: done
   kind: generated
   line: 7935
   test: manual-needed
   desc: "Space between T4MnDUM and FUSEALL(fuse) >= 3um"
 - block: T4M2DUM_W_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 7889
   desc: "T4MnDUM SIZE = 2x2, 1x1, 0.6x1.2"
   reason: "multi-statement body; manual port required"
 - block: T4M2_A_1
+  drm: T4M2-A.1
+  id_source: drm
   status: pending
   kind: complex
   line: 5386
   desc: "T4M2 area >= 0.40"
   reason: "multi-statement body; manual port required"
 - block: T4M2_A_2
+  drm: T4M2-A.2
+  id_source: drm
   status: pending
   kind: complex
   line: 5391
   desc: "Enclosed area by T4M2 >= 0.6"
   reason: "multi-statement body; manual port required"
 - block: T4M2_D_1_max
+  drm: T4M2-D.1
+  id_source: drm
   status: density
   kind: density
   line: 5410
   desc: "T4M2 density (including dummy) in 100umX100um window with step size 50um is >= 20% and <= 85%."
   reason: "density check -> density deck"
 - block: T4M2_D_1_min
+  drm: T4M2-D.1
+  id_source: drm
   status: density
   kind: density
   line: 5401
   desc: "T4M2 density (including dummy) in 100umX100um window with step size 50um is >= 20% and <= 85%."
   reason: "density check -> density deck"
 - block: T4M2_D_2
+  drm: T4M2-D.2
+  id_source: drm
   status: density
   kind: density
   line: 5419
   desc: "T4M2 density inside (T4M2dumb sizing up 2.5um) in 100umX100um window with step size 50um >= 10%"
   reason: "density check -> density deck"
 - block: T4M2_D_3
+  drm: T4M2-D.3
+  id_source: drm
   status: density
   kind: density
   line: 5426
   desc: "T4M2 density difference in 100umX100um window <= 20%."
   reason: "density check -> density deck"
 - block: T4M2_S_1
+  drm: T4M2-S.1
+  id_source: drm
   status: pending
   kind: complex
   line: 5375
   desc: "Space between T4M2s DRC waive check 89 to 90 degree spaces in the INDALL region. >= 0.40,"
   reason: "multi-statement body; manual port required"
 - block: T4M2_S_2
+  drm: T4M2-S.2
+  id_source: drm
   status: pending
   kind: complex
   line: 5381
   desc: "Space between two T4M2s when one or both T4M2 width or length >= 2um, and the run length of two T4M2s is >= 2um.  >= 0.5"
   reason: "multi-statement body; manual port required"
 - block: T4M2_W_1
+  drm: T4M2-W.1
+  id_source: drm
   status: pending
   kind: complex
   line: 5366
   desc: "T4M2 width ,DRC waive check 89 to 90 degree widths in the INDALL and DEUPAD region >= 0.40"
   reason: "multi-statement body; manual port required"
 - block: T4V1_EN_2_EN_3
+  id_source: calibre
   status: pending
   kind: complex
   line: 4605
   desc: "Min $bottom_metal fully enclosure of T4V1 ($bottom_metal is Metal layer directly underneath T4V1) >= 0.01"
   reason: "multi-statement body; manual port required"
 - block: T4V1_EN_5_EN_6
+  id_source: calibre
   status: pending
   kind: complex
   line: 4615
   desc: "T4V1 must be fully covered by T4M1."
   reason: "multi-statement body; manual port required"
 - block: T4V1_R_1_R
+  drm: T4V1-R.1
+  id_source: drm
   status: pending
   kind: complex
   line: 4624
   desc: "There should be at least two square T4V1s at the intersection of Mn and T4M1 when either Mn or T4M1 width,exclude GRBLK and SRINGBLK region >= 0.5um"
   reason: "multi-statement body; manual port required"
 - block: T4V1_R_3
+  drm: T4V1-R.3
+  id_source: drm
   status: pending
   kind: complex
   line: 4636
   desc: "45-dgree T4V1 is not allowed"
   reason: "multi-statement body; manual port required"
 - block: T4V1_R_4_R
+  drm: T4V1-R.4
+  id_source: drm
   status: pending
   kind: complex
   line: 4644
   desc: "Recommended us redundant T4V1s as possible, DRC can help to flag single T4V1"
   reason: "multi-statement body; manual port required"
 - block: T4V1_S_1
+  drm: T4V1-S.1
+  id_source: drm
   status: pending
   kind: complex
   line: 4591
   desc: "Min Space between two T4V1s >= 0.34"
   reason: "multi-statement body; manual port required"
 - block: T4V1_S_2
+  drm: T4V1-S.2
+  id_source: drm
   status: pending
   kind: complex
   line: 4596
   desc: "Min Space between T4V1s within array greater or equal to 3x3 (Two via regions whose space is <= 0.56um are considered to be in the same array) >= 0.5"
   reason: "multi-statement body; manual port required"
 - block: T4V1_W_1
+  drm: T4V1-W.1
+  id_source: drm
   status: pending
   kind: complex
   line: 4579
   desc: "Fixed T4V1 size (square shape),exclude GRDID and SRINGBLK region = 0.36"
   reason: "multi-statement body; manual port required"
 - block: T4V1_W_2
+  drm: T4V1-W.2
+  id_source: drm
   status: pending
   kind: complex
   line: 4585
   desc: "Fixed T4V1bar width  = 0.36"
   reason: "multi-statement body; manual port required"
 - block: T4V2_EN_2_EN_3
+  id_source: calibre
   status: pending
   kind: complex
   line: 5307
   desc: "Min $bottom_metal fully enclosure of T4V2 >= 0.01"
   reason: "multi-statement body; manual port required"
 - block: T4V2_EN_5_EN_6
+  id_source: calibre
   status: pending
   kind: complex
   line: 5321
   desc: "Min T4V2 fully enclosure by T4M2  >= 0.02"
   reason: "multi-statement body; manual port required"
 - block: T4V2_R_1_R
+  drm: T4V2-R.1
+  id_source: drm
   status: pending
   kind: complex
   line: 5329
   desc: "There should be at least two square T4V2s at the intersection of Mn/T4M1/T2M1 and T4M2 when either metal width >= 0.5um,exclude SRINGBLK and GRBLK region."
   reason: "multi-statement body; manual port required"
 - block: T4V2_R_3
+  drm: T4V2-R.3
+  id_source: drm
   status: pending
   kind: complex
   line: 5342
   desc: "45-dgree T4V2 is not allowed"
   reason: "multi-statement body; manual port required"
 - block: T4V2_R_4_R
+  drm: T4V2-R.4
+  id_source: drm
   status: pending
   kind: complex
   line: 5350
   desc: "Recommended us redundant T4V2s as possible, DRC can help to flag single T4V2"
   reason: "multi-statement body; manual port required"
 - block: T4V2_S_1
+  drm: T4V2-S.1
+  id_source: drm
   status: pending
   kind: complex
   line: 5293
   desc: "Space between two T4V2s >= 0.34"
   reason: "multi-statement body; manual port required"
 - block: T4V2_S_2
+  drm: T4V2-S.2
+  id_source: drm
   status: pending
   kind: complex
   line: 5298
   desc: "Space between T4V2s within array greater or equal to 3x3 (Two via regions whose space is <=0.56um are considered to be in the same array) is >= 0.5"
   reason: "multi-statement body; manual port required"
 - block: T4V2_W_1
+  drm: T4V2-W.1
+  id_source: drm
   status: pending
   kind: complex
   line: 5281
   desc: "Fixed T4V2 size (square shape),exclude SRINGBLK and GRBLK region. = 0.36,"
   reason: "multi-statement body; manual port required"
 - block: T4V2_W_2
+  id_source: calibre
   status: pending
   kind: complex
   line: 5287
   desc: "Fixed T4V2bar width  = 0.36,"
   reason: "multi-statement body; manual port required"
 - block: T8M1DUM_S_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 8177
   desc: "Space between two T8MnDUMs if T8MnDUM size is 2.8um*2.8um  >= 2.80um"
   reason: "multi-statement body; manual port required"
 - block: T8M1DUM_S_10
+  id_source: calibre
   status: done
   kind: generated
   line: 8204
   test: auto
   desc: "Space between T8MnDUM and BMIM(MIM) >= 2um"
 - block: T8M1DUM_S_11
+  id_source: calibre
   status: done
   kind: generated
   line: 8210
   test: auto
   desc: "Space between T8MnDUM and LOGO >= 0.1um"
 - block: T8M1DUM_S_12
+  id_source: calibre
   status: done
   kind: generated
   line: 8216
   test: auto
   desc: "Space between T8MnDUM and INDALL >= 3um"
 - block: T8M1DUM_S_13
+  id_source: calibre
   status: done
   kind: generated
   line: 8222
   test: auto
   desc: "Space between T8MnDUM and CHIPBLK(chip edge) >= 2.5um"
 - block: T8M1DUM_S_14
+  id_source: calibre
   status: done
   kind: generated
   line: 8228
   test: auto
   desc: "Space between T8MnDUM and T8MnDUMB >= 2um"
 - block: T8M1DUM_S_15
+  id_source: calibre
   status: done
   kind: generated
   line: 8233
   test: auto
   desc: "Space between T8MnDUM and DMYBLK >= 2um"
 - block: T8M1DUM_S_2
+  id_source: calibre
   status: pending
   kind: complex
   line: 8182
   desc: "Space between T8MnDUMs and T8Mn if T8MnDUM size is 2.8um*2.8um  >= 2.8um"
   reason: "multi-statement body; manual port required"
 - block: T8M1DUM_S_7
+  id_source: calibre
   status: pending
   kind: complex
   line: 8187
   desc: "Space between two (T8MnDUM or T8Mn) having run length >=1.5um with one or both T8MnDUM width >=1.5um is 0.60um"
   reason: "multi-statement body; manual port required"
 - block: T8M1DUM_S_8
+  id_source: calibre
   status: pending
   kind: complex
   line: 8192
   desc: "Space between T8MnDUM and 45 degree T8Mn >= 0.4um"
   reason: "multi-statement body; manual port required"
 - block: T8M1DUM_S_9
+  id_source: calibre
   status: done
   kind: generated
   line: 8198
   test: auto
   desc: "Space between T8MnDUM and FUSEALL(fuse) >= 3um"
 - block: T8M1DUM_W_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 8172
   desc: "T8MnDUM SIZE = 2.8*2.8"
   reason: "multi-statement body; manual port required"
 - block: T8M1_A_1
+  drm: T8M1-A.1
+  id_source: drm
   status: pending
   kind: complex
   line: 5544
   desc: "T8M1 Metal area >= 6.00"
   reason: "multi-statement body; manual port required"
 - block: T8M1_A_2
+  drm: T8M1-A.2
+  id_source: drm
   status: pending
   kind: complex
   line: 5548
   desc: "T8M1 enclosed area >= 6.0"
   reason: "multi-statement body; manual port required"
 - block: T8M1_D_1_R
+  drm: T8M1-D.1
+  id_source: drm
   status: density
   kind: density
   line: 5558
   desc: "Recommend the average T8M1 density of whole chip is larger than 20% (including dummy patterns)."
   reason: "density check -> density deck"
 - block: T8M1_D_2
+  drm: T8M1-D.2
+  id_source: drm
   status: density
   kind: density
   line: 5570
   desc: "T8M1 pattern density on the whole chip (including dummy patterns) <= 55%"
   reason: "density check -> density deck"
 - block: T8M1_D_3
+  drm: T8M1-D.3
+  id_source: drm
   status: density
   kind: density
   line: 5574
   desc: "T8M1 density (including dummy) in 400umX400um window with step size 400um <= 70%"
   reason: "density check -> density deck"
 - block: T8M1_EX_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 5539
   desc: "INDALL extention on T8M1, T8M1 CUT INDALL is not allowed  >= 15"
   reason: "multi-statement body; manual port required"
 - block: T8M1_R_2
+  drm: T8M1-R.2
+  id_source: drm
   status: pending
   kind: complex
   line: 5589
   desc: "Both active and passive devices inside INDALL region are not allowed"
   reason: "multi-statement body; manual port required"
 - block: T8M1_S_1
+  drm: T8M1-S.1
+  id_source: drm
   status: pending
   kind: complex
   line: 5525
   desc: "Min Space between T8M1s is 1.5,DRC waive check 89 to 90 degree spaces in the INDALL region"
   reason: "multi-statement body; manual port required"
 - block: T8M1_S_2
+  drm: T8M1-S.2
+  id_source: drm
   status: pending
   kind: complex
   line: 5530
   desc: "Min Space between two T8M1s when one or both T8M1 width or length >= 16um, and the run length of two T8M1s >2um.  >= 2.0"
   reason: "multi-statement body; manual port required"
 - block: T8M1_S_3
+  drm: T8M1-S.3
+  id_source: drm
   status: pending
   kind: complex
   line: 5534
   desc: "Space between an Inductor T8M1 and other T8M1 (including Inductor T8M1) >= 30um"
   reason: "multi-statement body; manual port required"
 - block: T8M1_W_1
+  drm: T8M1-W.1
+  id_source: drm
   status: pending
   kind: complex
   line: 5517
   desc: "T8M1 metal width,DRC waive check 89 to 90 degree widths in the INDALL region >= 1.50"
   reason: "multi-statement body; manual port required"
 - block: T8M2DUM_S_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 8252
   desc: "Space between two T8MnDUMs if T8MnDUM size is 2.8um*2.8um  >= 2.80um"
   reason: "multi-statement body; manual port required"
 - block: T8M2DUM_S_10
+  id_source: calibre
   status: done
   kind: generated
   line: 8279
   test: manual-needed
   desc: "Space between T8MnDUM and BMIM(MIM) >= 2um"
 - block: T8M2DUM_S_11
+  id_source: calibre
   status: done
   kind: generated
   line: 8285
   test: manual-needed
   desc: "Space between T8MnDUM and LOGO >= 0.1um"
 - block: T8M2DUM_S_12
+  id_source: calibre
   status: done
   kind: generated
   line: 8291
   test: manual-needed
   desc: "Space between T8MnDUM and INDALL >= 3um"
 - block: T8M2DUM_S_13
+  id_source: calibre
   status: done
   kind: generated
   line: 8297
   test: manual-needed
   desc: "Space between T8MnDUM and CHIPBLK(chip edge) >= 2.5um"
 - block: T8M2DUM_S_14
+  id_source: calibre
   status: done
   kind: generated
   line: 8303
   test: manual-needed
   desc: "Space between T8MnDUM and T8MnDUMB >= 2um"
 - block: T8M2DUM_S_15
+  id_source: calibre
   status: done
   kind: generated
   line: 8308
   test: manual-needed
   desc: "Space between T8MnDUM and DMYBLK >= 2um"
 - block: T8M2DUM_S_2
+  id_source: calibre
   status: pending
   kind: complex
   line: 8257
   desc: "Space between T8MnDUMs and T8Mn if T8MnDUM size is 2.8um*2.8um  >= 2.8um"
   reason: "multi-statement body; manual port required"
 - block: T8M2DUM_S_7
+  id_source: calibre
   status: pending
   kind: complex
   line: 8262
   desc: "Space between two (T8MnDUM or T8Mn) having run length >=1.5um with one or both T8MnDUM width >=1.5um is 0.60um"
   reason: "multi-statement body; manual port required"
 - block: T8M2DUM_S_8
+  id_source: calibre
   status: pending
   kind: complex
   line: 8267
   desc: "Space between T8MnDUM and 45 degree T8Mn >= 0.4um"
   reason: "multi-statement body; manual port required"
 - block: T8M2DUM_S_9
+  id_source: calibre
   status: done
   kind: generated
   line: 8273
   test: manual-needed
   desc: "Space between T8MnDUM and FUSEALL(fuse) >= 3um"
 - block: T8M2DUM_W_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 8247
   desc: "T8MnDUM SIZE = 2.8*2.8"
   reason: "multi-statement body; manual port required"
 - block: T8M2_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 5679
   desc: "T8M2 metal width,DRC waive check 89 to 90 degree widths in the INDALL region. >= 1.50"
   reason: "multi-statement body; manual port required"
 - block: T8M2_A_1
+  drm: T8M2-A.1
+  id_source: drm
   status: pending
   kind: complex
   line: 5707
   desc: "T8M2 area >= 6.00"
   reason: "multi-statement body; manual port required"
 - block: T8M2_A_2
+  drm: T8M2-A.2
+  id_source: drm
   status: pending
   kind: complex
   line: 5711
   desc: "T8M2 enclosed  area >= 6.0"
   reason: "multi-statement body; manual port required"
 - block: T8M2_D_1_R
+  drm: T8M2-D.1
+  id_source: drm
   status: density
   kind: density
   line: 5720
   desc: "Recommend the average T8M2 density of whole chip is larger than 20% (including dummy patterns), otherwise ICsprout would help to add dummy patterns."
   reason: "density check -> density deck"
 - block: T8M2_D_2
+  drm: T8M2-D.2
+  id_source: drm
   status: density
   kind: density
   line: 5733
   desc: "Max T8M2 pattern density on the whole chip (including dummy patterns) is 55%"
   reason: "density check -> density deck"
 - block: T8M2_D_3
+  drm: T8M2-D.3
+  id_source: drm
   status: density
   kind: density
   line: 5737
   desc: "Max. T8M2 density (including dummy) in 400umX400um window with step size 400um is 70%"
   reason: "density check -> density deck"
 - block: T8M2_EX_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 5702
   desc: "INDALL extension on T8M2, T8M2 CUT INDALL is not allowed >= 15"
   reason: "multi-statement body; manual port required"
 - block: T8M2_R_2
+  drm: T8M2-R.2
+  id_source: drm
   status: pending
   kind: complex
   line: 5747
   desc: "Both active and passive devices inside INDALL region are not allowed"
   reason: "multi-statement body; manual port required"
 - block: T8M2_S_1
+  drm: T8M2-S.1
+  id_source: drm
   status: pending
   kind: complex
   line: 5688
   desc: "Space between T8M2s,DRC waive check 89 to 90 degree spaces in the INDALL region  >= 1.5"
   reason: "multi-statement body; manual port required"
 - block: T8M2_S_2
+  drm: T8M2-S.2
+  id_source: drm
   status: pending
   kind: complex
   line: 5693
   desc: "Min Space between two T8M2s when one or both T8M2 width or length >= 16um, and the run length of two T8M2s >2um.  >= 2.0"
   reason: "multi-statement body; manual port required"
 - block: T8M2_S_3
+  drm: T8M2-S.3
+  id_source: drm
   status: pending
   kind: complex
   line: 5697
   desc: "Space between an Inductor T8M2 and other T8M2 (including Inductor T8M2). >= 30"
   reason: "multi-statement body; manual port required"
 - block: T8V1_EN_2_EN_3
+  id_source: calibre
   status: pending
   kind: complex
   line: 5481
   desc: "Enclosed by $bottom_metal  >= 0.01"
   reason: "multi-statement body; manual port required"
 - block: T8V1_EN_5_EN_6
+  id_source: calibre
   status: pending
   kind: complex
   line: 5494
   desc: "Enclosed by T8M1 >= 0.3"
   reason: "multi-statement body; manual port required"
 - block: T8V1_R_1
+  drm: T8V1-R.1
+  id_source: drm
   status: pending
   kind: complex
   line: 5499
   desc: "There should be at least two square T8V1s at the intersection of Mn/T8M1  when either metal width >= 0.5um,exclude SRINGBLK and GRBLK area"
   reason: "multi-statement body; manual port required"
 - block: T8V1_S_1
+  drm: T8V1-S.1
+  id_source: drm
   status: pending
   kind: complex
   line: 5468
   desc: "Space between T8V1s >= 0.34"
   reason: "multi-statement body; manual port required"
 - block: T8V1_S_2
+  drm: T8V1-S.2
+  id_source: drm
   status: pending
   kind: complex
   line: 5473
   desc: "Space between T8V1s when array equal to or greater than 4x4(with space <=0.56um. >= 0.5"
   reason: "multi-statement body; manual port required"
 - block: T8V1_W_1
+  drm: T8V1-W.1
+  id_source: drm
   status: pending
   kind: complex
   line: 5457
   desc: "Fixed T8V1 size (square shape),exclude SRINGBLK and GRBLK area = 0.36"
   reason: "multi-statement body; manual port required"
 - block: T8V1_W_2
+  drm: T8V1-W.2
+  id_source: drm
   status: pending
   kind: complex
   line: 5462
   desc: "Fixed T8V1bar width = 0.36"
   reason: "multi-statement body; manual port required"
 - block: T8V2_EN_2_EN_3
+  id_source: calibre
   status: pending
   kind: complex
   line: 5642
   desc: "Enclosed by T2M1 OR T4M1 >= 0.01"
   reason: "multi-statement body; manual port required"
 - block: T8V2_EN_5_6
+  id_source: calibre
   status: pending
   kind: complex
   line: 5655
   desc: "Enclosed by T8M2 >= 0.3"
   reason: "multi-statement body; manual port required"
 - block: T8V2_R_1
+  drm: T8V2-R.1
+  id_source: drm
   status: pending
   kind: complex
   line: 5661
   desc: "There should be at least two square T8V2s at the intersection of T8M2/(T2M1 or T4M1)  when either metal width >= 0.5um,exclude SRINGBLK and GRBLK area"
   reason: "multi-statement body; manual port required"
 - block: T8V2_S_1
+  drm: T8V2-S.1
+  id_source: drm
   status: pending
   kind: complex
   line: 5628
   desc: "Space between T8V2s >= 0.34"
   reason: "multi-statement body; manual port required"
 - block: T8V2_S_2
+  drm: T8V2-S.2
+  id_source: drm
   status: pending
   kind: complex
   line: 5633
   desc: "Space between T8V2s when array equal to or greater than 4x4. >= 0.5"
   reason: "multi-statement body; manual port required"
 - block: T8V2_W_1
+  drm: T8V2-W.1
+  id_source: drm
   status: pending
   kind: complex
   line: 5618
   desc: "Fixed T8V2 size (square shape) is 0.36,exclude SRINGBLK and GRBLK area"
   reason: "multi-statement body; manual port required"
 - block: T8V2_W_2
+  drm: T8V2-W.2
+  id_source: drm
   status: pending
   kind: complex
   line: 5623
   desc: "Fixed T8V2bar width = 0.36"
   reason: "multi-statement body; manual port required"
 - block: TG_EN_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 3084
   desc: "Enclosure of AA by TG(except pickup AA) >= 0.25um"
   reason: "multi-statement body; manual port required"
 - block: TG_EN_2
+  id_source: calibre
   status: pending
   kind: complex
   line: 3089
   desc: "Enclosure of GATE along GATE poly direction >= 0.25um"
   reason: "multi-statement body; manual port required"
 - block: TG_EN_3
+  id_source: calibre
   status: pending
   kind: complex
   line: 3094
   desc: "Enclosure of GATE by TG, along source/drain direction >= 0.32um"
   reason: "multi-statement body; manual port required"
 - block: TG_EX_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 3098
   desc: "NW extention on TG, Extention = 0 is allowed >= 0.47um"
   reason: "multi-statement body; manual port required"
 - block: TG_EX_2
+  id_source: calibre
   status: pending
   kind: complex
   line: 3102
   desc: "TG extension on NW, Extention = 0 is allowed >= 0.47um"
   reason: "multi-statement body; manual port required"
 - block: TG_EX_3
+  id_source: calibre
   status: pending
   kind: complex
   line: 3107
   desc: "TG extension of PSUB, Extention = 0 is allowed >= 0.47um"
   reason: "multi-statement body; manual port required"
 - block: TG_O_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 3112
   desc: "Overlap of TG and NW, overlap = 0 is allowed >= 0.47um"
   reason: "multi-statement body; manual port required"
 - block: TG_O_2
+  id_source: calibre
   status: pending
   kind: complex
   line: 3117
   desc: "Overlap of TG and PSUB, overlap = 0 is allowed >= 0.47um"
   reason: "multi-statement body; manual port required"
 - block: TG_S_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 3055
   desc: "Space between two TGs >= 0.47um"
   reason: "multi-statement body; manual port required"
 - block: TG_S_2
+  id_source: calibre
   status: pending
   kind: complex
   line: 3059
   desc: "Space between TG and MOS AA >= 0.25um."
   reason: "multi-statement body; manual port required"
 - block: TG_S_3
+  id_source: calibre
   status: pending
   kind: complex
   line: 3064
   desc: "Space between TG and GATE >= 0.32um"
   reason: "multi-statement body; manual port required"
 - block: TG_S_4
+  id_source: calibre
   status: pending
   kind: complex
   line: 3069
   desc: "Space between TG and NW >= 0.47um"
   reason: "multi-statement body; manual port required"
 - block: TG_S_5
+  id_source: calibre
   status: pending
   kind: complex
   line: 3074
   desc: "Space between TG and PSUB >= 0.47um"
   reason: "multi-statement body; manual port required"
 - block: TG_S_6
+  id_source: calibre
   status: pending
   kind: complex
   line: 3079
   desc: "Space between TG and DG >= 0.47um"
   reason: "multi-statement body; manual port required"
 - block: TG_W_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 3051
   desc: "TG width >= 0.47um"
   reason: "multi-statement body; manual port required"
 - block: ULLD_A_1
+  drm: ULLD-A.1
+  id_source: drm
   status: pending
   kind: complex
   line: 2942
   desc: "ULLD area >= 0.18um2"
   reason: "multi-statement body; manual port required"
 - block: ULLD_A_2
+  drm: ULLD-A.2
+  id_source: drm
   status: pending
   kind: complex
   line: 2947
   desc: "ULLD area >= 0.18um2"
   reason: "multi-statement body; manual port required"
 - block: ULLD_EX_1
+  id_source: calibre
   status: pending
   kind: complex
   line: 2905
   desc: "ULLD extention outside of AA is >= 0.02um"
   reason: "multi-statement body; manual port required"
 - block: ULLD_EX_2
+  id_source: calibre
   status: pending
   kind: complex
   line: 2910
   desc: "ULLD extention GATE along source/drain direction >= 0.18um."
   reason: "multi-statement body; manual port required"
 - block: ULLD_EX_3a
+  id_source: calibre
   status: pending
   kind: complex
   line: 2918
   desc: "ULLD extention outside of N+ AA along GATE poly length direction >= 0.15um."
   reason: "multi-statement body; manual port required"
 - block: ULLD_EX_3b
+  id_source: calibre
   status: pending
   kind: complex
   line: 2930
   desc: "ULLD extention outside of N+ AA along GATE poly length direction >= 0.12um."
   reason: "multi-statement body; manual port required"
 - block: ULLD_R_1
+  drm: ULLD-R.1
+  id_source: drm
   status: pending
   kind: complex
   line: 2952
   desc: "It is not alloweded ULLD overlap with (PSUB, DG OR TG)"
   reason: "multi-statement body; manual port required"
 - block: ULLD_R_2
+  drm: ULLD-R.2
+  id_source: drm
   status: pending
   kind: complex
   line: 2959
   desc: "ULLD must interact NVT3 or PVT3"
   reason: "multi-statement body; manual port required"
 - block: ULLD_S_1
+  drm: ULLD-S.1
+  id_source: drm
   status: pending
   kind: complex
   line: 2873
   desc: "Space between two ULLDs >= 0.18um"
   reason: "multi-statement body; manual port required"
 - block: ULLD_S_2
+  drm: ULLD-S.2
+  id_source: drm
   status: pending
   kind: complex
   line: 2878
   desc: "Space between ULLD and AA >= 0.02um"
   reason: "multi-statement body; manual port required"
 - block: ULLD_S_4
+  drm: ULLD-S.4
+  id_source: drm
   status: pending
   kind: complex
   line: 2883
   desc: "Space between ULLD and NACT >=0.055um."
   reason: "multi-statement body; manual port required"
 - block: ULLD_S_5
+  drm: ULLD-S.5
+  id_source: drm
   status: pending
   kind: complex
   line: 2888
   desc: "Space between ULLD and GATE along source/drain direction >= 0.18 um."
   reason: "multi-statement body; manual port required"
 - block: ULLD_S_6
+  drm: ULLD-S.6
+  id_source: drm
   status: pending
   kind: complex
   line: 2896
   desc: "Space between ULLD and AA along GATE poly length direction is >= 0.15um."
   reason: "multi-statement body; manual port required"
 - block: ULLD_W_1
+  drm: ULLD-W.1
+  id_source: drm
   status: pending
   kind: complex
   line: 2868
   desc: "ULLD width single-point-interaction is allowed. >= 0.18"
   reason: "multi-statement body; manual port required"
 - block: skew_edge_check
+  id_source: calibre
   status: pending
   kind: complex
   line: 295

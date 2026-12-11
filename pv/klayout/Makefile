@@ -30,6 +30,7 @@ check:
 test:
 	$(PY) $(KLAYOUT)tools/extract_layers.py >/dev/null
 	$(PY) $(KLAYOUT)tools/gen_rules.py >/dev/null
+	$(PY) $(KLAYOUT)tools/map_drm.py >/dev/null
 	$(PY) $(KLAYOUT)tools/build_deck.py >/dev/null
 	$(KL) -b -r $(KLAYOUT)tools/run_tests.py
 

@@ -14,6 +14,9 @@ Manual_V1.1.9.pdf`) and the reference Calibre deck
 > shrink is applied by the foundry at mask making — the decks never apply it.
 > `mask/streamout.py --shrink` exists for exploration only and prints a warning.
 
+**Full consolidated report** (screenshots + tables covering DRC, mask, tests and the
+ecc-tools comparison): [`docs/REPORT.md`](docs/REPORT.md).
+
 ## Layout
 
 ```
@@ -155,9 +158,13 @@ DRM / `NW1CAP` in Calibre) is mapped to one layer.  Benign name differences
 - `mask/mask_layers.tsv` — drawn layer → design name (DRM §3.2.2.2).
 - `mask/streamout.py` — final GDS stream-out + mask hand-off report; the 0.9×
   shrink is warning-gated and must **not** be used for sign-off.
-- `mask/sealring.py`, `mask/frame.py`, `mask/fill.py` — seal-ring (DRM §3.3.46),
-  chip frame, and fill/dummy insertion (§3.3.42/43).  *(Seal-ring/frame/fill
-  generators are scaffolded; see the files for current scope.)*
+- `mask/sealring.py` — seal-ring / chip-frame generator (DRM §3.3.46): the 10 µm
+  stacked-metal seal ring with 45° corners, `frame(183/4)` and `SRINGBLK(354/12)`.
+- `mask/fill.py` (density fill, §3.3.42/43) and a standalone pad-ring/frame tool
+  are **roadmap** — the density *checks* are in the density deck; the fill
+  *generator* is not yet written.
+
+See [`docs/REPORT.md`](docs/REPORT.md) for the full consolidated report (screenshots + tables).
 
 ## Provenance
 
