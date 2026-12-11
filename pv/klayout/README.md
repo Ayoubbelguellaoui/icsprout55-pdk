@@ -14,8 +14,8 @@ Manual_V1.1.9.pdf`) and the reference Calibre deck
 > shrink is applied by the foundry at mask making — the decks never apply it.
 > `mask/streamout.py --shrink` exists for exploration only and prints a warning.
 
-**Full consolidated report** (screenshots + tables covering DRC, mask, tests and the
-ecc-tools comparison): [`docs/REPORT.md`](docs/REPORT.md).
+Validation results (KLayout vs the ecc-tools internal DRC) are auto-generated into
+[`docs/klayout_vs_eccdrc.md`](docs/klayout_vs_eccdrc.md) by `make compare`.
 
 ## Layout
 
@@ -163,8 +163,6 @@ DRM / `NW1CAP` in Calibre) is mapped to one layer.  Benign name differences
 - `mask/fill.py` (density fill, §3.3.42/43) and a standalone pad-ring/frame tool
   are **roadmap** — the density *checks* are in the density deck; the fill
   *generator* is not yet written.
-
-See [`docs/REPORT.md`](docs/REPORT.md) for the full consolidated report (screenshots + tables).
 
 ## Provenance
 

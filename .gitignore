@@ -8,3 +8,4 @@
 __pycache__/
 *.pyc
 *.lyrdb
+pv/klayout/docs/figures/

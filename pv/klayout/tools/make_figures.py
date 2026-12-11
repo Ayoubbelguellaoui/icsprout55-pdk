@@ -1,19 +1,22 @@
 #!/usr/bin/env python3
-"""Generate the figures (screenshots + charts) embedded in docs/REPORT.md.
+"""Generate the figures (screenshots + charts) for the PV consolidation report.
 
-Outputs PNGs into docs/figures/:
+The report itself is a personal artifact (not part of the repo); point --out at
+its figures/ directory to (re)generate the images it embeds.
+
+Writes PNGs into --out (default: docs/figures/):
 
   coverage.png       DRC rule-port + test-coverage chart (from tests/rules.yaml)
   comparison.png     KLayout vs ecc-tools iDRC comparison result
   tests.png          unit-test result donut
   mask_stack.png     metal / mask stack from the hand-off table
-  sealring.png       KLayout screenshot of the seal-ring generator output
+  sealring*.png      KLayout screenshots of the seal-ring generator output
   case_*.png         DRC case diagrams with the violating region highlighted
 
 Requires `klayout` (for the seal-ring screenshot + comparison) and the
 `klayout.db` / `klayout.lay` / matplotlib Python modules.
 
-Usage:  python3 make_figures.py [--work DIR]
+Usage:  python3 make_figures.py [--out DIR] [--work DIR]
 """
 import argparse
 import re
@@ -264,10 +267,14 @@ def run_comparison(cases_dir, work):
 
 
 def main():
+    global FIG
     ap = argparse.ArgumentParser()
     ap.add_argument("--cases", default="/home/ayoub/Pictures/push/ecc-tools/src/operation/iDRC/test/cases")
     ap.add_argument("--work", type=Path, default=Path("/tmp/opencode/fig_work"))
+    ap.add_argument("--out", type=Path, default=FIG,
+                    help="output directory for the PNG figures")
     args = ap.parse_args()
+    FIG = args.out
     FIG.mkdir(parents=True, exist_ok=True)
     args.work.mkdir(parents=True, exist_ok=True)
 
