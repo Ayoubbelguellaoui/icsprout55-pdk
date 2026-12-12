@@ -248,6 +248,74 @@ def case_figure(case_name, cases_dir):
     print(f"case_{case_name}.png")
 
 
+# ---------------- genuine KLayout DRC screenshots ----------------
+NET_COLORS = [0x2266cc, 0xe67e22, 0x27ae60, 0x8e44ad, 0xf1c40f, 0xc0392b]
+
+
+def shot_drc_case(case_name, cases_dir, work):
+    """Real KLayout screenshot of a DRC case: the layout nets with the actual
+    DRC violation region (parsed from the KLayout .lyrdb finding) in red.
+
+    Everything in the image is KLayout-rendered geometry -- the net polygons and
+    the red highlight (which sits on a real GDS layer, drawn from the DRC engine's
+    own result, not an annotation).
+    """
+    case = compare_drc.Case(Path(cases_dir) / f"{case_name}.drc")
+    gds = work / f"{case_name}.gds"
+    deck = work / f"{case_name}.drc"
+    lyrdb = work / f"{case_name}.lyrdb"
+    compare_drc.gen_gds(case, gds)
+    compare_drc.gen_deck(case, deck)
+    compare_drc.run_klayout(deck, gds, lyrdb)
+    finds = compare_drc.parse_lyrdb(lyrdb)   # the DRC engine's own findings
+
+    # display layout: nets + a red highlight layer over each finding
+    ly = db.Layout()
+    ly.read(str(gds))
+    hl = ly.layer(1000, 0)
+    top = ly.top_cell()
+    for f in finds:
+        if f["bbox"]:
+            x1, y1, x2, y2 = f["bbox"]
+            top.shapes(hl).insert(db.Box(x1, y1, x2, y2))
+    tmp = work / f"{case_name}_hl.gds"
+    ly.write(str(tmp))
+
+    lv = lay.LayoutView()
+    lv.load_layout(str(tmp), 0)   # load_layout populates the layer list (headless)
+    lv.max_hier()
+    ni = 0
+    for node in lv.each_layer():
+        key = (node.source_layer, node.source_datatype)
+        if key == (1000, 0):
+            node.fill_color = 0xff2222
+            node.frame_color = 0xff0000
+            node.transparent = True
+            node.visible = True
+        elif node.source_layer == 999:
+            node.visible = False   # artificial anchor box from gen_gds
+        else:
+            c = NET_COLORS[ni % len(NET_COLORS)]
+            ni += 1
+            node.fill_color = c
+            node.frame_color = c
+            node.transparent = False
+            node.visible = True
+    lv.set_config("background-color", "#ffffff")
+
+    bs = [s["bbox"] for s in case.shapes] + [e["bbox"] for e in case.expects]
+    x1 = min(b[0] for b in bs)
+    y1 = min(b[1] for b in bs)
+    x2 = max(b[2] for b in bs)
+    y2 = max(b[3] for b in bs)
+    D = 0.001   # dbu -> micron (zoom_box takes microns)
+    mx = (x2 - x1) * D * 0.18 + 0.18
+    my = (y2 - y1) * D * 0.25 + 0.18
+    lv.zoom_box(db.DBox(x1 * D - mx, y1 * D - my, x2 * D + mx, y2 * D + my))
+    lv.save_image(str(FIG / f"klayout_{case_name}.png"), 900, 560)
+    print(f"klayout_{case_name}.png")
+
+
 def run_comparison(cases_dir, work):
     """Run compare_drc across the cases and return its result list."""
     results = []
