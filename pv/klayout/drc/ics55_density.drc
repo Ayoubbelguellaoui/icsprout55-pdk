@@ -1,0 +1,111 @@
+if $input
+  if $topcell
+    source($input, $topcell)
+  elsif $top_cell
+    source($input, $top_cell)
+  else
+    source($input)
+  end
+end
+if $report
+  report("ics55_density", $report)
+else
+  report("ics55_density", "ics55_density.lyrdb")
+end
+if $thr
+  threads($thr.to_i)
+else
+  threads(4)
+end
+
+chip = extent
+chip_bbox = chip.bbox
+
+act_all  = input(2, 1) + input(2, 2)
+poly_all = input(41, 1) + input(41, 2)
+m1_all   = (input(81, 1) - input(81, 8)) + input(81, 2)
+m2_all   = (input(82, 1) - input(82, 8)) + input(82, 2)
+m3_all   = (input(83, 1) - input(83, 8)) + input(83, 2)
+m4_all   = (input(84, 1) - input(84, 8)) + input(84, 2)
+m5_all   = (input(85, 1) - input(85, 8)) + input(85, 2)
+t4m2_all = (input(103, 1) - input(103, 8)) + input(103, 2)
+
+excl_meta = input(302, 12) + input(353, 12) + input(354, 13) + input(357, 12)
+nodrc     = input(357, 12)
+
+def check_global_density(layer_in, check_area, min_d, max_d, min_rule, max_rule)
+  total = check_area.area
+  return if total <= 0.0
+  covered = (layer_in & check_area).area
+  d = covered / total
+  if d < min_d
+    check_area.output(min_rule, "#{min_rule}: global density #{'%.1f' % (d * 100.0)}% < #{'%.1f' % (min_d * 100.0)}%")
+  end
+  if d > max_d
+    check_area.output(max_rule, "#{max_rule}: global density #{'%.1f' % (d * 100.0)}% > #{'%.1f' % (max_d * 100.0)}%")
+  end
+end
+
+def check_window_density(layer_in, check_area, bbox, win_um, step_um, min_d, max_d, min_rule, max_rule)
+  dbu = layer_in.data.respond_to?(:dbu) ? nil : nil
+  x0 = bbox.left
+  y0 = bbox.bottom
+  x1 = bbox.right
+  y1 = bbox.top
+  w = win_um
+  s = step_um
+  xs = []
+  x = x0
+  while x < x1
+    xs << x
+    break if x + w >= x1
+    x += s
+  end
+  ys = []
+  y = y0
+  while y < y1
+    ys << y
+    break if y + w >= y1
+    y += s
+  end
+  min_err = polygon_layer
+  max_err = polygon_layer
+  xs.each do |wx|
+    wx2 = [wx + w, x1].min
+    ys.each do |wy|
+      wy2 = [wy + w, y1].min
+      win = polygon_layer
+      win.insert(RBA::DBox.new(wx, wy, wx2, wy2))
+      reg = check_area & win
+      ra = reg.area
+      next if ra < (w * w * 0.25)
+      d = (layer_in & reg).area / ra
+      min_err = min_err + reg if d < min_d
+      max_err = max_err + reg if d > max_d
+    end
+  end
+  min_err.output(min_rule, "#{min_rule}: local density < #{'%.1f' % (min_d * 100.0)}% in #{win_um}um window")
+  max_err.output(max_rule, "#{max_rule}: local density > #{'%.1f' % (max_d * 100.0)}% in #{win_um}um window")
+end
+
+feol_area = chip - nodrc - input(354, 13)
+beol_area = chip - excl_meta
+
+win_step = $window_step ? $window_step.to_f : 50.0
+
+check_global_density(act_all, feol_area, 0.25, 0.75, "ACT_D_4_min", "ACT_D_4_max")
+check_window_density(act_all, feol_area, chip_bbox, 100.0, win_step, 0.20, 0.80, "ACT_D_1_min", "ACT_D_1_max")
+
+check_global_density(poly_all, feol_area, 0.14, 0.40, "PO_D_1_min", "PO_D_1_max")
+check_window_density(poly_all, feol_area, chip_bbox, 100.0, win_step, 0.20, 0.65, "PO_D_2_min", "PO_D_2_max")
+
+[
+  [m1_all, "MET1", 0.10, 0.80],
+  [m2_all, "MET2", 0.10, 0.80],
+  [m3_all, "MET3", 0.10, 0.80],
+  [m4_all, "MET4", 0.10, 0.80],
+  [m5_all, "MET5", 0.10, 0.80],
+  [t4m2_all, "T4M2", 0.20, 0.85]
+].each do |lyr, name, mn, mx|
+  check_window_density(lyr, beol_area, chip_bbox, 100.0, win_step, mn, mx, "#{name}_D_1_min", "#{name}_D_1_max")
+end

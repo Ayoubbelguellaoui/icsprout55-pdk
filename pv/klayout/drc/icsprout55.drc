@@ -13,13 +13,17 @@
 # All values are unshrunk (65nm-class drawing); the 0.9x shrink happens at
 # mask making (see mask/README.md).
 # ============================================================================
-#!/usr/bin/env python3
-"""drc_entry.drc -- report/source preamble shared by all built decks.
-
-icsprout55_drc is substituted by tools/build_deck.py.
-"""
+# drc_entry.drc -- report/source preamble shared by all built decks.
+#
+# icsprout55_drc is substituted by tools/build_deck.py.
 if $input
-  source($input, $top_cell)
+  if $topcell
+    source($input, $topcell)
+  elsif $top_cell
+    source($input, $top_cell)
+  else
+    source($input)
+  end
 end
 if $report
   report("icsprout55_drc", $report)

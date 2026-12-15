@@ -62,7 +62,8 @@ def build_case_gds(case, gds_path):
 
 
 def run_deck(deck_path, gds_path, rpt_path, log_path, rdopts):
-    cmd = ["klayout", "-b", "-r", str(deck_path),
+    klayout_bin = env("KLAYOUT_BIN", "klayout")
+    cmd = [klayout_bin, "-b", "-r", str(deck_path),
            "-rd", f"input={gds_path}", "-rd", f"report={rpt_path}"]
     for k, v in rdopts.items():
         cmd += ["-rd", f"{k}={v}"]

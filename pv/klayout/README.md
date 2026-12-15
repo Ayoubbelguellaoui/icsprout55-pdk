@@ -30,7 +30,16 @@ pv/klayout/
     icsprout55.drc         GENERATED main DRC deck (committed)
     icsprout55_ant.drc     GENERATED antenna deck
     icsprout55_density.drc GENERATED density deck
-  mask/                    mask-layer tables, seal-ring/frame/fill, stream-out
+    ics55.drc              complete open-source full-mask DRC deck (ECC signoff)
+    ics55_ant.drc          complete open-source cumulative antenna deck (ECC signoff)
+    ics55_density.drc      complete open-source global + window density deck (ECC signoff)
+  lvs/
+    ics55.lvs              open-source transistor-level LVS deck (ECC signoff)
+  scripts/
+    filler.rb              open-source FEOL/BEOL dummy fill generator (ECC signoff)
+    sealring.py            open-source chip-frame sealring inserter (ECC signoff)
+  ics55.lyt / ics55.lyp / ics55.map   KLayout technology & layer properties
+  mask/                    mask-layer tables, standalone seal-ring, stream-out
   tools/                   extractors, translators, build_deck, test runner
   tests/                   rules_calibre.json, layers.json, rules.yaml (scoreboard)
   ci/                      GitHub Actions workflow

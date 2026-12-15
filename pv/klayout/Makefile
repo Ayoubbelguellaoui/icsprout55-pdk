@@ -8,12 +8,12 @@
 #
 KLAYOUT := $(dir $(abspath $(lastword $(MAKEFILE_LIST))))
 PY      := python3
-KL      := klayout
+KL      ?= $(or $(KLAYOUT_BIN),klayout)
 # compare_drc.py writes GDS via the klayout Python module; override KLPY with an
 # interpreter that has klayout.db if your default python3 lacks it.
 KLPY    ?= $(PY)
 # ecc-tools iDRC case corpus (sibling checkout). Override to point elsewhere.
-ECC_CASES ?= /home/ayoub/Pictures/push/ecc-tools/src/operation/iDRC/test/cases
+ECC_CASES ?= ../ecc-tools/src/operation/iDRC/test/cases
 
 .PHONY: build check test corpus compare clean
 

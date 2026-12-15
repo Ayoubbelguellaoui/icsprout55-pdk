@@ -1,0 +1,248 @@
+if $input
+  if $topcell
+    source($input, $topcell)
+  elsif $top_cell
+    source($input, $top_cell)
+  else
+    source($input)
+  end
+end
+if $report
+  report("ics55_drc", $report)
+else
+  report("ics55_drc", "ics55_drc.lyrdb")
+end
+deep
+tiles(500.um)
+tile_borders(10.um)
+threads(4)
+
+act      = input(2, 1)
+dnw      = input(7, 1)
+nw       = input(9, 1)
+nvt1     = input(17, 1)
+pvt1     = input(18, 1)
+nvt3     = input(21, 1)
+pvt3     = input(22, 1)
+dgox     = input(27, 1)
+tgox     = input(28, 1)
+poly     = input(41, 1)
+np       = input(52, 1)
+pp       = input(53, 1)
+hrp      = input(54, 1)
+esd1     = input(55, 1)
+sab      = input(71, 1)
+ct       = input(72, 1)
+ctbar    = input(72, 7)
+m1       = input(81, 1)
+m1_mom   = input(81, 10)
+m2       = input(82, 1)
+m2_mom   = input(82, 10)
+m3       = input(83, 1)
+m3_mom   = input(83, 10)
+m4       = input(84, 1)
+m4_mom   = input(84, 10)
+m5       = input(85, 1)
+m5_mom   = input(85, 10)
+v1       = input(91, 1)
+v2       = input(92, 1)
+v3       = input(93, 1)
+v4       = input(94, 1)
+t4m2     = input(103, 1)
+t4v2     = input(113, 1)
+rv       = input(120, 1)
+rdl      = input(123, 1)
+od       = input(154, 12)
+sramall  = input(171, 12)
+momlvs1  = input(281, 12)
+indall   = input(302, 12)
+grblk    = input(353, 12)
+sringblk = input(354, 13)
+nodrc    = input(291, 12) + input(357, 12)
+sring_ex = sringblk + grblk + nodrc
+
+gate_all  = act & poly
+gate_io   = gate_all & (dgox | tgox)
+gate_core = gate_all - gate_io
+nact      = act & np
+pact      = act & pp
+ct_on_aa  = ct & act
+ct_on_po  = ct & poly
+ct_sq     = ct - ctbar
+
+dnw.width(3.0.um).output("DNW.W.1", "DNW width >= 3.00um")
+dnw.space(3.5.um).output("DNW.S.1", "DNW space >= 3.50um")
+dnw.separation(nw, 2.35.um).output("DNW.S.2", "DNW to NW space >= 2.35um")
+dnw.separation((nact - nw) - dnw, 1.60.um).output("DNW.S.3", "DNW to external N+AA space >= 1.60um")
+
+nw.width(0.47.um).output("NW.W.1", "NW width >= 0.47um")
+nw.space(0.47.um).output("NW.S.1", "NW space >= 0.47um")
+nw.with_area(nil, 0.30.um2).output("NW.A.1", "NW area >= 0.30um2")
+(pact & nw).enclosed(nw, 0.15.um).output("NW.EN.1", "NW enclosure of P+AA >= 0.15um")
+(nact & nw).enclosed(nw, 0.15.um).output("NW.EN.2", "NW enclosure of N+tap >= 0.15um")
+nw.separation(nact - nw, 0.15.um).output("NW.S.2", "NW space to N+AA >= 0.15um")
+nw.separation(pact - nw, 0.15.um).output("NW.S.3", "NW space to P+tap >= 0.15um")
+
+(act - sramall).width(0.08.um).output("AA.W.1", "ACT width >= 0.08um")
+(act - sramall).space(0.11.um).output("AA.S.1", "ACT space >= 0.11um")
+(act - sramall).with_area(nil, 0.0384.um2).output("AA.A.1", "ACT area >= 0.0384um2")
+(gate_core - sramall).edges.inside_part(poly).width(0.12.um).output("AA.W.2", "Core MOS channel width >= 0.12um")
+(gate_io - sramall).edges.inside_part(poly).width(0.21.um).output("AA.W.3", "IO MOS channel width >= 0.21um")
+
+nvt1.width(0.18.um).output("NVT1.W.1", "NVT1 width >= 0.18um")
+nvt1.space(0.18.um).output("NVT1.S.1", "NVT1 space >= 0.18um")
+nvt1.with_area(nil, 0.18.um2).output("NVT1.A.1", "NVT1 area >= 0.18um2")
+(nvt1 & (nvt3 | dgox | tgox)).output("NVT1.R.1", "NVT1 overlap with NVT3/DGOX/TGOX")
+
+pvt1.width(0.18.um).output("PVT1.W.1", "PVT1 width >= 0.18um")
+pvt1.space(0.18.um).output("PVT1.S.1", "PVT1 space >= 0.18um")
+pvt1.with_area(nil, 0.18.um2).output("PVT1.A.1", "PVT1 area >= 0.18um2")
+(pvt1 & (pvt3 | dgox | tgox)).output("PVT1.R.1", "PVT1 overlap with PVT3/DGOX/TGOX")
+
+nvt3.width(0.18.um).output("NVT3.W.1", "NVT3 width >= 0.18um")
+nvt3.space(0.18.um).output("NVT3.S.1", "NVT3 space >= 0.18um")
+nvt3.with_area(nil, 0.18.um2).output("NVT3.A.1", "NVT3 area >= 0.18um2")
+(nvt3 & (dgox | tgox)).output("NVT3.R.1", "NVT3 overlap with DGOX/TGOX")
+
+pvt3.width(0.18.um).output("PVT3.W.1", "PVT3 width >= 0.18um")
+pvt3.space(0.18.um).output("PVT3.S.1", "PVT3 space >= 0.18um")
+pvt3.with_area(nil, 0.18.um2).output("PVT3.A.1", "PVT3 area >= 0.18um2")
+(pvt3 & (dgox | tgox)).output("PVT3.R.1", "PVT3 overlap with DGOX/TGOX")
+
+dgox.width(0.47.um).output("DG.W.1", "DGOX width >= 0.47um")
+dgox.space(0.47.um).output("DG.S.1", "DGOX space >= 0.47um")
+(act & dgox).enclosed(dgox, 0.25.um).output("DG.EN.1", "DGOX enclosure of AA >= 0.25um")
+dgox.separation(act - dgox, 0.25.um).output("DG.S.2", "DGOX space to non-IO AA >= 0.25um")
+(gate_all & dgox).enclosed(dgox, 0.32.um).output("DG.EN.3", "DGOX enclosure of gate >= 0.32um")
+
+tgox.width(0.47.um).output("TG.W.1", "TGOX width >= 0.47um")
+tgox.space(0.47.um).output("TG.S.1", "TGOX space >= 0.47um")
+(act & tgox).enclosed(tgox, 0.25.um).output("TG.EN.1", "TGOX enclosure of AA >= 0.25um")
+tgox.separation(act - tgox, 0.25.um).output("TG.S.2", "TGOX space to non-IO AA >= 0.25um")
+(gate_all & tgox).enclosed(tgox, 0.32.um).output("TG.EN.3", "TGOX enclosure of gate >= 0.32um")
+tgox.separation(dgox, 0.47.um).output("TG.S.6", "TGOX space to DGOX >= 0.47um")
+
+(poly - sramall).width(0.06.um).output("PO.W.1", "POLY width >= 0.06um")
+(poly - sramall).space(0.12.um).output("PO.S.1", "POLY space >= 0.12um")
+(poly - sramall).with_area(nil, 0.04.um2).output("PO.A.1", "POLY area >= 0.04um2")
+(gate_core - sramall).edges.inside_part(act).width(0.06.um).output("PO.W.2", "Core gate length >= 0.06um")
+(gate_all & dgox).edges.inside_part(act).width(0.28.um).output("PO.W.3", "2.5V gate length >= 0.28um")
+(gate_all & tgox).edges.inside_part(act).width(0.38.um).output("PO.W.4", "3.3V gate length >= 0.38um")
+(gate_all & dgox & od & np).edges.inside_part(act).width(0.50.um).output("PO.W.2f_n", "3.3V OD NMOS gate length >= 0.50um")
+(gate_all & dgox & od & pp).edges.inside_part(act).width(0.40.um).output("PO.W.2f_p", "3.3V OD PMOS gate length >= 0.40um")
+(poly - act).separation(act - poly, 0.05.um, projection).output("PO.S.3", "POLY on field space to AA >= 0.05um")
+(gate_all - sramall).edges.inside_part(poly).enclosed(poly.edges, 0.14.um, projection).output("PO.EX.1", "POLY endcap extension beyond AA >= 0.14um")
+(gate_all - sramall).edges.inside_part(act).enclosed(act.edges, 0.11.um, projection).output("PO.EX.2", "AA extension beyond gate POLY >= 0.11um")
+
+np.width(0.18.um).output("NP.W.1", "NP width >= 0.18um")
+np.space(0.18.um).output("NP.S.1", "NP space >= 0.18um")
+np.with_area(nil, 0.12.um2).output("NP.A.1", "NP area >= 0.12um2")
+pp.width(0.18.um).output("PP.W.1", "PP width >= 0.18um")
+pp.space(0.18.um).output("PP.S.1", "PP space >= 0.18um")
+pp.with_area(nil, 0.12.um2).output("PP.A.1", "PP area >= 0.12um2")
+(np & pp).output("PP.R.1", "NP and PP must not overlap")
+
+sab.width(0.42.um).output("SAB.W.1", "SAB width >= 0.42um")
+sab.space(0.42.um).output("SAB.S.1", "SAB space >= 0.42um")
+sab.with_area(nil, 0.80.um2).output("SAB.A.1", "SAB area >= 0.80um2")
+sab.separation(ct, 0.21.um).output("SAB.S.6", "SAB space to CT >= 0.21um")
+(ct & sab).output("CT.R.2", "CT must not overlap SAB")
+
+hrp.width(0.21.um).output("HRP.W.1", "HRP width >= 0.21um")
+hrp.space(0.21.um).output("HRP.S.1", "HRP space >= 0.21um")
+
+(esd1 - nodrc).width(0.47.um).output("ESD.W.1", "ESD1 width >= 0.47um")
+(esd1 - nodrc).space(0.47.um).output("ESD.S.1", "ESD1 space >= 0.47um")
+(esd1 - nodrc).with_area(nil, 0.60.um2).output("ESD.A.1", "ESD1 area >= 0.60um2")
+(esd1 - nodrc).holes.with_area(nil, 0.60.um2).output("ESD.A.2", "ESD1 enclosed hole area >= 0.60um2")
+
+(ct_sq - sramall - sring_ex).without_bbox_min(0.090.um, 0.091.um).output("CT.W.1a", "CT size must be 0.09x0.09um")
+(ct_sq - sramall - sring_ex).without_bbox_max(0.090.um, 0.091.um).output("CT.W.1b", "CT size must be 0.09x0.09um")
+(ct - sramall - sring_ex).space(0.11.um).output("CT.S.1", "CT space >= 0.11um")
+(ct & gate_all).output("CT.R.1", "CT not allowed on gate")
+(ct_on_aa - sramall - dgox - tgox - sring_ex).separation(poly, 0.055.um).output("CT.S.4", "CT on AA space to POLY >= 0.055um")
+(ct_on_aa & (dgox | tgox) - sring_ex).separation(gate_all, 0.09.um).output("CT.S.5", "IO CT on AA space to gate >= 0.09um")
+(ct_on_po - sramall - sring_ex).separation(act, 0.065.um).output("CT.S.3", "CT on POLY space to AA >= 0.065um")
+(ct_on_aa - sramall - sring_ex).enclosed(act, 0.015.um).output("CT.EN.2a", "AA enclosure of CT >= 0.015um")
+(ct_on_po - sramall - sring_ex).enclosed(poly, 0.01.um).output("CT.EN.3a", "POLY enclosure of CT >= 0.01um")
+(ct - m1 - sring_ex).output("CT.EN.4a", "CT must be enclosed by MET1")
+
+m1.width(0.09.um).output("M1.W.1", "MET1 width >= 0.09um")
+m1.space(0.09.um).output("M1.S.1", "MET1 space >= 0.09um")
+m1.with_area(nil, 0.042.um2).output("M1.A.1", "MET1 area >= 0.042um2")
+m1.holes.with_area(nil, 0.18.um2).output("M1.A.2", "MET1 enclosed hole area >= 0.18um2")
+m1_w042 = m1.sized(-0.21.um).sized(0.21.um)
+m1_w042.separation(m1, 0.15.um, projection_limits(0.42.um, nil)).output("M1.S.2", "MET1 wide >=0.42um space >= 0.15um")
+m1_w150 = m1.sized(-0.75.um).sized(0.75.um)
+m1_w150.separation(m1, 0.50.um, projection_limits(1.50.um, nil)).output("M1.S.3", "MET1 wide >=1.50um space >= 0.50um")
+
+[
+  ["M2", m2, "V1", v1, m1],
+  ["M3", m3, "V2", v2, m2],
+  ["M4", m4, "V3", v3, m3],
+  ["M5", m5, "V4", v4, m4],
+].each do |mn, ml, vn, vl, mbot|
+  ml.width(0.10.um).output("#{mn}.W.1", "#{mn} width >= 0.10um")
+  ml.space(0.10.um).output("#{mn}.S.1", "#{mn} space >= 0.10um")
+  ml.with_area(nil, 0.052.um2).output("#{mn}.A.1", "#{mn} area >= 0.052um2")
+  ml.holes.with_area(nil, 0.18.um2).output("#{mn}.A.2", "#{mn} enclosed hole area >= 0.18um2")
+  mw042 = ml.sized(-0.21.um).sized(0.21.um)
+  mw042.separation(ml, 0.15.um, projection_limits(0.42.um, nil)).output("#{mn}.S.2", "#{mn} wide >=0.42um space >= 0.15um")
+  mw150 = ml.sized(-0.75.um).sized(0.75.um)
+  mw150.separation(ml, 0.50.um, projection_limits(1.50.um, nil)).output("#{mn}.S.3", "#{mn} wide >=1.50um space >= 0.50um")
+  (vl - sring_ex).without_bbox_min(0.090.um, 0.091.um).output("#{vn}.W.1a", "#{vn} size must be 0.09x0.09um")
+  (vl - sring_ex).without_bbox_max(0.090.um, 0.091.um).output("#{vn}.W.1b", "#{vn} size must be 0.09x0.09um")
+  (vl - sring_ex).space(0.11.um).output("#{vn}.S.1", "#{vn} space >= 0.11um")
+  (vl - mbot - sring_ex).output("#{vn}.EN.1", "#{vn} must be enclosed by lower metal")
+  (vl - ml - sring_ex).output("#{vn}.EN.2", "#{vn} must be enclosed by upper metal")
+end
+
+t4m2.width(0.40.um).output("T4M2.W.1", "T4M2 width >= 0.40um")
+t4m2.space(0.40.um).output("T4M2.S.1", "T4M2 space >= 0.40um")
+t4m2.with_area(nil, 0.40.um2).output("T4M2.A.1", "T4M2 area >= 0.40um2")
+t4m2.holes.with_area(nil, 0.60.um2).output("T4M2.A.2", "T4M2 enclosed hole area >= 0.60um2")
+t4m2_w20 = t4m2.sized(-1.0.um).sized(1.0.um)
+t4m2_w20.separation(t4m2, 0.50.um, projection_limits(2.0.um, nil)).output("T4M2.S.2", "T4M2 wide >=2.0um space >= 0.50um")
+
+(t4v2 - sring_ex).without_bbox_min(0.360.um, 0.361.um).output("T4V2.W.1a", "T4V2 size must be 0.36x0.36um")
+(t4v2 - sring_ex).without_bbox_max(0.360.um, 0.361.um).output("T4V2.W.1b", "T4V2 size must be 0.36x0.36um")
+(t4v2 - sring_ex).space(0.34.um).output("T4V2.S.1", "T4V2 space >= 0.34um")
+(t4v2 - sring_ex).enclosed(m5, 0.01.um).output("T4V2.EN.1", "MET5 enclosure of T4V2 >= 0.01um")
+(t4v2 - sring_ex).enclosed(t4m2, 0.02.um).output("T4V2.EN.2", "T4M2 enclosure of T4V2 >= 0.02um")
+
+rv.without_bbox_min(3.000.um, 3.001.um).output("RV.W.1a", "RV size must be 3.0x3.0um")
+rv.without_bbox_max(3.000.um, 3.001.um).output("RV.W.1b", "RV size must be 3.0x3.0um")
+rv.space(3.0.um).output("RV.S.1", "RV space >= 3.0um")
+rv.enclosed(t4m2, 1.5.um).output("RV.EN.1", "T4M2 enclosure of RV >= 1.5um")
+rv.enclosed(rdl, 1.5.um).output("RV.EN.2", "RDL enclosure of RV >= 1.5um")
+
+rdl.width(3.0.um).output("RDL.W.1", "RDL width >= 3.0um")
+rdl.space(2.0.um).output("RDL.S.1", "RDL space >= 2.0um")
+
+[
+  ["M1", m1, m1_mom, v1, nil],
+  ["M2", m2, m2_mom, v2, v1],
+  ["M3", m3, m3_mom, v3, v2],
+  ["M4", m4, m4_mom, v4, v3],
+  ["M5", m5, m5_mom, t4v2, v4],
+].each do |mn, ml, mmom, vup, vdn|
+  ((vup & mmom) - nodrc).output("MOM.R.1.#{mn}u", "Upper via not allowed inside #{mn}MOM")
+  ((vdn & mmom) - nodrc).output("MOM.R.1.#{mn}d", "Lower via not allowed inside #{mn}MOM") if vdn
+  mom_metal = ml & mmom & momlvs1
+  (vup - momlvs1).separation(mom_metal, 0.11.um).output("MOM.S.1.#{mn}u", "External upper via to #{mn}MOM >= 0.11um")
+  (vdn - momlvs1).separation(mom_metal, 0.11.um).output("MOM.S.1.#{mn}d", "External lower via to #{mn}MOM >= 0.11um") if vdn
+end
+
+ntap_lu = (nact & nw) - sring_ex
+ptap_lu = (pact - nw) - sring_ex
+pmos_sd = ((pact & nw) - poly) - sring_ex - sramall
+nmos_sd = ((nact - nw) - poly) - sring_ex - sramall
+if !ntap_lu.is_empty?
+  (pmos_sd - ntap_lu.sized(35.0.um)).output("LU.S.2.NTAP", "PMOS S/D to N+ well tap distance <= 35um")
+end
+if !ptap_lu.is_empty?
+  (nmos_sd - ptap_lu.sized(35.0.um)).output("LU.S.2.PTAP", "NMOS S/D to P+ substrate tap distance <= 35um")
+end
+
+((act & indall) - nodrc).output("IND.R.1a", "ACT not allowed inside INDALL")
+((poly & indall) - nodrc).output("IND.R.1b", "POLY not allowed inside INDALL")
